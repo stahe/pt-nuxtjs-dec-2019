@@ -12,10 +12,10 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-08-middleware-de-roteamento.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-08-middlewares-de-encaminhamento.html">
       
       
-        <link rel="prev" href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html">
+        <link rel="prev" href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html">
       
       
         <link rel="next" href="exemplo-nuxt-09-controlo-da-navegacao.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>11. Exemplo [nuxt-08]: Middleware de roteamento - Uma introdução ao framework NUXT.JS através de exemplos</title>
+        <title>11. Exemplo [nuxt-08]: middlewares de encaminhamento - Uma introdução ao framework NUXT.JS através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#11-exemplo-nuxt-08-middleware-de-roteamento" class="md-skip">
+        <a href="#11-exemplo-nuxt-08-middlewares-de-encaminhamento" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              11. Exemplo [nuxt-08]: Middleware de roteamento
+              11. Exemplo [nuxt-08]: middlewares de encaminhamento
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introducao-a-estrutura-nuxtjs.html" class="md-nav__link">
+      <a href="introducao-ao-framework-nuxtjs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introdução à estrutura NUXT.JS
+    1. Introdução ao framework NUXT.JS
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-01-roteamento-e-navegacao.html" class="md-nav__link">
+      <a href="exemplo-nuxt-01-encaminhamento-e-navegacao.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Exemplo [nuxt-02]: Páginas do servidor e do cliente
+    5. Exemplo [nuxt-02]: páginas do servidor e do cliente
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Exemplo [nuxt-04]: Manutenção de uma sessão cliente/servidor
+    7. Exemplo [nuxt-04]: manutenção de uma sessão cliente/servidor
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Exemplo [nuxt-05]: Persistência do store com um cookie de sessão
+    8. Exemplo [nuxt-05]: persistência do store com um cookie de sessão
   
 
     
@@ -526,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
+      <a href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -589,7 +591,7 @@
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -600,14 +602,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="exemplo-nuxt-08-middleware-de-roteamento.html" class="md-nav__link md-nav__link--active">
+      <a href="exemplo-nuxt-08-middlewares-de-encaminhamento.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -636,7 +638,7 @@
   <a href="#111-roteamento-geral" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.1. Roteamento Geral
+        11.1. Roteamento geral
       
     </span>
   </a>
@@ -655,10 +657,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#113-executar-o-projeto" class="md-nav__link">
+  <a href="#113-execucao-do-projeto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.3. Executar o projeto
+        11.3. Execução do projeto
       
     </span>
   </a>
@@ -687,7 +689,7 @@
   <span class="md-ellipsis">
     
   
-    12. Exemplo [nuxt-09]: Controlo da navegação
+    12. Exemplo [nuxt-09]: controlo da navegação
   
 
     
@@ -707,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-10-asyncdata-e-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-10-asyncdata-e-a-carregar.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Exemplo [nuxt-10]: asyncData e carregamento
+    13. Exemplo [nuxt-10]: asyncData e «a carregar»
   
 
     
@@ -734,14 +736,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -761,14 +763,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-12-pedidos-http-com-axios.html" class="md-nav__link">
+      <a href="exemplo-nuxt-12-solicitacoes-http-com-axios.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Exemplo [nuxt-12]: Pedidos HTTP com axios
+    15. Exemplo [nuxt-12]: solicitações HTTP com axios
   
 
     
@@ -788,14 +790,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html" class="md-nav__link">
+      <a href="exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -815,14 +817,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html" class="md-nav__link">
+      <a href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Exemplo [nuxt-20]: Portar o exemplo [vuejs-22]
+    17. Exemplo [nuxt-20]: adaptação do exemplo [vuejs-22]
   
 
     
@@ -852,19 +854,20 @@
 
 
 
-<h1 id="11-exemplo-nuxt-08-middleware-de-roteamento">11. <span style="color: #365f91">Exemplo [nuxt-08]: Middleware de roteamento</span></h1>
-<p>Neste exemplo, apresentamos o conceito de middleware de roteamento, scripts executados sempre que uma rota muda.</p>
-<p>O Exemplo [nuxt-08] é inicialmente criado através da clonagem do projeto [nuxt-01]:</p>
+<h1 id="11-exemplo-nuxt-08-middlewares-de-encaminhamento">11. <span style="color: #365f91">Exemplo [nuxt-08]: middlewares de encaminhamento</span></h1>
+<p>Neste exemplo, introduzimos o conceito de middlewares de encaminhamento, scripts executados sempre que ocorre uma mudança de rota.</p>
+<p>O exemplo [nuxt-08] é obtido inicialmente através da cópia do projeto [nuxt-01]:</p>
 <p><img src="images/10000000000001AA000001DCD2565E0F.png" width="170" height="190" style="width:4.51cm;height:5.039cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AA000001DCD2565E0F.png" /></p>
-<p>O middleware de roteamento deve ser colocado numa pasta chamada [middleware] [2]. Pode haver um roteamento de dois níveis:</p>
+<p>Os middlewares de encaminhamento devem estar numa pasta denominada [middleware] [2]. Pode existir um encaminhamento de dois níveis:</p>
 <ul>
-  <li>roteamento aplicado a todas as navegações. Este é então declarado no ficheiro [nuxt.config.js];
+  <li>um encaminhamento aplicado a cada navegação. Este é, então, objeto de uma declaração no ficheiro [nuxt.config.js];
   </li>
-  <li>roteamento aplicado a uma página específica, quando essa página é o destino do roteamento. Este roteamento é então declarado nessa página de destino;
+  <li>um encaminhamento aplicado a uma página específica, quando esta é o destino do encaminhamento. Este encaminhamento é, então, declarado nessa página de destino;
   </li>
 </ul>
-<h2 id="111-roteamento-geral">11.1. <span style="color: #4f81bd">Roteamento Geral</span></h2>
-<p>O ficheiro [middleware/routing.js] irá tratar do encaminhamento geral. É declarado da seguinte forma no ficheiro [nuxt.config.js]:</p>
+
+<h2 id="111-roteamento-geral">11.1. <span style="color: #4f81bd">Roteamento geral</span></h2>
+<p>O ficheiro [middleware / routing.js] assegurará o encaminhamento geral. É objeto da seguinte declaração no ficheiro [nuxt.config.js]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">  router: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    base: <span style="color:#a31515">&#x27;/nuxt-08/&#x27;</span>,</span></span>
@@ -872,40 +875,40 @@
 <span class="odt-code-line"><span class="odt-code-line-content">},</span></span>
 </code></pre></div>
 
-<p>O middleware de roteamento geral é uma propriedade do router (linha 1). Pode haver vários componentes de middleware de roteamento. É por isso que, na linha 3, o valor da propriedade [middleware] é uma matriz. Note que não usamos um caminho para especificar o middleware. Ele será procurado automaticamente na pasta [middleware] do projeto;</p>
-<p>O middleware [routing] apenas regista aqui:</p>
+<p>Os middlewares de encaminhamento geral são uma propriedade do router (linha 1). Podem existir vários middlewares de encaminhamento. É por isso que, na linha 3, o valor da propriedade [middleware] é um tabuláro. Verifica-se que não se utiliza nenhum caminho para designar o middleware. Este será procurado automaticamente na pasta [middleware] do projeto;</p>
+<p>O middleware [routing] limita-se aqui a registar logs:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(...args) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// who executes this code?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(<span style="color:#a31515">&#x27;[routing], process.server=&#x27;</span>, process.server, <span style="color:#a31515">&#x27;process.client=&#x27;</span>, process.client)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> who = process.server ? <span style="color:#a31515">&#x27;server&#x27;</span> : <span style="color:#a31515">&#x27;client&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> routing = <span style="color:#a31515">&#x27;[routing &#x27;</span> + who + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// number of arguments</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// número de argumentos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(routing + <span style="color:#a31515">&#x27;, il y a&#x27;</span>, args.length, <span style="color:#a31515">&#x27;argument(s)&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 1st argument</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 1.º argumento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> context = args[0]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// key context</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// chaves de contexto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(routing + <span style="color:#a31515">&#x27;, context&#x27;</span>, context)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the application</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a aplicação</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(routing + <span style="color:#a31515">&#x27;, context.app&#x27;</span>, context.app)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the road</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a rota</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(routing + <span style="color:#a31515">&#x27;, context.route&#x27;</span>, context.route)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(routing + <span style="color:#a31515">&#x27;, context.route=&#x27;</span>, context.route)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the router</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o router</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(routing + <span style="color:#a31515">&#x27;, context.app.router&#x27;</span>, context.app.router)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on router.options.routes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o router.options.routes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(routing + <span style="color:#a31515">&#x27;, context.app.router.options.routes&#x27;</span>, context.app.router.options.routes)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(routing + <span style="color:#a31515">&#x27;, context.app.router.options.routes=&#x27;</span>, context.app.router.options.routes)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span> dumpkeys(message, object) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of [object] keys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// lista de chaves de [object]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> ligne = <span style="color:#a31515">&#x27;Liste des clés [&#x27;</span> + message + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(ligne)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// kEY LIST</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// lista de chaves</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (object) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(Object.keys(object))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -913,54 +916,55 @@
 </code></pre></div>
 
 <ul>
-  <li>linha 3: veremos que o middleware recebe um argumento: o contexto do executor (servidor ou cliente);
+  <li>linha 3: vamos descobrir que o middleware recebe um argumento: o contexto do executor (servidor ou cliente);
   </li>
-  <li>linhas 4–25: exibimos as propriedades de vários objetos para determinar o que é utilizável. Veremos que o contexto do middleware é quase idêntico ao contexto do plugin;
+  <li>linhas 4-25: exibimos as propriedades de diferentes objetos para saber o que é utilizável. Vamos descobrir que o contexto do middleware é praticamente idêntico ao contexto do plugin;
   </li>
 </ul>
+
 <h2 id="112-roteamento-para-uma-pagina-especifica">11.2. <span style="color: #4f81bd">Roteamento para uma página específica</span></h2>
-<p>Queremos controlar como os utilizadores chegam à página [index]. Para isso, precisamos de adicionar a propriedade [middleware] a esta página [index]:</p>
+<p>Queremos controlar a forma como se acede à página [index]. Para tal, temos de introduzir a propriedade [middleware] nesta página [index]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Home&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home created]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeMount]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home mounted]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// routing</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// roteamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  middleware: [<span style="color:#a31515">&#x27;index-routing&#x27;</span>]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>script<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 34: a propriedade [middleware] lista os scripts a serem executados sempre que a próxima página exibida for a página [index]. Mais uma vez, estes scripts serão procurados na pasta [middleware] do projeto;
+  <li>linha 34: a propriedade [middleware] lista os scripts a executar sempre que a próxima página apresentada for a página [index]. Mais uma vez, estes scripts serão procurados na pasta [middleware] do projeto;
   </li>
 </ul>
 
@@ -969,48 +973,48 @@
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(...args) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// who executes this code?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span>&#x27;[index-routing], process.server=&#x27;<span style="color:#000000">, process.server, </span>&#x27;process.client=&#x27;<span style="color:#000000">, process.client)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> who = process.server ? <span style="color:#a31515">&#x27;server&#x27;</span> : <span style="color:#a31515">&#x27;client&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> indexRouting = <span style="color:#a31515">&#x27;[index-routing &#x27;</span> + who + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// number of arguments</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// número de argumentos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(indexRouting + <span style="color:#a31515">&#x27;, il y a&#x27;</span>, args.length, <span style="color:#a31515">&#x27;argument(s)&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 1st argument</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// primeiro argumento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> context = args[0]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// key context</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// chaves do contexto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(indexRouting + <span style="color:#a31515">&#x27;, context&#x27;</span>, context)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the application</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a aplicação</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(indexRouting + <span style="color:#a31515">&#x27;, context.app&#x27;</span>, context.app)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the road</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a rota</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(indexRouting + <span style="color:#a31515">&#x27;, context.route&#x27;</span>, context.route)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(indexRouting + <span style="color:#a31515">&#x27;, context.route=&#x27;</span>, context.route)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the router</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o router</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(indexRouting + <span style="color:#a31515">&#x27;, context.app.router&#x27;</span>, context.app.router)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on router.options.routes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o router.options.routes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(indexRouting + <span style="color:#a31515">&#x27;, context.app.router.options.routes&#x27;</span>, context.app.router.options.routes)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(indexRouting + <span style="color:#a31515">&#x27;, context.app.router.options.routes=&#x27;</span>, context.app.router.options.routes)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// where do we come from?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// de onde viemos?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (context.from) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;from=&#x27;</span>, context.from)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span> dumpkeys(message, object) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of [object] keys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// lista de chaves de [object]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> ligne = <span style="color:#a31515">&#x27;Liste des clés [&#x27;</span> + message + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(ligne)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// kEY LIST</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// lista de chaves</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (object) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(Object.keys(object))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>O código para [index-routing] é idêntico ao de [routing] e produz os mesmos resultados. O que nos interessa é ver quando estes dois middlewares são executados.</p>
-<h2 id="113-executar-o-projeto">11.3. <span style="color: #4f81bd">Executar o projeto</span></h2>
-<p>Executamos o projeto. Os registos são os seguintes:</p>
-<p>O script [routing] é executado primeiro pelo servidor:</p>
+<p>O código do [index-routing] é idêntico ao do [routing] e produz os mesmos resultados. O que nos interessa é verificar quando é que estes dois middlewares são executados.</p>
+<h2 id="113-execucao-do-projeto">11.3. <span style="color: #4f81bd">Execução do projeto</span></h2>
+<p>Executamos o projeto. Os registos são então os seguintes:</p>
+<p>É o script [routing] que é executado em primeiro lugar pelo servidor:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1118,7 +1122,7 @@
 <a id="__codelineno-0-20" name="__codelineno-0-20"></a>  <span class="s1">&#39;_errored&#39;</span><span class="p">,</span>
 <a id="__codelineno-0-21" name="__codelineno-0-21"></a>  <span class="s1">&#39;params&#39;</span><span class="p">,</span>
 <a id="__codelineno-0-22" name="__codelineno-0-22"></a>  <span class="s1">&#39;query&#39;</span><span class="p">,</span>
-<a id="__codelineno-0-23" name="__codelineno-0-23"></a>  <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
+<a id="__codelineno-0-23" name="__codelineno-0-23"></a>   <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
 <a id="__codelineno-0-24" name="__codelineno-0-24"></a><span class="n">Liste</span> <span class="n">des</span> <span class="n">clés</span> <span class="p">[[</span><span class="n">routing</span> <span class="n">server</span><span class="p">],</span> <span class="n">context</span><span class="o">.</span><span class="n">app</span><span class="p">]</span>
 <a id="__codelineno-0-25" name="__codelineno-0-25"></a><span class="p">[</span> <span class="s1">&#39;router&#39;</span><span class="p">,</span>
 <a id="__codelineno-0-26" name="__codelineno-0-26"></a>  <span class="s1">&#39;nuxt&#39;</span><span class="p">,</span>
@@ -1133,7 +1137,7 @@
 <a id="__codelineno-0-35" name="__codelineno-0-35"></a>  <span class="s1">&#39;methods&#39;</span><span class="p">,</span>
 <a id="__codelineno-0-36" name="__codelineno-0-36"></a>  <span class="s1">&#39;components&#39;</span><span class="p">,</span>
 <a id="__codelineno-0-37" name="__codelineno-0-37"></a>  <span class="s1">&#39;context&#39;</span><span class="p">,</span>
-<a id="__codelineno-0-38" name="__codelineno-0-38"></a>  <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
+<a id="__codelineno-0-38" name="__codelineno-0-38"></a>   <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
 <a id="__codelineno-0-39" name="__codelineno-0-39"></a><span class="n">Liste</span> <span class="n">des</span> <span class="n">clés</span> <span class="p">[[</span><span class="n">routing</span> <span class="n">server</span><span class="p">],</span> <span class="n">context</span><span class="o">.</span><span class="n">route</span><span class="p">]</span>
 <a id="__codelineno-0-40" name="__codelineno-0-40"></a><span class="p">[</span> <span class="s1">&#39;name&#39;</span><span class="p">,</span>
 <a id="__codelineno-0-41" name="__codelineno-0-41"></a>  <span class="s1">&#39;meta&#39;</span><span class="p">,</span>
@@ -1183,13 +1187,13 @@
 <a id="__codelineno-0-85" name="__codelineno-0-85"></a>    <span class="n">name</span><span class="p">:</span> <span class="s1">&#39;page2&#39;</span> <span class="p">},</span>
 <a id="__codelineno-0-86" name="__codelineno-0-86"></a>  <span class="p">{</span> <span class="n">path</span><span class="p">:</span> <span class="s1">&#39;/&#39;</span><span class="p">,</span> <span class="n">component</span><span class="p">:</span> <span class="p">[</span><span class="n">Function</span><span class="p">:</span> <span class="n">_00d5e140</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="s1">&#39;index&#39;</span> <span class="p">}</span> <span class="p">]</span>
 </code></pre></div></td></tr></table></div>
-<p>Este é o mesmo resultado que obtivemos com os plugins.</p>
+<p>Vemos aqui o que obtivemos com os plugins.</p>
 <ul>
-  <li>linha 15: a propriedade [redirect] é frequentemente utilizada em middleware; permite alterar o destino do encaminhamento atual;
+  <li>linha 15: a propriedade [redirect] é frequentemente utilizada nos middlewares: permite alterar o destino do encaminhamento em curso;
   </li>
 </ul>
 
-<p>Então, como a página a ser exibida é a página [index], o servidor executa o script [index-routing] e exibe os seguintes registos:</p>
+<p>Em seguida, como a página que vai ser apresentada é a página [index], o servidor executa o script [index-routing] e apresenta os seguintes registos:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
@@ -1297,7 +1301,7 @@
 <a id="__codelineno-1-20" name="__codelineno-1-20"></a>  <span class="s1">&#39;_errored&#39;</span><span class="p">,</span>
 <a id="__codelineno-1-21" name="__codelineno-1-21"></a>  <span class="s1">&#39;params&#39;</span><span class="p">,</span>
 <a id="__codelineno-1-22" name="__codelineno-1-22"></a>  <span class="s1">&#39;query&#39;</span><span class="p">,</span>
-<a id="__codelineno-1-23" name="__codelineno-1-23"></a>  <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
+<a id="__codelineno-1-23" name="__codelineno-1-23"></a>   <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
 <a id="__codelineno-1-24" name="__codelineno-1-24"></a><span class="n">Liste</span> <span class="n">des</span> <span class="n">clés</span> <span class="p">[[</span><span class="n">index</span><span class="o">-</span><span class="n">routing</span> <span class="n">server</span><span class="p">],</span> <span class="n">context</span><span class="o">.</span><span class="n">app</span><span class="p">]</span>
 <a id="__codelineno-1-25" name="__codelineno-1-25"></a><span class="p">[</span> <span class="s1">&#39;router&#39;</span><span class="p">,</span>
 <a id="__codelineno-1-26" name="__codelineno-1-26"></a>  <span class="s1">&#39;nuxt&#39;</span><span class="p">,</span>
@@ -1312,7 +1316,7 @@
 <a id="__codelineno-1-35" name="__codelineno-1-35"></a>  <span class="s1">&#39;methods&#39;</span><span class="p">,</span>
 <a id="__codelineno-1-36" name="__codelineno-1-36"></a>  <span class="s1">&#39;components&#39;</span><span class="p">,</span>
 <a id="__codelineno-1-37" name="__codelineno-1-37"></a>  <span class="s1">&#39;context&#39;</span><span class="p">,</span>
-<a id="__codelineno-1-38" name="__codelineno-1-38"></a>  <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
+<a id="__codelineno-1-38" name="__codelineno-1-38"></a>   <span class="s1">&#39;$axios&#39;</span> <span class="p">]</span>
 <a id="__codelineno-1-39" name="__codelineno-1-39"></a><span class="n">Liste</span> <span class="n">des</span> <span class="n">clés</span> <span class="p">[[</span><span class="n">index</span><span class="o">-</span><span class="n">routing</span> <span class="n">server</span><span class="p">],</span> <span class="n">context</span><span class="o">.</span><span class="n">route</span><span class="p">]</span>
 <a id="__codelineno-1-40" name="__codelineno-1-40"></a><span class="p">[</span> <span class="s1">&#39;name&#39;</span><span class="p">,</span>
 <a id="__codelineno-1-41" name="__codelineno-1-41"></a>  <span class="s1">&#39;meta&#39;</span><span class="p">,</span>
@@ -1363,7 +1367,7 @@
 <a id="__codelineno-1-86" name="__codelineno-1-86"></a>  <span class="p">{</span> <span class="n">path</span><span class="p">:</span> <span class="s1">&#39;/&#39;</span><span class="p">,</span> <span class="n">component</span><span class="p">:</span> <span class="p">[</span><span class="n">Function</span><span class="p">:</span> <span class="n">_00d5e140</span><span class="p">],</span> <span class="n">name</span><span class="p">:</span> <span class="s1">&#39;index&#39;</span> <span class="p">}</span> <span class="p">]</span>
 </code></pre></div></td></tr></table></div>
 <p>Os resultados obtidos com o script [index-routing] são semelhantes aos obtidos com o script [routing].</p>
-<p>Assim que a página [index] é recebida pelo navegador do cliente, os scripts do cliente assumem o controlo. Os registos ficam da seguinte forma:</p>
+<p>Assim que a página [index] é recebida pelo navegador do cliente, os scripts do cliente assumem o controlo. Os registos passam a ser os seguintes:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
 <span class="normal"><a href="#__codelineno-2-2">2</a></span>
 <span class="normal"><a href="#__codelineno-2-3">3</a></span>
@@ -1372,7 +1376,7 @@
 <a id="__codelineno-2-3" name="__codelineno-2-3"></a>[home beforeMount]
 <a id="__codelineno-2-4" name="__codelineno-2-4"></a>[home mounted]
 </code></pre></div></td></tr></table></div>
-<p>Podemos ver, portanto, que quando a aplicação é iniciada, <strong>o cliente não executa nenhum middleware</strong>. Isto significa que isto acontecerá sempre que o utilizador forçar um pedido ao servidor. O middleware só é executado pelo cliente quando se navega dentro do cliente. Por exemplo, vamos navegar para a página [page1] (estamos atualmente na página [index]) utilizando o link [Page 1]. Os registos são então os seguintes:</p>
+<p>Vemos, portanto, que, no arranque da aplicação, <strong>o cliente não executa nenhum middleware</strong>. Isto significa que tal acontecerá sempre que o utilizador forçar uma chamada ao servidor. Os middlewares só são executados pelo cliente durante a navegação no próprio cliente. Vamos, por exemplo, aceder à página [page1] (estamos na página [index]) através do link [Page 1]. Os registos são então os seguintes:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
@@ -1412,15 +1416,15 @@
 <ul>
   <li>linha 2: o middleware [routing] é executado pelo cliente;
   </li>
-  <li>linha 4: repare na propriedade [from]: esta é a rota de onde viemos;
+  <li>linha 4: repare na propriedade [from]: é a rota de onde viemos;
   </li>
   <li>linha 9: [context.route] é a rota para onde nos dirigimos;
   </li>
-  <li>linhas 15–18: exibição da página [page1];
+  <li>linhas 15-18: exibição da página [page1];
   </li>
 </ul>
 
-<p>Agora, vamos voltar à página [index] utilizando o link [Home]. Os registos ficam então assim:</p>
+<p>Agora, voltemos à página [index] através do link [Home]. Os registos são então os seguintes:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
@@ -1488,19 +1492,19 @@
 <a id="__codelineno-4-33" name="__codelineno-4-33"></a><span class="p">[</span><span class="n">home</span> <span class="n">mounted</span><span class="p">]</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linhas 1-15: o cliente executa o middleware [routing]. Isto é normal. É executado sempre que a rota muda;
+  <li>linhas 1-15: o cliente executa o middleware [routing]. Isto é normal. É executado sempre que há uma mudança de rota;
   </li>
-  <li>linhas 16–29: o cliente executa o middleware [index-routing], porque:
+  <li>linhas 16-29: o cliente executa o middleware [index-routing], porque:
     <ul>
-      <li>[index] é o destino da rota atual (ver linha 23);
+      <li>o [index] é o destino da rota atual (ver linha 23);
       </li>
-      <li>a página [index] definiu um middleware chamado [index-routing];
+      <li>a página [index] definiu um middleware, nomeadamente o [index-routing];
       </li>
     </ul>
   </li>
 </ul>
 
-<p>Podemos ver, então, que o middleware de roteamento geral é executado pelo cliente antes do middleware associado às páginas.</p>
+<p>Vemos, portanto, que os middlewares de encaminhamento geral são executados pelo cliente antes dos middlewares associados às páginas.</p>
 
 
 

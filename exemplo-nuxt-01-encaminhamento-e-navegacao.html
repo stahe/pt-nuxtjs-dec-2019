@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-01-roteamento-e-navegacao.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-01-encaminhamento-e-navegacao.html">
       
       
         <link rel="prev" href="uma-primeira-aplicacao-nuxtjs.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>4. Exemplo [nuxt-01]: Roteamento e Navegação - Uma introdução ao framework NUXT.JS através de exemplos</title>
+        <title>4. Exemplo [nuxt-01]: encaminhamento e navegação - Uma introdução ao framework NUXT.JS através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#4-exemplo-nuxt-01-roteamento-e-navegacao" class="md-skip">
+        <a href="#4-exemplo-nuxt-01-encaminhamento-e-navegacao" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              4. Exemplo [nuxt-01]: Roteamento e Navegação
+              4. Exemplo [nuxt-01]: encaminhamento e navegação
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introducao-a-estrutura-nuxtjs.html" class="md-nav__link">
+      <a href="introducao-ao-framework-nuxtjs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introdução à estrutura NUXT.JS
+    1. Introdução ao framework NUXT.JS
   
 
     
@@ -400,7 +402,7 @@
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -411,14 +413,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="exemplo-nuxt-01-roteamento-e-navegacao.html" class="md-nav__link md-nav__link--active">
+      <a href="exemplo-nuxt-01-encaminhamento-e-navegacao.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -444,10 +446,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#41-estrutura-do-diretorio-do-projeto" class="md-nav__link">
+  <a href="#41-estrutura-do-projeto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.1. Estrutura do diretório do projeto
+        4.1. Estrutura do projeto
       
     </span>
   </a>
@@ -455,10 +457,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#42-portar-o-ficheiro-mainjs" class="md-nav__link">
+  <a href="#42-portagem-do-ficheiro-mainjs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.2. Portar o ficheiro [main.js]
+        4.2. Portagem do ficheiro [main.js]
       
     </span>
   </a>
@@ -510,10 +512,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#47-executar-o-projeto" class="md-nav__link">
+  <a href="#47-execucao-do-projeto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.7. Executar o projeto
+        4.7. Execução do projeto
       
     </span>
   </a>
@@ -542,7 +544,7 @@
   <span class="md-ellipsis">
     
   
-    5. Exemplo [nuxt-02]: Páginas do servidor e do cliente
+    5. Exemplo [nuxt-02]: páginas do servidor e do cliente
   
 
     
@@ -596,7 +598,7 @@
   <span class="md-ellipsis">
     
   
-    7. Exemplo [nuxt-04]: Manutenção de uma sessão cliente/servidor
+    7. Exemplo [nuxt-04]: manutenção de uma sessão cliente/servidor
   
 
     
@@ -623,7 +625,7 @@
   <span class="md-ellipsis">
     
   
-    8. Exemplo [nuxt-05]: Persistência do store com um cookie de sessão
+    8. Exemplo [nuxt-05]: persistência do store com um cookie de sessão
   
 
     
@@ -650,7 +652,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -670,14 +672,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
+      <a href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -697,14 +699,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-08-middleware-de-roteamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-08-middlewares-de-encaminhamento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -731,7 +733,7 @@
   <span class="md-ellipsis">
     
   
-    12. Exemplo [nuxt-09]: Controlo da navegação
+    12. Exemplo [nuxt-09]: controlo da navegação
   
 
     
@@ -751,14 +753,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-10-asyncdata-e-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-10-asyncdata-e-a-carregar.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Exemplo [nuxt-10]: asyncData e carregamento
+    13. Exemplo [nuxt-10]: asyncData e «a carregar»
   
 
     
@@ -778,14 +780,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -805,14 +807,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-12-pedidos-http-com-axios.html" class="md-nav__link">
+      <a href="exemplo-nuxt-12-solicitacoes-http-com-axios.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Exemplo [nuxt-12]: Pedidos HTTP com axios
+    15. Exemplo [nuxt-12]: solicitações HTTP com axios
   
 
     
@@ -832,14 +834,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html" class="md-nav__link">
+      <a href="exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -859,14 +861,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html" class="md-nav__link">
+      <a href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Exemplo [nuxt-20]: Portar o exemplo [vuejs-22]
+    17. Exemplo [nuxt-20]: adaptação do exemplo [vuejs-22]
   
 
     
@@ -896,51 +898,51 @@
 
 
 
-<h1 id="4-exemplo-nuxt-01-roteamento-e-navegacao">4. <span style="color: #365f91">Exemplo [nuxt-01]: Roteamento e Navegação</span></h1>
-<p>Vamos construir uma série de exemplos simples para descobrir gradualmente como funciona uma aplicação [nuxt]. Começaremos por portar a aplicação [vuejs-11] do documento <a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">|Introdução ao </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">framework</span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1"> VUE.JS </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">através</span></u></a> de exemplos|, para descobrir, em primeiro lugar, o que diferencia a organização do código de uma aplicação [nuxt] da de uma aplicação [vue].</p>
-<h2 id="41-estrutura-do-diretorio-do-projeto">4.1. <span style="color: #4f81bd">Estrutura do diretório do projeto</span></h2>
-<p>O projeto [vuejs-11] era um projeto que envolvia navegação entre vistas:</p>
-<p><img src="images/10000000000009DA000002ED622669F6.png" width="630" height="187" style="width:16.679cm;height:4.953cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009DA000002ED622669F6.png" /></p>
-<p>A estrutura de diretórios do código-fonte do projeto [vuejs-11] era a seguinte:</p>
-<p><img src="images/10000000000002AE0000015510494F9F.png" width="343" height="171" style="width:9.081cm;height:4.514cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002AE0000015510494F9F.png" /></p>
+<h1 id="4-exemplo-nuxt-01-encaminhamento-e-navegacao">4. <span style="color: #365f91">Exemplo [nuxt-01]: encaminhamento e navegação</span></h1>
+<p>Vamos construir uma série de exemplos simples para descobrir, gradualmente, o funcionamento de uma aplicação [nuxt]. Começaremos por portar a aplicação [vuejs-11] do documento <a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">|Introdução ao framework </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">VUE.JS </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">através de</span></u></a> um exemplo|, para compreender, em primeiro lugar, o que diferencia a organização do código de uma aplicação [nuxt] da de uma aplicação [vue].</p>
+<h2 id="41-estrutura-do-projeto">4.1. <span style="color: #4f81bd">Estrutura do projeto</span></h2>
+<p>O projeto [vuejs-11] era um projeto de navegação entre vistas:</p>
+<p><img src="images/10000000000009DA000002ED622669F6.png" width="630" height="187" style="width:16.679cm;height:4.949cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009DA000002ED622669F6.png" /></p>
+<p>A estrutura do código-fonte do projeto [vuejs-11] era a seguinte:</p>
+<p><img src="images/10000000000002AE0000015510494F9F.png" width="343" height="170" style="width:9.081cm;height:4.51cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002AE0000015510494F9F.png" /></p>
 <ul>
-  <li>[main.js] era o script executado quando a aplicação [vue] era iniciada;
+  <li>[main.js] era o script executado no arranque da aplicação [vue];
   </li>
-  <li>[router.js] definia as regras de roteamento;
+  <li>[router.js] definia as regras de encaminhamento;
   </li>
   <li>[App.vue] era a vista estruturante da aplicação. Organizava o layout das diferentes vistas;
   </li>
-  <li>[Componente1, Componente2, Componente3, Layout, Navegação] foram os componentes utilizados nas várias vistas da aplicação;
+  <li>[Component1, Component2, Component3, Layout, Navigation] eram os componentes utilizados nas diferentes vistas da aplicação;
   </li>
 </ul>
 
-<p>Ao portar a aplicação [Vue] [1] para uma aplicação [Nuxt] [2]:</p>
+<p>Na migração da aplicação [vue] [1] para uma aplicação [nuxt] [2]:</p>
 <ul>
-  <li>os scripts executados quando a aplicação é iniciada devem ser declarados na chave [plugins] do ficheiro [nuxt.config.js]. Além disso, é possível separar os scripts destinados ao servidor [nuxt] daqueles destinados ao cliente [nuxt];
+  <li>os scripts executados no arranque da aplicação devem ser declarados na chave [plugins] do ficheiro [nuxt.config.js]. Além disso, é possível separar os scripts destinados ao servidor [nuxt] dos destinados ao cliente [nuxt];
   </li>
-  <li>a vista [App.vue] deve ser colocada na pasta [layouts] e renomeada para [default.vue];
+  <li>a vista [App.vue] deve ser instalada na pasta [layouts] e renomeada para [default.vue];
   </li>
-  <li>os componentes [Component1, Component2, Component3], que são os destinos de roteamento, devem ser movidos para a pasta [pages]. Um deles, aquele que serve como página inicial, deve ser renomeado para [index.vue]. Aqui, renomeámos os ficheiros:
+  <li>os componentes [Component1, Component2, Component3], que são os destinos do encaminhamento, devem ser migrados para a pasta [pages]. Um deles, que serve de página inicial, deve ser renomeado para [index.vue]. Aqui, renomeámos os ficheiros:
     <ul>
-      <li>[Component1] --&gt; [index]: exibe o texto [Home];
+      <li>[Component1] --&gt; [index]: apresenta o texto [Home];
       </li>
-      <li>[Component2] --&gt; [page1]: exibe o texto [Página 1];
+      <li>[Component2] --&gt; [page1]: apresenta o texto [Page 1];
       </li>
-      <li>[Component3] --&gt; [page2]: exibe o texto [Página 2];
+      <li>[Component3] --&gt; [page2]: apresenta o texto [Page 2];
       </li>
     </ul>
   </li>
 </ul>
 
-<p>O [nuxt] utiliza o conteúdo da pasta [pages] para gerar dinamicamente as seguintes rotas:</p>
+<p>[nuxt] utiliza o conteúdo da pasta [pages] para gerar dinamicamente as seguintes rotas:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>{ name :’index’, ‘path’ :’/’}
 <a id="__codelineno-0-2" name="__codelineno-0-2"></a>{ name :’page1’, ‘path’ :’/page1’}
 <a id="__codelineno-0-3" name="__codelineno-0-3"></a>{ name :’page2’, ‘path’ :’/page2’}
 </code></pre></div></td></tr></table></div>
-<p>Como resultado, o ficheiro [router.js] utilizado no projeto [vue] torna-se desnecessário no projeto [nuxt].</p>
-<p><a id="nuxt01-config"></a>O ficheiro de configuração [nuxt.config.js] ficará da seguinte forma:</p>
+<p>Consequentemente, o ficheiro [router.js] utilizado no projeto [vue] torna-se desnecessário no projeto [nuxt].</p>
+<p><span id="nuxt01-config" name="nuxt01-config" class="odt-bookmark-anchor"></span>O ficheiro de configuração [nuxt.config.js] será o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  mode: </span>&#x27;universal&#x27;<span style="color:#000000">,</span></span></span>
@@ -963,7 +965,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008000">/*</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Customize the progress-bar color</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  loading: { color: <span style="color:#a31515">&#x27;#fff&#x27;</span> },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  loading: { color: &#x27;#fff&#x27; },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008000">/*</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Global CSS</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
@@ -983,9 +985,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Nuxt.js modules</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  modules: [</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Doc: https://bootstrap-vue.js.org</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Documentação: https://bootstrap-vue.js.org</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;bootstrap-vue/nuxt&#x27;,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Doc: https://axios.nuxtjs.org/usage</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Documentação: https://axios.nuxtjs.org/usage</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;@nuxtjs/axios&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  ],</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008000">/*</span></span></span>
@@ -1002,91 +1004,92 @@
 <span class="odt-code-line"><span class="odt-code-line-content">     */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    extend(config, ctx) {}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// source code directory</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// diretório do código-fonte</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  srcDir: <span style="color:#a31515">&#x27;nuxt-01&#x27;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// router</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  router: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// application URL root</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// raiz da aplicação URL</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    base: </span>&#x27;/nuxt-01/&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  server: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// service port, default 3000</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// porta de serviço, 3000 por predefinição</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    port: 81,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// network addresses listened to, default localhost: 127.0.0.1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// 0.0.0.0 = all the machine&#x27;s network addresses</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// endereços de rede em escuta, por predefinição localhost: 127.0.0.1</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// 0.0.0.0 = todos os endereços de rede do computador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    host: <span style="color:#a31515">&#x27;0.0.0.0&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 62: especifique a pasta que contém o código-fonte do projeto [dvp];
+  <li>linha 62: indica-se a pasta que contém o código-fonte do projeto [dvp];
   </li>
-  <li>linha 66: especifique a URL raiz da aplicação [dvp] (pode introduzir o que quiser);
+  <li>linha 66: indica-se a raiz da aplicação [dvp] (pode-se definir o que se quiser);
   </li>
-  <li>linha 43: note que a biblioteca [bootstrap-vue] é referenciada na configuração;
+  <li>linha 43: note-se que a biblioteca [bootstrap-vue] é referenciada na configuração;
   </li>
 </ul>
-<h2 id="42-portar-o-ficheiro-mainjs">4.2. <span style="color: #4f81bd">Portar o ficheiro [main.js]</span></h2>
-<p>O ficheiro [main.js] para o projeto [vuejs-11] era o seguinte:</p>
+
+<h2 id="42-portagem-do-ficheiro-mainjs">4.2. <span style="color: #4f81bd">Portagem do ficheiro [main.js]</span></h2>
+<p>O ficheiro [main.js] do projeto [vuejs-11] era o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">// imports</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importações</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> Vue </span>from<span style="color:#000000"> </span><span style="color:#a31515">&#x27;vue&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> App </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;./App.vue&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// plugins</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> BootstrapVue <span style="color:#0000ff">from</span> <span style="color:#a31515">&#x27;bootstrap-vue&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Vue.use(BootstrapVue);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// bootstrap</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span>&#x27;bootstrap/dist/css/bootstrap.css&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span>&#x27;bootstrap-vue/dist/bootstrap-vue.css&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// routeur</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// router</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> monRouteur <span style="color:#0000ff">from</span> <span style="color:#a31515">&#x27;./router&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// configuration</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// configuração</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Vue.config.productionTip = <span style="color:#0000ff">false</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// instanciation projet [App]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// instanciação do projeto [App]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">new</span> Vue({</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&quot;app&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// vue principale</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// vista principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  render: h =&gt; h(App),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// routeur</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// router</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  router: monRouteur,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">}).$mount(<span style="color:#a31515">&#x27;#app&#x27;</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}).$mount(&#x27;#app&#x27;)</span></span>
 </code></pre></div>
 
-<p>Além das [importações], o código faz o seguinte:</p>
+<p>Para além do [imports], o código realiza as seguintes ações:</p>
 <ul>
-  <li>linhas 5–11: utiliza a biblioteca [bootstrap-vue]. Isto é agora tratado pelo módulo [<span style="color: #a31515">bootstrap-vue/nuxt</span>] na linha 43 do ficheiro de configuração [nuxt.config.js];
+  <li>linhas 5-11: utilização da biblioteca [bootstrap-vue]. Esta tarefa é agora realizada pelo módulo [bootstrap-vue/nuxt], na linha 43 do ficheiro de configuração [nuxt.config.js];
   </li>
-  <li>linhas 14 e 25: utilização do ficheiro de roteamento [router.js]. Isto é agora feito automaticamente pela aplicação [nuxt] com base na estrutura de diretórios da pasta [pages];
+  <li>linhas 14 e 25: utilização do ficheiro de encaminhamento [router.js]. Esta tarefa é agora realizada automaticamente pela aplicação [nuxt] a partir da estrutura de pastas do ficheiro [pages];
   </li>
-  <li>linhas 20–26: instanciação da vista principal da aplicação. Numa aplicação [nuxt], a vista [layouts/default.vue] funciona como vista principal;
+  <li>linhas 20-26: instanciação da vista principal da aplicação. Numa aplicação [nuxt], é a vista [layouts/default.vue] que serve de vista principal;
   </li>
 </ul>
 
-<p>O ficheiro [main.js] já não é necessário. Se fosse, teríamos de o declarar na chave [plugins] na linha 30 do ficheiro de configuração [nuxt.config.js];</p>
+<p>O ficheiro [main.js] já não tem razão de ser. Se tivesse, teria sido declarado na chave [plugins] da linha 30 do ficheiro de configuração [nuxt.config.js];</p>
 <h2 id="43-a-vista-principal-defaultvue">4.3. <span style="color: #4f81bd">A vista principal [default.vue]</span></h2>
 <p><img src="images/1000000000000167000000BD626BF868.png" width="144" height="76" style="width:3.799cm;height:2cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000167000000BD626BF868.png" /></p>
-<p>A vista principal [layouts/default.vue] é a seguinte:</p>
+<p>A vista principal [layouts / default.vue] é a seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">div</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span>=&quot;container&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span>b-card<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- a message --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- uma mensagem --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;success&quot;<span style="color:#000000"> </span><span style="color:#ff0000">align</span>=&quot;center&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span>[nuxt-01] : routage et navigation<span style="color:#0000ff">&lt;/</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- the current routing view --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- a vista atual do encaminhamento --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">&lt;</span><span style="color:#800000">nuxt</span> <span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-card<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;/<span style="color:#800000">div</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;App&#x27;</span></span></span>
@@ -1095,34 +1098,35 @@
 </code></pre></div>
 
 <ul>
-  <li>Na linha 9, no projeto [vuejs-11], tínhamos a tag &lt;<b>router-view </b>/&gt; em vez da tag &lt;<b>nuxt </b>/&gt; usada aqui. Ambas parecem funcionar. Experimentei as duas sem ver qualquer alteração. Mantive a tag &lt;<b>nuxt </b>/&gt;, que é a recomendada. Ela exibe a vista atual, ou seja, a página de destino da rota atual;
+  <li>Na linha 9, no projeto [vuejs-11], utilizava-se a tag &lt;<b>router-view </b>/&gt; em vez da tag &lt;<b>nuxt </b>/&gt; utilizada aqui. Ambas parecem funcionar. Experimentei as duas sem notar qualquer alteração. Mantive a tag &lt;<b>nuxt </b>/&gt;, que é a recomendada. Ela apresenta a vista atual, ou seja, a página de destino do encaminhamento atual;
   </li>
 </ul>
+
 <h2 id="44-os-componentes">4.4. <span style="color: #4f81bd">Os componentes</span></h2>
-<p><img src="images/100000000000016E000000D5488BFE06.png" width="146" height="85" style="width:3.872cm;height:2.252cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016E000000D5488BFE06.png" /></p>
-<p>Em comparação com o projeto [vuejs-11], os componentes [layout, navegação] permanecem inalterados:</p>
-<p>[<strong>components / layout.vue</strong>]</p>
+<p><img src="images/100000000000016E000000D5488BFE06.png" width="146" height="85" style="width:3.872cm;height:2.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016E000000D5488BFE06.png" /></p>
+<p>Em comparação com o projeto [vuejs-11], os componentes [layout, navigation] não se alteram:</p>
+<p>[components / layout.vue]</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- view layout --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- disposição das vistas --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- line --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- linha --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span>div<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span>b-row<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- two-column zone --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- área com duas colunas --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-col</span><span style="color:#000000"> </span><span style="color:#ff0000">v-if</span>=&quot;left&quot;<span style="color:#000000"> </span><span style="color:#ff0000">cols</span>=&quot;2&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;</span><span style="color:#800000">slot</span> <span style="color:#ff0000">name</span><span style="color:#0000ff">=&quot;left&quot;</span> <span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-col</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- ten-column zone --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- área com dez colunas --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-col</span><span style="color:#000000"> </span><span style="color:#ff0000">v-if</span>=&quot;right&quot;<span style="color:#000000"> </span><span style="color:#ff0000">cols</span>=&quot;10&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>&lt;<span style="color:#800000">slot</span><span style="color:#000000"> </span><span style="color:#ff0000">name</span>=&quot;right&quot;<span style="color:#000000"> </span>/&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-col</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-row<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;/<span style="color:#800000">div</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// paramètres</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// parâmetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  props: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    left: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      type: Boolean</span></span>
@@ -1135,18 +1139,18 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>script<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Este componente é utilizado para estruturar as páginas da aplicação em duas colunas:</p>
+<p>Este componente serve para estruturar as páginas da aplicação em duas colunas:</p>
 <ul>
-  <li>linhas 7–9: a coluna da esquerda ocupa 2 colunas do Bootstrap;
+  <li>linhas 7-9: a coluna da esquerda com 2 colunas Bootstrap;
   </li>
-  <li>linhas 11–13: a coluna direita ocupa 10 colunas do Bootstrap;
+  <li>linhas 11-13: a coluna da direita com 10 colunas Bootstrap;
   </li>
 </ul>
 
-<p>[<strong>navigation.vue</strong>]</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<p>[navigation.vue]</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- bootstrap menu with three options --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- menu Bootstrap com três opções --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-nav</span><span style="color:#000000"> </span>vertical<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-nav-item</span><span style="color:#000000"> </span>to<span style="color:#0000ff">=&quot;/&quot;</span><span style="color:#000000"> </span>exact<span style="color:#000000"> </span>exact-active-class<span style="color:#0000ff">=&quot;active&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Home</span></span>
@@ -1162,21 +1166,21 @@
 </code></pre></div>
 
 <p>Este componente apresenta três links de navegação:</p>
-<p><img src="images/100000000000028A0000012120CA623E.png" width="325" height="145" style="width:8.601cm;height:3.824cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028A0000012120CA623E.png" /></p>
-<p>Para determinar quais valores atribuir aos atributos [to] nas linhas 4, 7 e 10, consulte a pasta [pages] [2]:</p>
+<p><img src="images/100000000000028A0000012120CA623E.png" width="325" height="144" style="width:8.601cm;height:3.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028A0000012120CA623E.png" /></p>
+<p>Para saber que valor atribuir aos atributos [to] das linhas 4, 7 e 10, é necessário consultar a pasta [pages] [2]:</p>
 <ul>
-  <li>a página [index] terá o URL [/] ;
+  <li>a página [index] terá o URL [/];
   </li>
-  <li>a página [page1] terá o URL [/page1];
+  <li>a página [page1] terá as páginas URL e [/page1];
   </li>
-  <li>a página [page2] terá o URL [/page2];
+  <li>a página [page2] terá as páginas URL e [/page2];
   </li>
 </ul>
 
 <p>O componente [navigation] também pode ser escrito da seguinte forma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- bootstrap menu with three options --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- menu Bootstrap com três opções --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-nav</span><span style="color:#000000"> </span>vertical<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">nuxt-link</span><span style="color:#000000"> </span>to<span style="color:#0000ff">=&quot;/&quot;</span><span style="color:#000000"> </span>exact<span style="color:#000000"> </span>exact-active-class<span style="color:#0000ff">=&quot;active&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Home</span></span>
@@ -1191,137 +1195,138 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>A tag &lt;<strong>b-nav-item</strong>&gt; é substituída pela tag &lt;<strong>nuxt-link</strong>&gt;, que denota um link de roteamento. Na prática, não notei nenhuma diferença significativa — nada que fizesse pender a balança a favor de uma tag em detrimento da outra.</p>
-<h2 id="45-as-paginas">4.5. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">As páginas</span></strong></span></h2>
-<p><img src="images/10000000000001790000010343016F8A.png" width="151" height="104" style="width:4.001cm;height:2.748cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001790000010343016F8A.png" /></p>
+<p>A baliza &lt;<strong>b-nav-item</strong>&gt; é substituída pela baliza &lt;<strong>nuxt-link</strong>&gt;, que designa um link de roteamento. Na execução, não notei grandes diferenças, nada que pudesse fazer pender a balança para uma baliza em detrimento da outra.</p>
+<h2 id="45-as-paginas">4.5. <span style="color: #4f81bd">As páginas</span></h2>
+<p><img src="images/10000000000001790000010343016F8A.png" width="151" height="104" style="width:4.001cm;height:2.752cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001790000010343016F8A.png" /></p>
 <p>A página [index.vue] apresenta a seguinte visualização:</p>
-<p><img src="images/10000000000006D2000002C6CB778E4C.png" width="611" height="249" style="width:16.17cm;height:6.576cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006D2000002C6CB778E4C.png" /></p>
+<p><img src="images/10000000000006D2000002C6CB778E4C.png" width="611" height="248" style="width:16.17cm;height:6.57cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006D2000002C6CB778E4C.png" /></p>
 <p>O código da página é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- page principale --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- página principal --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;<span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;warning&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Home</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Home&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate(...args) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeCreate]&#x27;<span style="color:#000000">, </span>&#x27;process.server=&#x27;<span style="color:#000000">, process.server,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#000000">&#x27;process.client=&#x27;, process.client, &quot;nombre d&#x27;arguments=&quot;, args.length)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;process.client=&#x27;, process.client, &quot;número de argumentos=&quot;, args.length)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created(...args) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home created]&#x27;</span>, <span style="color:#a31515">&#x27;process.server=&#x27;</span>, process.server,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#000000">&#x27;process.client=&#x27;, process.client, &quot;nombre d&#x27;arguments=&quot;, args.length)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;process.client=&#x27;, process.client, &quot;número de argumentos=&quot;, args.length)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount(...args) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeMount]&#x27;<span style="color:#000000">, </span>&#x27;process.server=&#x27;<span style="color:#000000">, process.server,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#000000">&#x27;process.client=&#x27;, process.client, &quot;nombre d&#x27;arguments=&quot;, args.length)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;process.client=&#x27;, process.client, &quot;número de argumentos=&quot;, args.length)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted(...args) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home mounted]&#x27;</span>, <span style="color:#a31515">&#x27;process.server=&#x27;</span>, process.server,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#000000">&#x27;process.client=&#x27;, process.client, &quot;nombre d&#x27;arguments=&quot;, args.length)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;process.client=&#x27;, process.client, &quot;número de argumentos=&quot;, args.length)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>script<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 5: o componente de navegação é colocado na coluna da esquerda;
+  <li>linha 5: o componente de navegação está posicionado na coluna da esquerda;
   </li>
-  <li>linhas 7–9: um alerta é colocado na coluna direita;
+  <li>linhas 7-9: é colocado um alerta na coluna da direita;
   </li>
 </ul>
 
-<p>Na secção &lt;script&gt;, colocamos código nas funções do ciclo de vida da página [beforeCreate, created, beforeMount, beforeMounted]. Queremos saber quais são executadas pelo servidor []nuxt e quais pelo cliente [nuxt]. Vamos relembrar duas coisas:</p>
+<p>Na secção &lt;script&gt;, inserimos código nas funções do ciclo de vida da página [beforeCreate, created, beforeMount, beforeMounted]. Queremos saber quais são executadas pelo servidor []nuxt e quais pelo cliente [nuxt]. Recorde-se o seguinte:</p>
 <ul>
-  <li>quando uma página é solicitada — seja no arranque da aplicação (como na página [index]) ou manualmente pelo utilizador ao atualizar a página do navegador ou ao digitar um URL manualmente — ela é primeiro entregue pelo servidor [nuxt]. O servidor interpreta o código acima e executa o JavaScript que ele contém;
+  <li>quando uma página é solicitada, seja no arranque da aplicação, como é o caso da página [index], quer manualmente pelo utilizador que atualiza a página no navegador ou digita um URL manualmente, esta é entregue primeiro pelo servidor [nuxt]. Este interpreta o código acima e executa o JavaScript que nele está contido;
   </li>
-  <li>quando a página enviada pelo servidor [nuxt] chega ao navegador, chega com o código do lado do cliente [nuxt]. O código do lado do cliente, então, reexecuta o código acima;
+  <li>quando a página enviada pelo servidor [nuxt] chega ao navegador, chega com o código do cliente [nuxt]. Este interpreta novamente a página acima;
   </li>
-  <li>Utilizamos registos para acompanhar quem está a fazer o quê, a fim de compreender melhor este processo;
+  <li>através dos registos, pretendemos saber quem faz o quê para compreender melhor este processo;
   </li>
-  <li>Linhas 30–31: Utilizamos um objeto global [process] na função que existe tanto no servidor como no cliente:
+  <li>linhas 30-31: na função, utiliza-se um objeto global [process] que existe tanto no servidor como no cliente:
     <ul>
       <li>[process.server] é verdadeiro se o código for executado pelo servidor, falso caso contrário;
       </li>
       <li>[process.client] é verdadeiro se o código for executado pelo cliente, falso caso contrário;
       </li>
-      <li>Como a variável [process] não está declarada no código, somos obrigados a incluir a linha 14 para o [eslint]. A linha 16 é necessária porque, caso contrário, o [eslint] reporta um tipo diferente de erro devido à variável [process]. A linha 15 é necessária para permitir a utilização de [console] nas funções do ciclo de vida;
+      <li>uma vez que a variável [process] não está declarada no código, é necessário incluir a linha 14 para [eslint]. A linha [16] é necessária porque, caso contrário, [eslint] declara outro tipo de erro devido à variável [process]. A linha 15 é necessária para permitir a utilização de [console] nas funções do ciclo de vida;
       </li>
     </ul>
   </li>
-  <li>linha 29: também queremos saber se as funções de ciclo de vida recebem argumentos. Iremos, de facto, descobrir que [nuxt] passa informações para determinadas funções. Queremos saber se as funções de ciclo de vida estão entre elas;
+  <li>linha 29: queremos também saber se as funções do ciclo de vida recebem argumentos. Vamos descobrir, de facto, que [nuxt] transmite informações a determinadas funções. Queremos saber se as funções do ciclo de vida fazem parte dessas funções;
   </li>
-  <li>Repetimos o mesmo código para todas as quatro funções;
+  <li>repetimos o mesmo código para as quatro funções;
   </li>
 </ul>
-<h2 id="46-o-ficheiro-nuxtconfigjs">4.6. <span style="color: #4f81bd">O ficheiro [nuxt.config.js]</span></h2>
-<p>Este ficheiro controla a execução do projeto [dvp]. Foi descrito na página<a href="#nuxt01-config"><u><span style="color: #0563c1"> 33</span></u></a>.</p>
-<h2 id="47-executar-o-projeto">4.7. <span style="color: #4f81bd">Executar o projeto</span></h2>
+
+<h2 id="46-o-ficheiro-nuxtconfigjs">4.6. <span style="color: #4f81bd"><strong>O ficheiro [nuxt.config.js]</strong></span></h2>
+<p>É este ficheiro que controla a execução do projeto [dvp]. Foi descrito na página<a href="#nuxt01-config"><u><span style="color: #0563c1"> 33</span></u></a>.</p>
+<h2 id="47-execucao-do-projeto">4.7. <span style="color: #4f81bd">Execução do projeto</span></h2>
 <p>Executamos o projeto:</p>
 <p><img src="images/1000000000000307000000E286F6CC26.png" width="310" height="90" style="width:8.2cm;height:2.392cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000307000000E286F6CC26.png" /></p>
 <p>A página apresentada é a seguinte:</p>
 <p><img src="images/10000000000006D2000002CC1F192FC4.png" width="611" height="251" style="width:16.17cm;height:6.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006D2000002CC1F192FC4.png" /></p>
-<p>Uma vez carregada no navegador, a aplicação [nuxt] torna-se uma aplicação [vue] padrão. Por isso, não iremos abordar o comportamento do lado do cliente da aplicação [nuxt-01]. Este tema foi abordado no projeto [vuejs-11] no documento <a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">|Introdução ao </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">Framework</span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1"> VUE.JS </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">através de</span></u></a> exemplos|.</p>
-<p>A aplicação [nuxt] difere da aplicação [vue] em apenas dois aspetos:</p>
+<p>Uma vez instalada no navegador, a aplicação [nuxt] torna-se uma aplicação [vue] clássica. Por isso, não iremos comentar o funcionamento do cliente da aplicação [nuxt-01]. Isso já foi feito no projeto [vuejs-11] do documento <a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">|Introdução à estrutura </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">VUE.JS </span></u></a><a href="https://tahe.developpez.com/tutoriels-cours/vuejs"><u><span style="color: #0563c1">através de</span></u></a> um exemplo|.</p>
+<p>A aplicação [nuxt] difere da aplicação [vue] apenas em dois momentos:</p>
 <ul>
-  <li>a inicialização inicial da aplicação, que renderiza a página inicial;
+  <li>o arranque inicial da aplicação, que apresenta a página inicial;
   </li>
-  <li>sempre que o utilizador atualiza o navegador de qualquer forma;
+  <li>sempre que o utilizador provoca, de alguma forma, a atualização do navegador;
   </li>
 </ul>
 
-<p>Em ambos os casos:</p>
+<p>Nestes dois casos:</p>
 <ul>
-  <li>a página solicitada é servida pelo servidor;
+  <li>a página solicitada é fornecida pelo servidor;
   </li>
   <li>a página recebida é processada pelo cliente;
   </li>
 </ul>
 
-<p>Vamos analisar os registos de arranque da aplicação (F12 no navegador):</p>
+<p>Vejamos os registos do arranque da aplicação (F12 no navegador):</p>
 <p><img src="images/1000000000000472000001C59AF58089.png" width="569" height="226" style="width:15.05cm;height:5.99cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000472000001C59AF58089.png" /></p>
 <ul>
-  <li>em [1], os registos do servidor (process.server=true). Aparecem precedidos da etiqueta [Nuxt SSR] (SSR = Server Side Rendered);
+  <li>em [1], os registos do servidor (process.server=true). Aparecem precedidos da menção [Nuxt SSR] (SSR= Server Side Rendered);
   </li>
   <li>em [2], os registos do cliente no navegador (process.client=true);
   </li>
 </ul>
 
-<p>A partir destes registos, podemos deduzir que:</p>
+<p>A partir destes registos, pode-se deduzir que:</p>
 <ul>
-  <li>o <b>servidor </b>executa as funções do ciclo de vida [beforeCreate, created];
+  <li>o <b>servidor </b>executa as funções [beforeCreate, created] do ciclo de vida;
   </li>
-  <li>o <b>cliente </b>executa as funções do ciclo de vida [beforeCreate, created, beforeMount, mounted];
+  <li>o <b>cliente </b>executa as funções [beforeCreate, created, beforeMount, mounted] do ciclo de vida;
   </li>
   <li>o servidor processou a página <b>antes </b>do cliente;
   </li>
-  <li>em ambos os casos, nenhuma das funções executadas recebe quaisquer argumentos;
+  <li>em ambos os casos, nenhuma das funções executadas recebe argumentos;
   </li>
 </ul>
 
-<p>Agora, vamos analisar o código-fonte da página recebida (a opção [Código-fonte da página] no navegador):</p>
+<p>Agora, vejamos o código-fonte da página recebida (opção [Code source de la page] no navegador):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>!doctype<span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#000000"> </span>data-n-head-ssr<span style="color:#0000ff">&gt;</span></span></span>
@@ -1400,17 +1405,17 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>A primeira coisa que poderá notar é que o código HTML <b>recebido </b>reflete com precisão o que o utilizador vê. Este não era o caso das aplicações [Vue], em que o código-fonte apresentado era o código-fonte de um ficheiro HTML quase vazio. Era isso que o navegador tinha recebido. Em seguida, o cliente [Vue] assumia o controlo e construía a página que o utilizador esperava. Tinha então de ir ao separador [Inspector] nas ferramentas de programador do navegador (F12) para ver o código HTML da página apresentada;
+  <li>A primeira coisa que se pode notar é que o código HTML <b>recebido </b>reflete corretamente o que o utilizador vê. Não era esse o caso das aplicações [vue], nas quais o código-fonte apresentado era o código-fonte de um ficheiro HTML praticamente vazio. Era isso que o navegador tinha recebido. Em seguida, o cliente [vue] assumia o controlo e construía a página esperada pelo utilizador. Era então necessário aceder ao separador [inspecteur] das ferramentas de desenvolvimento do navegador (F12) para descobrir o código HTML da página apresentada;
   </li>
-  <li>linhas 57–67: este é o script que exibia os registos marcados com [Nuxt SSR]. Estes registos eram gerados no lado do servidor e os resultados eram incorporados num script incluído na página enviada;
+  <li>linhas 57-67: trata-se do script que apresentou os registos marcados com [Nuxt SSR]. Estes registos foram gerados no lado do servidor e os resultados foram incorporados num script incluído na página enviada;
   </li>
-  <li>linhas 68–71: os scripts que formam o código do lado do cliente executado no navegador;
+  <li>linhas 68-71: os scripts que constituem o cliente executado no navegador;
   </li>
 </ul>
 
-<p>Os scripts nas linhas 68–71 são executados e transformam a página recebida. Para ver a página que é, em última análise, apresentada ao utilizador, aceda ao separador [Inspector] nas ferramentas de programador do navegador (F12):</p>
-<p><img src="images/100000000000048E000001476F00465E.png" width="583" height="164" style="width:15.431cm;height:4.329cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000048E000001476F00465E.png" /></p>
-<p>Ao expandir a tag &lt;html&gt; [3], vê o seguinte conteúdo:</p>
+<p>Os scripts das linhas 68-71 são executados e transformam a página recebida. Para saber qual a página que acabou por ser apresentada ao utilizador, é necessário aceder ao separador [inspecteur] nas ferramentas de desenvolvimento do navegador (F12):</p>
+<p><img src="images/100000000000048E000001476F00465E.png" width="583" height="164" style="width:15.431cm;height:4.33cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000048E000001476F00465E.png" /></p>
+<p>Ao expandir a tag &lt;html&gt; [3], obtém-se o seguinte conteúdo:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>head<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">&lt;</span><span style="color:#800000">title</span><span style="color:#0000ff">&gt;</span>Introduction à [nuxt.js]<span style="color:#0000ff">&lt;/</span><span style="color:#800000">title</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1424,7 +1429,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">link</span><span style="color:#000000"> </span><span style="color:#ff0000">rel</span>=&quot;preload&quot;<span style="color:#000000"> </span><span style="color:#ff0000">href</span>=&quot;/nuxt-01/_nuxt/commons.app.js&quot;<span style="color:#000000"> </span><span style="color:#ff0000">as</span>=&quot;script&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">link</span><span style="color:#000000"> </span><span style="color:#ff0000">rel</span>=&quot;preload&quot;<span style="color:#000000"> </span><span style="color:#ff0000">href</span>=&quot;/nuxt-01/_nuxt/vendors.app.js&quot;<span style="color:#000000"> </span><span style="color:#ff0000">as</span>=&quot;script&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">link</span><span style="color:#000000"> </span><span style="color:#ff0000">rel</span>=&quot;preload&quot;<span style="color:#000000"> </span><span style="color:#ff0000">href</span>=&quot;/nuxt-01/_nuxt/app.js&quot;<span style="color:#000000"> </span><span style="color:#ff0000">as</span>=&quot;script&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">script</span><span style="color:#000000"> </span><span style="color:#ff0000">charset</span>=&quot;utf-8&quot;<span style="color:#000000"> </span><span style="color:#ff0000">src</span>=&quot;/nuxt-01/_nuxt/pages_index.js&quot;&gt;&lt;/<span style="color:#800000">script</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">script</span><span style="color:#000000"> </span><span style="color:#ff0000">charset</span>=&quot;utf-8&quot;<span style="color:#000000"> </span><span style="color:#ff0000">src</span>=&quot;/nuxt-01/_nuxt/pages_page1.js&quot;&gt;&lt;/<span style="color:#800000">script</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">script</span><span style="color:#000000"> </span><span style="color:#ff0000">charset</span>=&quot;utf-8&quot;<span style="color:#000000"> </span><span style="color:#ff0000">src</span>=&quot;/nuxt-01/_nuxt/pages_page2.js&quot;&gt;&lt;/<span style="color:#800000">script</span>&gt;</span></span>
@@ -1486,7 +1491,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">script</span><span style="color:#000000"> </span><span style="color:#ff0000">src</span>=&quot;/nuxt-01/_nuxt/commons.app.js&quot;<span style="color:#000000"> </span><span style="color:#ff0000">defer</span>=&quot;&quot;&gt;&lt;/<span style="color:#800000">script</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">script</span><span style="color:#000000"> </span><span style="color:#ff0000">src</span>=&quot;/nuxt-01/_nuxt/vendors.app.js&quot;<span style="color:#000000"> </span><span style="color:#ff0000">defer</span>=&quot;&quot;&gt;&lt;/<span style="color:#800000">script</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">script</span><span style="color:#000000"> </span><span style="color:#ff0000">src</span>=&quot;/nuxt-01/_nuxt/app.js&quot;<span style="color:#000000"> </span><span style="color:#ff0000">defer</span>=&quot;&quot;&gt;&lt;/<span style="color:#800000">script</span>&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">iframe</span><span style="color:#000000"> </span><span style="color:#ff0000">id</span>=&quot;mc-sidebar-container&quot;<span style="color:#000000"> ...</span>&gt;&lt;/<span style="color:#800000">iframe</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">iframe</span><span style="color:#000000"> </span><span style="color:#ff0000">id</span>=&quot;mc-topbar-container&quot;...&gt;<span style="color:#000000">  </span>&lt;/<span style="color:#800000">iframe</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">iframe</span><span style="color:#000000"> </span><span style="color:#ff0000">id</span>=&quot;mc-toast-container&quot;<span style="color:#000000"> ...</span>&gt;&lt;/<span style="color:#800000">iframe</span>&gt;</span></span>
@@ -1496,27 +1501,27 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>À primeira vista, a página apresentada nas linhas 19–59 parece ser idêntica à página recebida;
+  <li>à primeira vista, a página apresentada nas linhas 19-59 parece ser a mesma que a página recebida;
   </li>
-  <li>Linhas 14–16: Aparecem três novos scripts, um para cada uma das páginas da aplicação;
+  <li>linhas 14-16: surgem três novos scripts, um para cada uma das páginas da aplicação;
   </li>
-  <li>Linhas 76–79: Aparecem quatro elementos [iframe];
+  <li>linhas 76-79: surgem quatro [iframe];
   </li>
 </ul>
 
-<p>Linhas 33, 37 e 42: os links são problemáticos. Parecem ser links normais que, quando clicados, enviam um pedido ao servidor. No entanto, após a execução, verificamos que não é esse o caso: nenhum pedido é enviado ao servidor. Para compreender o motivo, precisamos de voltar ao separador [Inspector] do navegador:</p>
-<p><img src="images/10000000000004C7000001C856944240.png" width="489" height="182" style="width:12.942cm;height:4.824cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004C7000001C856944240.png" /></p>
-<p>Vemos que nos eventos [1, 2] foram associados aos links. São os scripts nas linhas 71–74 que associaram manipuladores de eventos aos links. Portanto:</p>
+<p>Nas linhas 33, 37 e 42, os links apresentam um problema. Parecem ser links normais que, quando clicados, enviam uma solicitação ao servidor. No entanto, durante a execução, verifica-se que isso não é verdade: não há qualquer solicitação enviada ao servidor. Para compreender porquê, é necessário voltar ao separador [inspecteur] do navegador:</p>
+<p><img src="images/10000000000004C7000001C856944240.png" width="489" height="183" style="width:12.942cm;height:4.83cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004C7000001C856944240.png" /></p>
+<p>Vemos que, em [1, 2], foram associados eventos aos links. Foram os scripts das linhas 71-74 que associaram os manipuladores de eventos aos links. Portanto:</p>
 <ul>
-  <li>a página apresentada pelo cliente é visualmente idêntica à enviada pelo servidor;
+  <li>a página apresentada ao cliente é visualmente idêntica à enviada pelo servidor;
   </li>
-  <li>foi adicionado comportamento dinâmico à página pelo cliente;
+  <li>foi adicionado um comportamento dinâmico à página pelo cliente;
   </li>
 </ul>
 
-<p>Agora, vamos solicitar a página [page1] digitando o URL manualmente [http://192.168.1.128:81/nuxt-01/page1]. Os registos ficam da seguinte forma:</p>
+<p>Agora, vamos solicitar a página [page1] digitando manualmente URL em vez de [http://192.168.1.128:81/nuxt-01/page1]. Os registos passam a ser os seguintes:</p>
 <p><img src="images/100000000000048B0000016161B446A2.png" width="582" height="177" style="width:15.392cm;height:4.673cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000048B0000016161B446A2.png" /></p>
-<p>Obtemos os mesmos resultados que para a página [index], mas para a [page1]. O código-fonte da página recebida é o seguinte:</p>
+<p>Obtenemos os mesmos resultados que para a página [index], mas para a [page1]. O código-fonte da página recebida é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>body<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span><span style="color:#000000"> </span>data-server-rendered<span style="color:#0000ff">=&quot;true&quot;</span><span style="color:#000000"> </span>id<span style="color:#0000ff">=&quot;__nuxt&quot;&gt;</span></span></span>
@@ -1546,7 +1551,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">                  <span style="color:#0000ff">&lt;/</span><span style="color:#800000">ul</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span> <span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span> <span style="color:#ff0000">class</span><span style="color:#0000ff">=&quot;col-10&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                  </span>&lt;<span style="color:#800000">div</span><span style="color:#000000"> </span><span style="color:#ff0000">role</span>=&quot;alert&quot;<span style="color:#000000"> </span><span style="color:#ff0000">aria-live</span>=&quot;polite&quot;<span style="color:#000000"> </span><span style="color:#ff0000">aria-atomic</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">class</span>=&quot;alert alert-primary&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                    Page 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                  <span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1565,7 +1570,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>body<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Obtemos o mesmo tipo de página que a página [index], mas com o alerta de visualização [Página 1] (linha 30). Linhas 41–44: o código do lado do cliente foi enviado juntamente com a página. Em última análise, solicitar manualmente um URL é <strong>o mesmo</strong> que reiniciar a aplicação. A única diferença é que a página apresentada não é necessariamente a página inicial; é aquela que foi solicitada. Assim que a página é recebida, o cliente assume o controlo. O servidor deixará de ser contactado, a menos que o utilizador decida o contrário.</p>
+<p>Obtém-se o mesmo tipo de página que a página [index], mas com o alerta da vista [Page 1] (linha 30). Nas linhas 41-44, o código do cliente foi devolvido juntamente com a página. Em suma, solicitar manualmente uma URL <strong>equivale</strong> a reiniciar a aplicação. Apenas a página apresentada não é necessariamente a página inicial, mas sim aquela que foi solicitada. Assim que a página é recebida, é o cliente que assume o controlo. O servidor não será mais solicitado, a menos que o utilizador decida o contrário.</p>
 
 
 

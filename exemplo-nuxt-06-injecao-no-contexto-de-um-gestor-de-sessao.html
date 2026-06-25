@@ -18,7 +18,7 @@
         <link rel="prev" href="exemplo-nuxt-05-persistencia-do-store-com-um-cookie-de-sessao.html">
       
       
-        <link rel="next" href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html">
+        <link rel="next" href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão - Uma introdução ao framework NUXT.JS através de exemplos</title>
+        <title>9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão - Uma introdução ao framework NUXT.JS através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+              9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introducao-a-estrutura-nuxtjs.html" class="md-nav__link">
+      <a href="introducao-ao-framework-nuxtjs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introdução à estrutura NUXT.JS
+    1. Introdução ao framework NUXT.JS
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-01-roteamento-e-navegacao.html" class="md-nav__link">
+      <a href="exemplo-nuxt-01-encaminhamento-e-navegacao.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Exemplo [nuxt-02]: Páginas do servidor e do cliente
+    5. Exemplo [nuxt-02]: páginas do servidor e do cliente
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Exemplo [nuxt-04]: Manutenção de uma sessão cliente/servidor
+    7. Exemplo [nuxt-04]: manutenção de uma sessão cliente/servidor
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Exemplo [nuxt-05]: Persistência do store com um cookie de sessão
+    8. Exemplo [nuxt-05]: persistência do store com um cookie de sessão
   
 
     
@@ -535,7 +537,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -553,7 +555,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -579,10 +581,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#91-visao-geral" class="md-nav__link">
+  <a href="#91-presentation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.1. Visão geral
+        9.1. Présentation
       
     </span>
   </a>
@@ -590,10 +592,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#92-o-conceito-de-um-plugin-nuxt" class="md-nav__link">
+  <a href="#92-o-conceito-de-plugin-nuxt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.2. O conceito de um plugin [nuxt]
+        9.2. o conceito de plugin [nuxt]
       
     </span>
   </a>
@@ -656,10 +658,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#98-executar-o-projeto" class="md-nav__link">
+  <a href="#98-execucao-do-projeto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.8. Executar o projeto
+        9.8. Execução do projeto
       
     </span>
   </a>
@@ -667,10 +669,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#99-conclusao" class="md-nav__link">
+  <a href="#99-conclusion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.9. Conclusão
+        9.9. Conclusion
       
     </span>
   </a>
@@ -692,14 +694,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
+      <a href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -719,14 +721,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-08-middleware-de-roteamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-08-middlewares-de-encaminhamento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -753,7 +755,7 @@
   <span class="md-ellipsis">
     
   
-    12. Exemplo [nuxt-09]: Controlo da navegação
+    12. Exemplo [nuxt-09]: controlo da navegação
   
 
     
@@ -773,14 +775,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-10-asyncdata-e-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-10-asyncdata-e-a-carregar.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Exemplo [nuxt-10]: asyncData e carregamento
+    13. Exemplo [nuxt-10]: asyncData e «a carregar»
   
 
     
@@ -800,14 +802,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -827,14 +829,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-12-pedidos-http-com-axios.html" class="md-nav__link">
+      <a href="exemplo-nuxt-12-solicitacoes-http-com-axios.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Exemplo [nuxt-12]: Pedidos HTTP com axios
+    15. Exemplo [nuxt-12]: solicitações HTTP com axios
   
 
     
@@ -854,14 +856,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html" class="md-nav__link">
+      <a href="exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -881,14 +883,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html" class="md-nav__link">
+      <a href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Exemplo [nuxt-20]: Portar o exemplo [vuejs-22]
+    17. Exemplo [nuxt-20]: adaptação do exemplo [vuejs-22]
   
 
     
@@ -918,19 +920,20 @@
 
 
 
-<h1 id="9-exemplo-nuxt-06-injecao-no-contexto-de-um-gestor-de-sessao">9. <span style="color: #365f91">Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão</span></h1>
-<h2 id="91-visao-geral">9.1. <span style="color: #4f81bd">Visão geral</span></h2>
-<p>O exemplo [nuxt-05] mostrou que o store pode ser mantido mesmo quando o utilizador força chamadas ao servidor. Os elementos do store são reativos, pelo que, se forem integrados nas vistas, essas vistas reagem às alterações no store. Também poderá querer manter elementos durante as trocas cliente/servidor sem que estes sejam reativos, simplesmente porque não são apresentados pelas vistas. Pode então armazená-los na sessão sem que estejam no store.</p>
-<p>O store é facilmente acessível através de propriedades como [context.app.$store] fora das vistas ou [this.$store] dentro das vistas. Gostaríamos de algo semelhante para a sessão, algo como [context.app.$session] ou [this.$session]. Veremos que isso é possível graças ao conceito de injeção. No entanto, não podemos injetar objetos no contexto, apenas funções. Esta função estará então disponível através das expressões [context.app.$session<strong><span style="color: #c9211e">()</span></strong>] ou [this.$session<strong><span style="color: #c9211e">()</span></strong>].</p>
+<h1 id="9-exemplo-nuxt-06-injecao-no-contexto-de-um-gestor-de-sessao">9. <span style="color: #365f91">Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão</span></h1>
+<h2 id="91-presentation">9.1. <span style="color: #4f81bd">Présentation</span></h2>
+<p>O exemplo [nuxt-05] demonstrou que é possível manter o store mesmo quando o utilizador força chamadas ao servidor. Os elementos do armazenamento são dinâmicos, de modo que, se forem integrados em vistas, estas reajam às alterações no armazenamento. Também se pode querer manter elementos ao longo das trocas cliente/servidor sem, no entanto, querer que sejam dinâmicos, simplesmente porque não são apresentados pelas vistas. É então possível armazená-los na sessão sem que, por isso, estejam no armazenamento.</p>
+<p>O armazenamento é facilmente acessível através de propriedades como [context.app.$store] fora das vistas ou [this.$store] nas vistas. Gostaríamos de ter algo semelhante para a sessão, algo como [context.app.$session] ou [this.$session]. Vamos ver que isso é possível graças ao conceito de injeção. No entanto, não é possível injetar objetos no contexto, apenas funções. Esta ficará então disponível através das expressões [context.app.$session()] ou [this.$session()].</p>
 <p>Por fim, vamos apresentar o conceito [nuxt] de [plugin].</p>
-<p>O exemplo [nuxt-06] é inicialmente criado através da clonagem do projeto [nuxt-05]:</p>
+<p>O exemplo [nuxt-06] é obtido inicialmente através da cópia do projeto [nuxt-05]:</p>
 <p><img src="images/10000000000001640000024717468ECB.png" width="142" height="233" style="width:3.769cm;height:6.172cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001640000024717468ECB.png" /></p>
 <ul>
-  <li>Em [1], vamos adicionar uma pasta [plugins];
+  <li>no [1], iremos adicionar uma pasta [plugins];
   </li>
 </ul>
-<h2 id="92-o-conceito-de-um-plugin-nuxt">9.2. <span style="color: #4f81bd">O conceito de um plugin [nuxt]</span></h2>
-<p>[nuxt] refere-se a [plugin] como qualquer código executado quando a aplicação é iniciada, mesmo antes da função [nuxtServerInit] ser executada pelo servidor, que até agora era a primeira função do utilizador a ser executada. Os plugins da aplicação devem ser declarados na chave [plugins] do ficheiro de configuração [nuxt.config.js]:</p>
+
+<h2 id="92-o-conceito-de-plugin-nuxt">9.2. <span style="color: #4f81bd">o conceito de plugin [nuxt]</span></h2>
+<p>[nuxt] designa como [plugin] todo o código executado no arranque da aplicação, antes mesmo da execução da função [nuxtServerInit] pelo servidor, que até agora era a primeira função de utilizador a ser executada. Os plugins da aplicação devem ser declarados na chave [plugins] do ficheiro de configuração [nuxt.config.js]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008000">/*</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Plugins to load before mounting the App</span></span>
@@ -942,17 +945,17 @@
 </code></pre></div>
 
 <ul>
-  <li>linhas 5-6: um plugin é identificado pelo seu caminho [src] e pelo seu modo de execução [mode]. [mode] pode ter três valores:
+  <li>linhas 5-6: um plugin é identificado pelo seu caminho [src] e pelo seu modo de execução [mode]. [mode] pode assumir três valores:
     <ul>
       <li>[client]: o plugin deve ser executado apenas no lado do cliente;
       </li>
       <li>[server]: o plugin deve ser executado apenas no lado do servidor;
       </li>
-      <li>A chave [mode] está em falta: neste caso, o plugin deve ser executado tanto no lado do cliente como no lado do servidor;
+      <li>ausência da chave [mode]: neste caso, o plugin deve ser executado tanto no lado do cliente como no lado do servidor;
       </li>
     </ul>
   </li>
-  <li>linhas 5-6: colocámos os nossos dois plugins numa pasta [plugins]. Isto não é obrigatório. Os plugins podem ser colocados em qualquer local da estrutura de diretórios do projeto. Da mesma forma, os nomes das subpastas [client, server] são arbitrários neste caso;
+  <li>linhas 5-6: colocámos os nossos dois plugins numa pasta [plugins]. Não há qualquer obrigação de o fazer. Os plugins podem ser colocados em qualquer local da árvore de pastas do projeto. Da mesma forma, os nomes das subpastas [client, server] são, neste caso, arbitrários;
   </li>
 </ul>
 
@@ -962,87 +965,87 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span> <span style="color:#0000ff">default</span> (context, inject) =&gt; {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// server session management</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// is there an existing session?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão da sessão do servidor</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// existe alguma sessão?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">let</span> value = context.app.$cookies.get(<span style="color:#a31515">&#x27;session&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (!value) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// new session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// nova sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&quot;[plugin session server], démarrage d&#x27;une nouvelle session&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    value = initValue</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  } <span style="color:#0000ff">else</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// existing session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sessão existente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&quot;[plugin session server], reprise d&#x27;une session existante&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// session definition</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// definição da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> session = {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// session content</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// conteúdo da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    value,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// save the session in a cookie</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// armazenamento da sessão num cookie</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    save(context) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$cookies.set(<span style="color:#a31515">&#x27;session&#x27;</span>, <span style="color:#0000ff">this</span>.value, { path: context.base, maxAge: context.env.maxAge })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// we inject a function into [context, Vue] that will render the current session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// injecta-se uma função em [context, Vue] que tornará a sessão atual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  inject(<span style="color:#a31515">&#x27;session&#x27;</span>, () =&gt; session)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// initial session value</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// valor inicial da sessão</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span> initValue = {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  initSessionDone: <span style="color:#0000ff">false</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>Linha 2: Os plugins são executados sempre que há um pedido ao servidor: no arranque e sempre que o utilizador força um pedido ao servidor ao introduzir manualmente um URL:
+  <li>linha 2: os plugins são executados sempre que há uma chamada ao servidor: no arranque e sempre que o utilizador força uma chamada ao servidor digitando manualmente um URL:
     <ul>
-      <li>primeiro, o(s) plugin(s) do servidor são executados;
+      <li>primeiro, o(s) plugin(s) do servidor é(são) executado(s);
       </li>
-      <li>assim que o navegador do cliente receber a resposta do servidor, é a vez do(s) plugin(s) do cliente serem executados;
+      <li>quando o navegador do cliente recebe a resposta do servidor, é a vez do(s) plugin(s) do cliente ser(em) executado(s);
       </li>
     </ul>
   </li>
-  <li>Linha 2: Todos os plugins, sejam do lado do cliente ou do servidor, recebem dois parâmetros:
+  <li>linha 2: qualquer plugin, seja do cliente ou do servidor, recebe dois parâmetros:
     <ul>
-      <li>[context]: o contexto do servidor ou do cliente, dependendo de qual está a executar o plugin;
+      <li>[context]: o contexto do servidor ou do cliente, consoante quem executa o plugin;
       </li>
-      <li>[inject]: uma função que permite que uma função seja injetada no contexto do servidor ou do cliente;
+      <li>[inject]: uma função que permite injetar uma função no contexto do servidor ou do cliente;
       </li>
     </ul>
   </li>
-  <li>O objetivo do plugin [server / session] é duplo:
+  <li>o objetivo do plugin [server / session] é duplo:
     <ul>
-      <li>definir uma sessão (linhas 16–23);
+      <li>definir uma sessão (linhas 16-23);
       </li>
-      <li>Definir uma função [$session] dentro do contexto que retorna a sessão da linha 16. A linha 25 faz isso;
+      <li>definir, dentro desse contexto, uma função [$session] que irá devolver, como resultado, a sessão da linha 16. É a linha 25 que faz isso;
       </li>
     </ul>
   </li>
-  <li>linhas 16–23: a sessão irá encapsular os seus dados no objeto [value] na linha 18;
+  <li>linhas 16-23: a sessão encapsulará os seus dados no objeto [value] da linha 18;
   </li>
-  <li>linhas 20–22: possui uma função [save] que recebe um objeto [context] como parâmetro. O código de chamada fornece este contexto. Com ele, a função [save] guarda o valor da sessão, o objeto [value], no cookie da sessão;
+  <li>linhas 20-22: dispõe de uma função [save] que recebe como parâmetro um objeto [context]. É o código chamador que lhe fornece esse contexto. Com este, a função [save] guarda o valor da sessão, o objeto [value], no cookie de sessão;
   </li>
-  <li>linha 6: quando o plugin [server / session] é executado, ele verifica primeiro se o servidor recebeu um cookie de sessão;
+  <li>linha 6: quando o plugin [server / session] é executado, começa por verificar se o servidor recebeu um cookie de sessão;
     <ul>
-      <li>se sim, o objeto [value] da linha 6 representa o valor da sessão, o conjunto de dados encapsulados nele;
+      <li>se sim, o objeto [value] da linha 6 representa o valor da sessão, ou seja, o conjunto de dados nela encapsulados;
       </li>
-      <li>caso contrário, nas linhas 7–11, definimos o valor inicial da sessão. Este será o objeto [initValue] nas linhas 29–31. Os elementos da sessão serão definidos na função [nuxtServerInit], que é executada após o plugin do servidor;
+      <li>caso contrário, nas linhas 7-11, define-se o valor inicial da sessão. Este será o objeto [initValue] das linhas 29-31. Os elementos da sessão serão definidos na função [nuxtServerInit], que é executada após o plugin do servidor;
       </li>
     </ul>
   </li>
-  <li>linha 18: a notação [value] é uma abreviatura da notação [value:value]. O [value] à esquerda é o nome de uma chave de objeto; o [value] à direita é o objeto [value] declarado na linha 6;
+  <li>linha 18: a notação [value] é um atalho para a notação [value:value]. O [value] à esquerda é o nome de uma chave de objeto; o [value] à direita é o objeto [value] declarado na linha 6;
   </li>
-  <li>linha 25: quando esta linha é alcançada, a sessão foi criada porque não existia, ou recuperada da solicitação HTTP do navegador do cliente;
+  <li>linha 25: quando se chega a esta linha, a sessão foi criada porque não existia, ou foi recuperada a partir da solicitação HTTP do navegador do cliente;
   </li>
-  <li>linha 25: injetamos uma nova função no contexto do servidor:
+  <li>linha 25: insere-se no contexto do servidor uma nova função:
     <ul>
-      <li>o primeiro parâmetro de [inject] é o nome da função que está a ser criada, neste caso «session». O [nuxt] irá, na verdade, atribuir-lhe o nome «$session»;
+      <li>o primeiro parâmetro de [inject] é o nome da função que se está a criar, neste caso «session». [nuxt] irá, na verdade, atribuir-lhe o nome «$session»;
       </li>
       <li>o segundo parâmetro é a definição da função. Aqui, a função [$session]
         <ul>
-          <li>não aceitará quaisquer parâmetros;
+          <li>não aceitará nenhum parâmetro;
           </li>
-          <li>retorna o objeto [session] da linha 16;
+          <li>devolverá o objeto [session] da linha 16;
           </li>
         </ul>
       </li>
@@ -1050,177 +1053,180 @@
   </li>
   <li>assim que o plugin for executado:
     <ul>
-      <li>a função [$session] fica disponível em [<b>context.app.$session</b>] sempre que o objeto [context] estiver disponível, ou em [<b>this.$session</b>] numa vista ou no armazenamento [vuex];
+      <li>a função [$session] fica disponível em [context.app.$session], onde o objeto [context] está disponível, ou o [this.$session] numa vista ou no store [vuex];
       </li>
-      <li>a função [$session] retorna um objeto [session] com uma única chave [value];
+      <li>a função [$session] devolve um objeto [session] com uma chave única [value];
       </li>
-      <li>Após a criação inicial da sessão, o objeto [value] tem apenas uma chave [initStoreDone] (linhas 29–31). A chave [initStoreDone:false] indica que o store ainda não foi adicionado à sessão. Isto será feito pela função [nuxtServerInit];
+      <li>na criação inicial da sessão, o objeto [value] tem apenas uma chave [initStoreDone] (linhas 29-31). A chave [initStoreDone:false] serve para indicar que o store ainda não foi colocado na sessão. Isso será feito pela função [nuxtServerInit];
       </li>
     </ul>
   </li>
 </ul>
-<h2 id="94-inicializacao-da-sessao">9.4. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">Inicialização da sessão</span></strong></span></h2>
-<p>Assim que o plugin [session / server] for executado pelo servidor, o servidor executará o seguinte script [store / index.js]:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
+
+<h2 id="94-inicializacao-da-sessao">9.4. <span style="color: #4f81bd">Inicialização da sessão</span></h2>
+<p>Assim que o plugin [session / server] for executado pelo servidor, este irá executar o seguinte script [store / index.js]:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span> <span style="color:#0000ff">const</span> state = () =&gt; ({</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// meter</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// contador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  counter: 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">})</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span> <span style="color:#0000ff">const</span> mutations = {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// increment counter by one [inc] value</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// incremento do contador em um valor [inc]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  increment(state, inc) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    state.counter += inc</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// state replacement</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// substituição do estado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  replace(state, newState) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> (<span style="color:#0000ff">const</span> attr <span style="color:#0000ff">in</span> newState) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      state[attr] = newState[attr]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span> <span style="color:#0000ff">const</span> actions = {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">async</span> nuxtServerInit(store, context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// who executes this code?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;nuxtServerInit, client=&#x27;</span>, process.client, <span style="color:#a31515">&#x27;serveur=&#x27;</span>, process.server, <span style="color:#a31515">&#x27;env=&#x27;</span>, context.env)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// waiting for a promise to be fulfilled</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// aguarda-se o fim de uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">await</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// this is normally an asynchronous function</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate it with a one-second wait</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// normalmente, aqui temos uma função assíncrona</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simulamo-la com uma espera de um segundo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(() =&gt; {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// init session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// inicializar sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        initSession(store, context)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// success</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// sucesso</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        resolve()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 1000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span> initSession(store, context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// store is the blind to be initialized</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// retrieve the session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// store é a variável a ser inicializada</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// recuperamos a sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> session = context.app.$session()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// has the session already been initiated?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// A sessão já foi inicializada?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (!session.value.initSessionDone) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start a new blind</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// inicia-se um novo armazenamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&quot;nuxtServerInit, initialisation d&#x27;une nouvelle session&quot;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// initialize the blind</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// inicializa-se o armazenamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    store.commit(<span style="color:#a31515">&#x27;increment&#x27;</span>, 77)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// put the blind in the session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// coloca-se o armazenamento na sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    session.value.store = store.state</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// initialize a new session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// está a ser inicializada uma nova sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    session.value.somethingImportant = { x: 2, y: 4 }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// the session is now initialized</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// a sessão está agora inicializada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    session.value.initSessionDone = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  } <span style="color:#0000ff">else</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&quot;nuxtServerInit, reprise d&#x27;un store existant&quot;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// update the store with the session store</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// atualiza-se o armazenamento com o armazenamento da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    store.commit(<span style="color:#a31515">&#x27;replace&#x27;</span>, session.value.store)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// save the session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a sessão é guardada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  session.save(context)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(<span style="color:#a31515">&#x27;initSession terminé, store=&#x27;</span>, store.state, <span style="color:#a31515">&#x27;session=&#x27;</span>, session.value)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Em comparação com o store no projeto [nuxt-05], apenas a função [initSession] (anteriormente <em>initStore</em>) nas linhas 38–60 foi alterada:</p>
+<p>Em relação ao store do projeto [nuxt-05], apenas a função [initSession] (anteriormente <em>initStore</em>) das linhas 38 a 60 sofre alterações:</p>
 <ul>
-  <li>linha 42: recuperamos a sessão utilizando a função [$session], que foi injetada no contexto do servidor;
+  <li>linha 42: recupera-se a sessão através da função [$session], que foi inserida no contexto do servidor;
   </li>
-  <li>linha 44: verificamos se a sessão já foi inicializada;
+  <li>linha 44: verifica-se se a sessão já foi inicializada;
   </li>
-  <li>linhas 45–54: se não:
+  <li>linhas 45-54: se não for o caso:
     <ul>
       <li>linha 48: o store é inicializado;
       </li>
       <li>linha 50: o estado do armazenamento é colocado na sessão;
       </li>
-      <li>linha 52: adicionamos outro objeto [somethingImportant] à sessão. Este objeto não fará parte do armazenamento;
+      <li>linha 52: adiciona-se outro objeto [somethingImportant] à sessão. Este não fará parte do armazenamento;
       </li>
-      <li>linha 54: observamos que a sessão está agora inicializada;
+      <li>linha 54: regista-se que a sessão está agora inicializada;
       </li>
     </ul>
   </li>
-  <li>linhas 55–59: se a sessão já estava inicializada:
+  <li>linhas 55-59: se a sessão já estivesse inicializada:
     <ul>
       <li>linha 58: o novo armazenamento é inicializado com o conteúdo da sessão;
       </li>
     </ul>
   </li>
-  <li>linha 61: a sessão é guardada no cookie de sessão. Note-se que isto implica incluir o cookie na resposta HTTP que o servidor enviará ao navegador do cliente;
+  <li>linha 61: a sessão é guardada no cookie de sessão. Recorde-se que isto consiste em colocar o cookie na resposta HTTP que o servidor irá enviar ao navegador do cliente;
   </li>
 </ul>
+
 <h2 id="95-o-plugin-client-session-do-cliente">9.5. <span style="color: #4f81bd">O plugin [client / session] do cliente</span></h2>
-<p>Assim que o servidor tiver executado os scripts [plugins / server / session] e [store / index], enviará uma das páginas [index, page1] para o navegador do cliente. A resposta HTTP do servidor incluirá o cookie de sessão. Assim que a página for recebida pelo navegador do cliente, os scripts do lado do cliente incorporados na página serão executados. O plugin [client / session] será então executado:</p>
+<p>Assim que o servidor tiver executado os scripts [plugins / server / session] e [store / index], enviará uma das páginas [index, page1] para o navegador do cliente. Na resposta HTTP do servidor, estará presente o cookie de sessão. Assim que a página for recebida pelo navegador do cliente, os scripts do cliente incorporados na página serão executados. O plugin [client / session] será então executado:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span> <span style="color:#0000ff">default</span> (context, inject) =&gt; {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// customer session management</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the session necessarily exists, initialized by the server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão da sessão do cliente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a sessão existe necessariamente, inicializada pelo servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span>&#x27;[plugin session client], reprise de la session du serveur&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// session definition</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// definição da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> session = {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// session content</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// conteúdo da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    value: context.app.$cookies.get(<span style="color:#a31515">&#x27;session&#x27;</span>),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// save the session in a cookie</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// armazenamento da sessão num cookie</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    save(context) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$cookies.set(<span style="color:#a31515">&#x27;session&#x27;</span>, <span style="color:#0000ff">this</span>.value, { path: context.base, maxAge: context.env.maxAge })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// we inject a function into [context, Vue] that will render the current session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// injecta-se uma função em [context, Vue] que tornará a sessão atual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  inject(<span style="color:#a31515">&#x27;session&#x27;</span>, () =&gt; session)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>Quando o plugin do cliente é executado, o cookie de sessão já foi recebido pelo navegador do cliente;
+  <li>quando o plugin do cliente é executado, o cookie de sessão já foi recebido pelo navegador do cliente;
   </li>
-  <li>o objetivo do plugin [client] é também injetar uma função [$session] no contexto do cliente. Esta função retornaria a sessão enviada pelo servidor;
+  <li>o objetivo do plugin [client] é também injetar uma função [$session] no contexto do cliente. Esta função renderia a sessão enviada pelo servidor;
   </li>
-  <li>linha 19: a função injetada [$session] irá devolver a sessão das linhas 9–16;
+  <li>linha 19: a função injetada [$session] irá restituir a sessão das linhas 9-16;
   </li>
-  <li>Linhas 9–16: O objeto [session] gerido pelo cliente. Esta será uma cópia da sessão enviada pelo servidor;
+  <li>linhas 9 a 16: o objeto [session] gerido pelo cliente. Será uma cópia da sessão enviada pelo servidor;
   </li>
-  <li>linha 11: o valor da sessão do cliente é recuperado do cookie de sessão enviado pelo servidor [nuxt];
+  <li>linha 11: o valor da sessão do cliente é obtido a partir do cookie de sessão enviado pelo servidor [nuxt];
   </li>
-  <li>linhas 13–15: tal como na sessão do servidor, a sessão do cliente possui uma função [save] que permite que o valor da sessão, [this.value] na linha 14, seja guardado no cookie de sessão armazenado no navegador;
+  <li>linhas 13-15: tal como na sessão do servidor, a sessão do cliente possui uma função [save] que permite guardar o valor da sessão, [this.value] (linha 14), no cookie de sessão armazenado no navegador;
   </li>
 </ul>
+
 <h2 id="96-a-pagina-index">9.6. <span style="color: #4f81bd">A página [index]</span></h2>
 <p>A página [index] evolui da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- page [index] --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- página [index] --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">template</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">&lt;</span><span style="color:#800000">b-alert</span> <span style="color:#ff0000">show</span> <span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;warning&quot;&gt;</span> Home - session= <span style="font-weight:bold">{{</span> <span style="color:#800080">jsonSession</span> <span style="font-weight:bold">}}</span>, counter= <span style="font-weight:bold">{{</span> <span style="color:#800080">$store.state.counter</span> <span style="font-weight:bold">}}</span> <span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-alert</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- bouton --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- botão --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-button</span><span style="color:#000000"> </span><span style="color:#ff0000">@click</span>=&quot;incrementCounter&quot;<span style="color:#000000"> </span><span style="color:#ff0000">class</span>=&quot;ml-3&quot;<span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;primary&quot;&gt;<span style="color:#000000">Incrémenter</span>&lt;/<span style="color:#800000">b-button</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Home&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
@@ -1230,35 +1236,35 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">return</span> JSON.stringify(<span style="color:#0000ff">this</span>.$session().value)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home created], session=&#x27;</span>, <span style="color:#0000ff">this</span>.$session().value)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeMount]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home mounted]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// event management</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  methods: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    incrementCounter() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      console.log(<span style="color:#a31515">&#x27;incrementCounter&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// counter increment of 1</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// incremento do contador em 1</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.$store.commit(<span style="color:#a31515">&#x27;increment&#x27;</span>, 1)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// session modification</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// alteração da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">const</span> session = <span style="color:#0000ff">this</span>.$session()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      session.value.store = <span style="color:#0000ff">this</span>.$store.state</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      session.value.somethingImportant.x++</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      session.value.somethingImportant.y++</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// save session in session cookie</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gravação da sessão no cookie de sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      session.save(<span style="color:#0000ff">this</span>.$nuxt.context)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -1266,56 +1272,56 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>script<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Tenha em mente que esta página é executada tanto no servidor como no cliente.</p>
+<p>É importante lembrar que esta página é executada tanto no lado do servidor como no lado do cliente.</p>
 <ul>
-  <li>Linha 8: Agora exibimos tanto a sessão como a loja;
+  <li>linha 8: agora são apresentados tanto a sessão como o armazenamento;
   </li>
-  <li>linha 30: [jsonSession] é uma propriedade calculada que devolve a cadeia JSON do valor da sessão;
+  <li>linha 30: [jsonSession] é uma propriedade calculada que transforma a cadeia jSON no valor da sessão;
   </li>
-  <li>linha 41: exibimos o valor da sessão utilizando a função injetada [this.$session]. Esta existe tanto no contexto do servidor como no do cliente;
+  <li>linha 41: exibe-se o valor da sessão utilizando a função injetada [this.$session]. Esta existe tanto no contexto do servidor como no do cliente;
   </li>
-  <li>linha 53: o método [incrementCounter] é executado apenas no lado do cliente;
+  <li>linha 53: o método [incrementCounter] só é executado no lado do cliente;
   </li>
-  <li>Linha 56: O contador cego é incrementado e exibido como antes;
+  <li>linha 56: o contador da loja é incrementado e apresentado como anteriormente;
   </li>
-  <li>linha 58: a sessão é recuperada utilizando a função injetada [this.$session];
+  <li>linha 58: recupera-se a sessão através da função injetada [this.$session];
   </li>
   <li>linha 59: o armazenamento da sessão é atualizado;
   </li>
-  <li>linhas 60–61: incrementamos os atributos da sessão [somethingImportant.x, somethingImportant.y]. Isto serve apenas para mostrar que uma sessão pode ser usada para transportar dados além do armazenamento;
+  <li>linhas 60-61: incrementam-se os atributos [somethingImportant.x, somethingImportant.y] da sessão. Isto apenas para mostrar que uma sessão pode servir para transportar outros dados além do armazenamento;
   </li>
-  <li>linha 63: a sessão é guardada no cookie de sessão armazenado no navegador. Numa vista do cliente, o contexto da sessão está disponível em [this.$nuxt.context];
+  <li>linha 63: a sessão é guardada no cookie de sessão armazenado no navegador. Numa perspetiva do cliente, o contexto deste está disponível em [this.$nuxt.context];
   </li>
 </ul>
 
-<p>O objetivo da página [index] é demonstrar que a sessão não é reativa, ao passo que o armazenamento é. Quando incrementamos os elementos da sessão, vemos que a vista não é atualizada. A vista [page1] apresenta uma solução para este problema.</p>
+<p>O objetivo da página [index] é mostrar que a sessão não é reativa, ao passo que o armazenamento (store) o é. Ao incrementarmos os elementos da sessão, verificaremos que a vista não é atualizada. A vista [page1] apresenta uma solução para este problema.</p>
 <h2 id="97-a-pagina-page1">9.7. <span style="color: #4f81bd">A página [page1]</span></h2>
-<p>A página [page1] é criada copiando a página [index] e, em seguida, modificando-a ligeiramente:</p>
+<p>A página [page1] é obtida através da cópia da página [index] e, posteriormente, ligeiramente modificada:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- page [index] --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- página [index] --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">template</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">&lt;</span><span style="color:#800000">b-alert</span> <span style="color:#ff0000">show</span> <span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;warning&quot;&gt;</span> Page1 - session= <span style="font-weight:bold">{{</span> <span style="color:#800080">jsonSession</span> <span style="font-weight:bold">}}</span>, counter= <span style="font-weight:bold">{{</span> <span style="color:#800080">$store.state.counter</span> <span style="font-weight:bold">}}</span> <span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-alert</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- bouton --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- botão --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-button</span><span style="color:#000000"> </span><span style="color:#ff0000">@click</span>=&quot;incrementCounter&quot;<span style="color:#000000"> </span><span style="color:#ff0000">class</span>=&quot;ml-3&quot;<span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;primary&quot;&gt;<span style="color:#000000">Incrémenter</span>&lt;/<span style="color:#800000">b-button</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Page1&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
@@ -1330,37 +1336,37 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">return</span> JSON.stringify(<span style="color:#0000ff">this</span>.session.value)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// set the session in the page&#x27;s reactive properties</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// colocamos a sessão nas propriedades reativas da página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">this</span>.session = <span style="color:#0000ff">this</span>.$session()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[page1 created], session=&#x27;</span>, <span style="color:#0000ff">this</span>.session.value)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 beforeMount]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[page1 mounted]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// event management</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  methods: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    incrementCounter() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      console.log(<span style="color:#a31515">&#x27;incrementCounter&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// counter increment of 1</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// incremento do contador em 1</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.$store.commit(<span style="color:#a31515">&#x27;increment&#x27;</span>, 1)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// session modification</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// alteração da sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.session.value.store = <span style="color:#0000ff">this</span>.$store.state</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.session.value.somethingImportant.x++</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.session.value.somethingImportant.y++</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// save session in session cookie</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gravação da sessão no cookie de sessão</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.session.save(<span style="color:#0000ff">this</span>.$nuxt.context)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -1369,96 +1375,97 @@
 </code></pre></div>
 
 <ul>
-  <li>linha 47: a principal diferença é que estamos a adicionar a sessão atual às propriedades da página (linhas 29–33). Isto tornará a sessão reativa. Quando a função [incrementCounter] incrementar os elementos da sessão, a vista [page1] será atualizada;
+  <li>linha 47: a principal diferença reside no facto de se colocar a sessão atual nas propriedades da página (linhas 29-33). Isto fará com que, a partir de agora, a sessão passe a ser reativa. Quando a função [incrementCounter] incrementar os elementos da sessão, a vista [page1] será atualizada;
   </li>
 </ul>
-<h2 id="98-executar-o-projeto">9.8. <span style="color: #4f81bd">Executar o projeto</span></h2>
-<p>Antes de executar o projeto, verifique o cookie de sessão do seu navegador e, se existir, elimine-o para que o servidor crie uma nova sessão:</p>
-<p><img src="images/10000000000005B000000269DCC3E5FE.png" width="437" height="185" style="width:11.561cm;height:4.898cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005B000000269DCC3E5FE.png" /></p>
-<p>Agora vamos solicitar a URL [http://localhost:81/nuxt-06/]:</p>
-<p><img src="images/100000000000092300000281C960AAD6.png" width="585" height="160" style="width:15.469cm;height:4.239cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000092300000281C960AAD6.png" /></p>
-<p>Os registos do navegador ficam então assim:</p>
-<p><img src="images/10000000000004F4000003E43312D2E8.png" width="380" height="299" style="width:10.059cm;height:7.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004F4000003E43312D2E8.png" /></p>
+
+<h2 id="98-execucao-do-projeto">9.8. <span style="color: #4f81bd">Execução do projeto</span></h2>
+<p>Antes de executar o projeto, verifique o cookie de sessão do seu navegador e, caso exista, elimine-o para que o servidor crie uma nova sessão:</p>
+<p><img src="images/10000000000005B000000269DCC3E5FE.png" width="437" height="185" style="width:11.561cm;height:4.902cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005B000000269DCC3E5FE.png" /></p>
+<p>Agora, solicitemos o URL e o [http://localhost:81/nuxt-06/]:</p>
+<p><img src="images/100000000000092300000281C960AAD6.png" width="585" height="160" style="width:15.469cm;height:4.24cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000092300000281C960AAD6.png" /></p>
+<p>Os registos no navegador são então os seguintes:</p>
+<p><img src="images/10000000000004F4000003E43312D2E8.png" width="380" height="299" style="width:10.059cm;height:7.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004F4000003E43312D2E8.png" /></p>
 <ul>
-  <li>Em [2], o servidor inicia uma nova sessão no plugin [session] do servidor;
+  <li>em [2], o servidor inicia uma nova sessão no plugin [session] do servidor;
   </li>
   <li>em [3], esta nova sessão é inicializada em [nuxtServerInit];
   </li>
   <li>em [4], a nova sessão tal como é conhecida no servidor;
   </li>
-  <li>em [5], o cliente recuperou com sucesso esta sessão;
+  <li>no [5], o cliente recuperou corretamente esta sessão;
   </li>
 </ul>
 
 <p>Agora, vamos incrementar o contador três vezes:</p>
 <p><img src="images/10000000000009A40000028069157B07.png" width="617" height="160" style="width:16.32cm;height:4.232cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009A40000028069157B07.png" /></p>
 <ul>
-  <li>em [3], o contador foi incrementado, mas não a sessão em [2]. Enquanto [3] exibe a loja, que é reativa, [2] exibe a sessão, que não é reativa:
+  <li>em [3], o contador foi incrementado corretamente, mas não a sessão em [2]. Enquanto [3] apresenta o armazenamento, que está ativo, [2] apresenta a sessão, que não está ativa:
   </li>
 </ul>
 
-<p>Agora vamos recarregar a página (F5). Os registos são os seguintes após esta recarga:</p>
-<p><img src="images/10000000000004DC000003D69FCEB1CF.png" width="373" height="295" style="width:9.871cm;height:7.793cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004DC000003D69FCEB1CF.png" /></p>
+<p>Agora, vamos recarregar a página (F5). Os registos são os seguintes após esta recarga:</p>
+<p><img src="images/10000000000004DC000003D69FCEB1CF.png" width="373" height="294" style="width:9.871cm;height:7.789cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004DC000003D69FCEB1CF.png" /></p>
 <ul>
-  <li>Em [2], vemos que o servidor recebeu um cookie de sessão enviado pelo navegador do cliente;
+  <li>em [2], vemos que o servidor recebeu um cookie de sessão enviado pelo navegador do cliente;
   </li>
-  <li>em [4], vemos que o armazenamento não é reiniciado, mas é transferido da sessão recebida;
+  <li>em [4], verifica-se que o «store» não foi reinicializado, mas sim recuperado na sessão recebida;
   </li>
-  <li>em [4-5]: vemos que os atributos da sessão foram, de facto, todos incrementados três vezes;
+  <li>em [4-5]: verifica-se que todos os atributos da sessão foram efetivamente incrementados três vezes;
   </li>
 </ul>
 
-<p>A página enviada pelo servidor é então a seguinte;</p>
+<p>A página enviada pelo servidor é, então, a seguinte;</p>
 <p><img src="images/10000000000009340000026FAD722BCF.png" width="589" height="156" style="width:15.58cm;height:4.12cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009340000026FAD722BCF.png" /></p>
-<p>A conclusão tirada desta página é que a sessão pode conter outros elementos além do store, mas estes não são reativos.</p>
-<p>Agora, vamos clicar no link [Página 1] [4]. A nova página apresentada é a seguinte:</p>
-<p><img src="images/10000000000008380000023A4AB5718A.png" width="526" height="143" style="width:13.921cm;height:3.771cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008380000023A4AB5718A.png" /></p>
-<p>Em seguida, vamos utilizar o botão [Incrementar] três vezes. A página fica assim:</p>
-<p><img src="images/1000000000000864000002439DF02F45.png" width="537" height="145" style="width:14.212cm;height:3.831cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000864000002439DF02F45.png" /></p>
-<p>Desta vez, a sessão é apresentada corretamente em [2]. Aqui, é reativa. Isto pode ser verificado nos registos:</p>
-<p><img src="images/100000000000048E0000040829D81976.png" width="350" height="310" style="width:9.26cm;height:8.197cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000048E0000040829D81976.png" /></p>
+<p>A conclusão que se retira desta página é que a sessão pode transportar outros elementos além do «store», mas estes não são reativos.</p>
+<p>Agora, cliquemos na ligação [Page 1] [4]. A nova página apresentada é então a seguinte:</p>
+<p><img src="images/10000000000008380000023A4AB5718A.png" width="526" height="142" style="width:13.921cm;height:3.769cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008380000023A4AB5718A.png" /></p>
+<p>Em seguida, utilizemos o botão [Incrémenter] três vezes. A página passa a ter o seguinte aspeto:</p>
+<p><img src="images/1000000000000864000002439DF02F45.png" width="537" height="145" style="width:14.212cm;height:3.829cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000864000002439DF02F45.png" /></p>
+<p>Desta vez, a sessão é apresentada corretamente em [2]. Aqui, está ativa. Isso é visível nos registos:</p>
+<p><img src="images/100000000000048E0000040829D81976.png" width="350" height="310" style="width:9.26cm;height:8.192cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000048E0000040829D81976.png" /></p>
 <ul>
   <li>em [1-3], os valores da sessão;
   </li>
-  <li>em [4-6], os getters e setters reativos para os elementos da sessão;
+  <li>em [4-6], os getters e setters reativos dos elementos da sessão;
   </li>
 </ul>
 
-<p>Agora, vamos clicar no link [Home] [4]. Obtemos a seguinte página:</p>
-<p><img src="images/100000000000099B000002872FBB8CC2.png" width="615" height="162" style="width:16.26cm;height:4.277cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000099B000002872FBB8CC2.png" /></p>
-<p>Em seguida, clique duas vezes no botão [Increment] [4]. A página muda para o seguinte:</p>
-<p><img src="images/100000000000083A000002373763BAAB.png" width="526" height="142" style="width:13.929cm;height:3.75cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000083A000002373763BAAB.png" /></p>
-<p>Podemos ver que, também aqui, a sessão se tornou reativa [2].</p>
-<p>Vamos recuperar o valor devolvido pela função [this.$session()]:</p>
+<p>Agora, vamos clicar na ligação [Home] [4]. Obtemos a seguinte página:</p>
+<p><img src="images/100000000000099B000002872FBB8CC2.png" width="615" height="162" style="width:16.26cm;height:4.279cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000099B000002872FBB8CC2.png" /></p>
+<p>Em seguida, cliquemos duas vezes no botão [Incrémenter] [4]. A página passa a ser a seguinte:</p>
+<p><img src="images/100000000000083A000002373763BAAB.png" width="526" height="142" style="width:13.929cm;height:3.752cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000083A000002373763BAAB.png" /></p>
+<p>Verifica-se que, também aqui, a sessão ficou ativa: [2].</p>
+<p>Vamos consultar o valor devolvido pela função [this.$session()]:</p>
 <p><img src="images/10000000000006B40000035665CD6F32.png" width="515" height="256" style="width:13.623cm;height:6.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006B40000035665CD6F32.png" /></p>
 <ul>
-  <li>No separador [View], selecione a página atual [Home] para obter a sua referência [$vm0] [3];
+  <li>no separador [Vue], selecionamos a página atual [Home] para obter a sua referência [$vm0] [3];
   </li>
 </ul>
 
-<p>Em seguida, no separador [Console] [4], vamos recuperar o valor da função [$vm0.$session()]:</p>
-<p><img src="images/10000000000004DD00000257D109F034.png" width="622" height="299" style="width:16.469cm;height:7.923cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004DD00000257D109F034.png" /></p>
+<p>Em seguida, no separador [Console] [4], solicitamos o valor da função [$vm0.$session()]:</p>
+<p><img src="images/10000000000004DD00000257D109F034.png" width="622" height="300" style="width:16.469cm;height:7.93cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004DD00000257D109F034.png" /></p>
 <ul>
-  <li>em [5], vemos que a sessão se tornou reativa, ao passo que inicialmente não o era;
+  <li>em [5], verifica-se que a sessão passou a estar ativa, quando inicialmente não o estava;
   </li>
   <li>em [6], solicitamos o valor da sessão;
   </li>
-  <li>em [7-8], descobrimos que este valor também se tornou reativo;
+  <li>em [7-8], descobre-se que este valor também se tornou reativo;
   </li>
 </ul>
 
-<p>Temos, portanto, um resultado inesperado aqui: se um elemento se torna reativo numa página porque foi colocado nas propriedades da página, então também se torna reativo em páginas onde não faz parte das propriedades.</p>
-<h2 id="99-conclusao">9.9. <span style="color: #4f81bd">Conclusão</span></h2>
-<p>O exemplo [nuxt-05] mostrou que podíamos manter o store entre pedidos feitos ao servidor. O exemplo [nuxt-06] faz o mesmo com um objeto a que chamámos [session], por analogia com a sessão web. Vimos que esta sessão podia ter as mesmas propriedades que o store [Vuex] e tornar-se reativa também, mesmo que não o fosse nativamente.</p>
-<p>Então, qual é o objetivo do store [Vuex]? Devo admitir que, por enquanto, isso ainda não ficou claro para mim. É provável que me tenha escapado alguma coisa. Por isso, em caso de dúvida, recomendo usar:</p>
+<p>Temos, portanto, um resultado inesperado: se um elemento se torna reativo numa página por ter sido colocado nas propriedades da página, então torna-se igualmente reativo nas páginas onde não faz parte das propriedades.</p>
+<h2 id="99-conclusion">9.9. <span style="color: #4f81bd">Conclusion</span></h2>
+<p>O exemplo [nuxt-05] demonstrou que era possível manter o store ao longo das solicitações feitas ao servidor. O exemplo [nuxt-06] faz o mesmo com um objeto a que chamámos [session], por analogia com a sessão web. Vimos que esta sessão podia ter as mesmas propriedades que o armazenamento [Vuex] e tornar-se também reativa, apesar de, por natureza, não o ser.</p>
+<p>Então, qual é a utilidade do store [Vuex]? Devo admitir que, por enquanto, ainda não me pareceu clara. É provável que algo me tenha escapado. Por isso, na dúvida, aconselho a utilizar:</p>
 <ul>
-  <li>um <b>store [Vuex] </b>para guardar tudo o que precisa de ser partilhado entre páginas do lado do cliente e tudo o que possa precisar de ser partilhado entre o cliente e o servidor;
+  <li>um <b>store [Vuex] </b>para guardar tudo o que deve ser partilhado entre as páginas do cliente e o que, eventualmente, deve ser partilhado entre o cliente e o servidor;
   </li>
-  <li>um <b>cookie de sessão </b>se o store precisar de ser mantido durante um pedido cliente-servidor, com a sessão a conter apenas o store;
+  <li>um <b>cookie de sessão</b>, caso o armazenamento tenha de ser mantido durante uma chamada do cliente para o servidor, sendo que a sessão conterá, nesse caso, apenas o armazenamento;
   </li>
 </ul>
 
-<p>Os exemplos [nuxt-05] e [nuxt-06] tinham como objetivo mostrar como garantir a continuidade da aplicação quando o utilizador força uma chamada ao servidor digitando manualmente URLs. Note-se que o comportamento padrão neste caso é o reinício da aplicação, fazendo com que o seu estado atual se perca.</p>
+<p>Os exemplos [nuxt-05] e [nuxt-06] tinham como objetivo mostrar como se poderia garantir a continuidade da aplicação quando o utilizador força a chamada ao servidor digitando manualmente URL. Recorde-se que o comportamento por predefinição neste caso é o reinício da aplicação, perdendo-se assim o seu estado atual.</p>
 
 
 

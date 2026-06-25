@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html">
       
       
         <link rel="prev" href="exemplo-nuxt-06-injecao-no-contexto-de-um-gestor-de-sessao.html">
       
       
-        <link rel="next" href="exemplo-nuxt-08-middleware-de-roteamento.html">
+        <link rel="next" href="exemplo-nuxt-08-middlewares-de-encaminhamento.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor - Uma introdução ao framework NUXT.JS através de exemplos</title>
+        <title>10. Exemplo [nuxt-07]: os contextos do cliente e do servidor - Uma introdução ao framework NUXT.JS através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#10-exemplo-nuxt-07-contextos-do-cliente-e-do-servidor" class="md-skip">
+        <a href="#10-exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+              10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introducao-a-estrutura-nuxtjs.html" class="md-nav__link">
+      <a href="introducao-ao-framework-nuxtjs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introdução à estrutura NUXT.JS
+    1. Introdução ao framework NUXT.JS
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-01-roteamento-e-navegacao.html" class="md-nav__link">
+      <a href="exemplo-nuxt-01-encaminhamento-e-navegacao.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Exemplo [nuxt-02]: Páginas do servidor e do cliente
+    5. Exemplo [nuxt-02]: páginas do servidor e do cliente
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Exemplo [nuxt-04]: Manutenção de uma sessão cliente/servidor
+    7. Exemplo [nuxt-04]: manutenção de uma sessão cliente/servidor
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Exemplo [nuxt-05]: Persistência do store com um cookie de sessão
+    8. Exemplo [nuxt-05]: persistência do store com um cookie de sessão
   
 
     
@@ -526,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -562,7 +564,7 @@
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -573,14 +575,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html" class="md-nav__link md-nav__link--active">
+      <a href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -606,10 +608,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#101-introducao" class="md-nav__link">
+  <a href="#101-presentation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.1. Introdução
+        10.1. Présentation
       
     </span>
   </a>
@@ -686,14 +688,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-08-middleware-de-roteamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-08-middlewares-de-encaminhamento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -720,7 +722,7 @@
   <span class="md-ellipsis">
     
   
-    12. Exemplo [nuxt-09]: Controlo da navegação
+    12. Exemplo [nuxt-09]: controlo da navegação
   
 
     
@@ -740,14 +742,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-10-asyncdata-e-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-10-asyncdata-e-a-carregar.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Exemplo [nuxt-10]: asyncData e carregamento
+    13. Exemplo [nuxt-10]: asyncData e «a carregar»
   
 
     
@@ -767,14 +769,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -794,14 +796,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-12-pedidos-http-com-axios.html" class="md-nav__link">
+      <a href="exemplo-nuxt-12-solicitacoes-http-com-axios.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Exemplo [nuxt-12]: Pedidos HTTP com axios
+    15. Exemplo [nuxt-12]: solicitações HTTP com axios
   
 
     
@@ -821,14 +823,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html" class="md-nav__link">
+      <a href="exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -848,14 +850,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html" class="md-nav__link">
+      <a href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Exemplo [nuxt-20]: Portar o exemplo [vuejs-22]
+    17. Exemplo [nuxt-20]: adaptação do exemplo [vuejs-22]
   
 
     
@@ -885,27 +887,28 @@
 
 
 
-<h1 id="10-exemplo-nuxt-07-contextos-do-cliente-e-do-servidor">10. <span style="color: #365f91"><strong><span style="color: #365f91">Exemplo [nuxt-07]: Contextos do Cliente e do Servidor</span></strong></span></h1>
-<h2 id="101-introducao">10.1. <span style="color: #4f81bd">Introdução</span></h2>
-<p>O exemplo [nuxt-07] tem como objetivo explorar o objeto [context] tanto no lado do servidor como no lado do cliente. É importante lembrar que estes dois componentes das aplicações [nuxt] são separados: <strong>eles</strong> não <strong>partilham</strong> nada, exceto:</p>
+<h1 id="10-exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor">10. <span style="color: #365f91"><strong>Exemplo [nuxt-07]: os contextos do cliente e do servidor</strong></span></h1>
+<h2 id="101-presentation">10.1. <span style="color: #4f81bd">Présentation</span></h2>
+<p>O exemplo [nuxt-07] tem como objetivo explorar o objeto [context] tanto do lado do servidor como do lado do cliente. Não se deve esquecer que estes dois intervenientes nas aplicações [nuxt] estão separados: <strong>não partilham</strong> nada, exceto:</p>
 <ul>
-  <li>o que o servidor decide enviar para o cliente (na resposta HTTP e na página renderizada);
+  <li>o que o servidor decide enviar ao cliente (na resposta HTTP e na página enviada);
   </li>
-  <li>o que o cliente decide enviar para o servidor (na sua solicitação HTTP);
+  <li>o que o cliente decide enviar ao servidor (na sua solicitação HTTP);
   </li>
 </ul>
 
-<p>Assim, como veremos, embora os objetos tratados pelo servidor e aqueles tratados pelo cliente <strong>tenham o mesmo nome</strong>, não são idênticos: podem, por vezes, ser cópias um do outro, mas nunca têm a mesma referência. Modificar um objeto do lado do cliente não tem efeito sobre o objeto com o mesmo nome no lado do servidor, e vice-versa.</p>
-<p>O exemplo [nuxt-07] é inicialmente obtido através da cópia do exemplo [nuxt-01]:</p>
-<p><img src="images/1000000000000160000001D7C9F9C2ED.png" width="141" height="189" style="width:3.731cm;height:4.992cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000160000001D7C9F9C2ED.png" /></p>
+<p>Portanto, se, como veremos, os objetos manipulados pelo servidor e os manipulados pelo cliente <strong>tiverem o mesmo nome</strong>, não são idênticos: podem, por vezes, ser cópias um do outro, mas nunca têm a mesma referência. Alterar um objeto do cliente não tem qualquer efeito sobre o objeto com o mesmo nome, do lado do servidor, e vice-versa.</p>
+<p>O exemplo [nuxt-07] é obtido inicialmente por cópia do exemplo [nuxt-01]:</p>
+<p><img src="images/1000000000000160000001D7C9F9C2ED.png" width="141" height="188" style="width:3.731cm;height:4.979cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000160000001D7C9F9C2ED.png" /></p>
 <ul>
-  <li>em [2], vamos adicionar um plugin partilhado pelo cliente e pelo servidor;
+  <li>em [2], vamos adicionar um plugin comum ao cliente e ao servidor;
   </li>
-  <li>em [3], iremos modificar ligeiramente a página [index];
+  <li>em [3], iremos alterar ligeiramente a página [index];
   </li>
 </ul>
+
 <h2 id="102-o-plugin-common-mainjs">10.2. <span style="color: #4f81bd">O plugin [common / main.js]</span></h2>
-<p>O plugin [common / main.js] é executado tanto pelo cliente como pelo servidor: isto deve-se à seguinte configuração em [nuxt.config.js]:</p>
+<p>O plugin [common / main.js] é executado tanto pelo cliente como pelo servidor: isto deve-se à seguinte configuração [nuxt.config.js]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content">/*</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Plugins to load before mounting the App</span></span>
@@ -914,7 +917,7 @@
 </code></pre></div>
 
 <ul>
-  <li>linha 4: a ausência da propriedade [mode] significa que o plugin [<span style="color: #a31515">~/plugins/common/main.js</span>] será executado tanto pelo cliente como pelo servidor: primeiro pelo servidor, depois pelo cliente;
+  <li>linha 4: a ausência da propriedade [mode] faz com que o plugin [~/plugins/common/main.js] seja executado tanto pelo cliente como pelo servidor: primeiro pelo servidor, depois pelo cliente;
   </li>
 </ul>
 
@@ -923,38 +926,38 @@
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(...args) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// who executes this code?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(<span style="color:#a31515">&#x27;[main server], process.server=&#x27;</span>, process.server, <span style="color:#a31515">&#x27;process.client=&#x27;</span>, process.client)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> who = process.server ? <span style="color:#a31515">&#x27;server&#x27;</span> : <span style="color:#a31515">&#x27;client&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> main = <span style="color:#a31515">&#x27;[main &#x27;</span> + who + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// number of arguments</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// número de argumentos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(main + <span style="color:#a31515">&#x27;, il y a&#x27;</span>, args.length, <span style="color:#a31515">&#x27;arguments&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 1st argument</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// primeiro argumento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> context = args[0]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// key context</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// chaves do contexto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(main + <span style="color:#a31515">&#x27;, context&#x27;</span>, context)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the application</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a aplicação</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(main + <span style="color:#a31515">&#x27;, context.app&#x27;</span>, context.app)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the road</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a rota</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(main + <span style="color:#a31515">&#x27;, context.route&#x27;</span>, context.route)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(main + <span style="color:#a31515">&#x27;, context.route=&#x27;</span>, context.route)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the router</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o router</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(main + <span style="color:#a31515">&#x27;, context.app.router&#x27;</span>, context.app.router)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on router.options.routes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o router.options.routes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  dumpkeys(main + <span style="color:#a31515">&#x27;, context.app.router.options.routes&#x27;</span>, context.app.router.options.routes)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(main + <span style="color:#a31515">&#x27;, context.app.router.options.routes=&#x27;</span>, context.app.router.options.routes)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 2nd argument</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 2.º argumento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> inject = args[1]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(<span style="color:#a31515">&#x27;inject=&#x27;</span>, <span style="color:#0000ff">typeof</span> inject)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span> dumpkeys(message, object) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of [object] keys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// lista de chaves de [object]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> ligne = <span style="color:#a31515">&#x27;Liste des clés [&#x27;</span> + message + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(ligne)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// kEY LIST</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// lista de chaves</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (object) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(Object.keys(object))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -962,33 +965,34 @@
 </code></pre></div>
 
 <ul>
-  <li>linhas 31–39: a função [dumpkeys] lista as propriedades do objeto passado como segundo parâmetro. Esta lista é precedida pela mensagem passada como primeiro parâmetro;
+  <li>linhas 31-39: a função [dumpkeys] lista as propriedades do objeto passado como segundo parâmetro. Esta lista é precedida pela mensagem passada como primeiro parâmetro;
   </li>
-  <li>linha 3: queremos saber quantos argumentos a função recebe. Para isso, usamos a notação [...args], que colocará os parâmetros reais da função na matriz [args]. Veremos que existem dois argumentos;
+  <li>linha 3: queremos saber quantos argumentos a função recebe. Para isso, utilizamos a notação [...args], que terá como efeito colocar os parâmetros efetivos da função na tabela [args]. Vamos descobrir que existem dois argumentos;
   </li>
-  <li>linha 5: exibimos quem está a executar o código, o servidor ou o cliente;
+  <li>linha 5: exibimos quem está a executar o código, se é o servidor ou o cliente;
   </li>
-  <li>linha 6: o executor do código, cliente ou servidor;
+  <li>linha 6: quem executa o código, o cliente ou o servidor;
   </li>
   <li>linha 7: uma constante de cadeia de caracteres utilizada nos registos;
   </li>
-  <li>linha 12: veremos que o primeiro argumento recebido pelo plugin é o contexto do executor;
+  <li>linha 12: vamos descobrir que o primeiro argumento recebido pelo plugin é o contexto do executor;
   </li>
-  <li>linha 14: lista de chaves para o objeto [context];
+  <li>linha 14: lista das chaves do objeto [context];
   </li>
-  <li>linha 16: veremos que o objeto [context] possui uma propriedade [app] que representa a aplicação [nuxt];
+  <li>linha 16: vamos descobrir que o objeto [context] tem uma propriedade [app] que representa a aplicação [nuxt];
   </li>
-  <li>linha 18: veremos que o objeto [context] possui uma propriedade [route] que representa a rota atual do router;
+  <li>linha 18: vamos descobrir que o objeto [context] tem uma propriedade [route] que representa a rota atual do router;
   </li>
-  <li>linha 21: vamos ver que o objeto [app] tem uma propriedade [router] que representa o router;
+  <li>linha 21: vamos descobrir que o objeto [app] tem uma propriedade [router] que representa o router;
   </li>
-  <li>linha 23: o objeto [router.options.routes] representa as várias rotas da aplicação;
+  <li>linha 23: o objeto [router.options.routes] representa as diferentes rotas da aplicação;
   </li>
-  <li>linhas 27–28: o segundo argumento do plugin é a função [inject] que utilizámos no exemplo [nuxt-06];
+  <li>linhas 27-28: o segundo argumento do plugin é a função [inject] que utilizámos no exemplo [nuxt-06];
   </li>
 </ul>
+
 <h2 id="103-o-plugin-executado-pelo-servidor">10.3. <span style="color: #4f81bd">O plugin executado pelo servidor</span></h2>
-<p>Quando executado, o servidor exibe o seguinte:</p>
+<p>Ao ser executado, o servidor apresenta o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1036,15 +1040,15 @@
 <a id="__codelineno-0-21" name="__codelineno-0-21"></a>  &#39;_errored&#39;,
 <a id="__codelineno-0-22" name="__codelineno-0-22"></a>  &#39;params&#39;,
 <a id="__codelineno-0-23" name="__codelineno-0-23"></a>  &#39;query&#39;,
-<a id="__codelineno-0-24" name="__codelineno-0-24"></a>  &#39;$axios&#39;
+<a id="__codelineno-0-24" name="__codelineno-0-24"></a>   &#39;$axios&#39;
 <a id="__codelineno-0-25" name="__codelineno-0-25"></a>]
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linhas 11–12: já tivemos a oportunidade de utilizar as propriedades [base] e [env], cujos valores provêm do ficheiro [nuxt.config.js];
+  <li>linhas 11-12: já tivemos oportunidade de utilizar as propriedades [base] e [env], cujos valores provêm do ficheiro [nuxt.config.js];
   </li>
-  <li>linha 8: a propriedade [app] refere-se à aplicação [nuxt];
+  <li>linha 8: a propriedade [app] designa a aplicação [nuxt];
   </li>
-  <li>linha 18: a propriedade [route] refere-se à rota atual do router, ou seja, a página que o servidor irá enviar;
+  <li>linha 18: a propriedade [route] indica a rota atual do router, ou seja, a página que o servidor irá enviar;
   </li>
   <li>linha 13: o pedido HTTP do navegador do cliente;
   </li>
@@ -1052,7 +1056,7 @@
   </li>
 </ul>
 
-<p>A lista de propriedades [context.app] é a seguinte:</p>
+<p>A lista de propriedades de [context.app] é a seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
@@ -1084,15 +1088,15 @@
 <a id="__codelineno-1-13" name="__codelineno-1-13"></a>  &#39;methods&#39;,
 <a id="__codelineno-1-14" name="__codelineno-1-14"></a>  &#39;components&#39;,
 <a id="__codelineno-1-15" name="__codelineno-1-15"></a>  &#39;context&#39;,
-<a id="__codelineno-1-16" name="__codelineno-1-16"></a>  &#39;$axios&#39;
+<a id="__codelineno-1-16" name="__codelineno-1-16"></a>   &#39;$axios&#39;
 <a id="__codelineno-1-17" name="__codelineno-1-17"></a>]
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linha 3: a propriedade [router] dá-nos acesso ao router da aplicação. Isto é importante no [Nuxt], uma vez que o router é definido pelo próprio [Nuxt] e não pelo programador. Esta propriedade permite ao programador modificar o router;
+  <li>linha 3: a propriedade [router] dá-nos acesso ao router da aplicação. Isto é importante no [nuxt], uma vez que o router é definido pelo próprio [nuxt] e não pelo programador. Esta propriedade constitui um acesso concedido ao programador para alterar o router;
   </li>
 </ul>
 
-<p>A lista de propriedades [context.route] é a seguinte:</p>
+<p>A lista de propriedades de [context.route] é a seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
@@ -1112,10 +1116,10 @@
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a>  &#39;query&#39;,
 <a id="__codelineno-2-8" name="__codelineno-2-8"></a>  &#39;params&#39;,
 <a id="__codelineno-2-9" name="__codelineno-2-9"></a>  &#39;fullPath&#39;,
-<a id="__codelineno-2-10" name="__codelineno-2-10"></a>  &#39;matched&#39;
+<a id="__codelineno-2-10" name="__codelineno-2-10"></a>   &#39;correspondência&#39;
 <a id="__codelineno-2-11" name="__codelineno-2-11"></a>]
 </code></pre></div></td></tr></table></div>
-<p>A rota [context.route] quando o servidor é iniciado é a seguinte:</p>
+<p>A rota [context.route] no arranque do servidor é a seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
@@ -1169,13 +1173,13 @@
 <a id="__codelineno-3-26" name="__codelineno-3-26"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linha 2: vemos que a próxima página no servidor é [index] e que o seu caminho é [/] (linha 10);
+  <li>linha 2: verifica-se que a página seguinte do servidor é [index] e que o seu caminho é [/] (linha 10);
   </li>
   <li>linha 22: a propriedade [meta] permite adicionar propriedades às rotas;
   </li>
 </ul>
 
-<p>As propriedades do [context.app.router] do servidor são as seguintes:</p>
+<p>As propriedades do router [context.app.router] do servidor são as seguintes:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
@@ -1199,10 +1203,10 @@
 <a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="w">  </span><span class="c1">&#39;matcher&#39;,</span>
 <a id="__codelineno-4-10" name="__codelineno-4-10"></a><span class="w">  </span><span class="c1">&#39;fallback&#39;,</span>
 <a id="__codelineno-4-11" name="__codelineno-4-11"></a><span class="w">  </span><span class="c1">&#39;mode&#39;,</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12"></a><span class="w">  </span><span class="c1">&#39;history&#39;</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12"></a><span class="w">   </span><span class="c1">&#39;histórico&#39;</span>
 <a id="__codelineno-4-13" name="__codelineno-4-13"></a><span class="err">]</span>
 </code></pre></div></td></tr></table></div>
-<p>As várias rotas da aplicação encontram-se na propriedade [context.app.router.options.routes]:</p>
+<p>É na propriedade [context.app.router.options.routes] que se encontram as diferentes rotas da aplicação:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-5-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-5-3"> 3</a></span>
@@ -1252,32 +1256,32 @@
 <p>Por fim, o segundo argumento:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nx">inject</span><span class="o">=</span><span class="w"> </span><span class="kd">function</span>
 </code></pre></div>
-<h2 id="104-a-pagina-index-do-servidor">10.4. <span style="color: #4f81bd"><strong>A página [index]</strong> do servidor</span></h2>
+<h2 id="104-a-pagina-index-do-servidor">10.4. <span style="color: #4f81bd"><strong>A página [index]</strong> do <strong>servidor</strong></span></h2>
 <p>A página [index] é a seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- page principale --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- página principal --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;<span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;warning&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Home</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Home&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
@@ -1287,29 +1291,29 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      who: process.server ? <span style="color:#a31515">&#x27;server&#x27;</span> : <span style="color:#a31515">&#x27;client&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home &#x27;</span> + <span style="color:#0000ff">this</span>.who + <span style="color:#a31515">&#x27; created]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">this</span>.dumpkeys(<span style="color:#a31515">&#x27;[home &#x27;</span> + <span style="color:#0000ff">this</span>.who + <span style="color:#a31515">&#x27; created], this.$nuxt&#x27;</span>, <span style="color:#0000ff">this</span>.$nuxt)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">this</span>.dumpkeys(<span style="color:#a31515">&#x27;[home &#x27;</span> + <span style="color:#0000ff">this</span>.who + <span style="color:#a31515">&#x27; created], this.$nuxt.context&#x27;</span>, <span style="color:#0000ff">this</span>.$nuxt.context)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home &#x27;</span> + <span style="color:#0000ff">this</span>.who + <span style="color:#a31515">&#x27; beforeMount]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home &#x27;</span> + <span style="color:#0000ff">this</span>.who + <span style="color:#a31515">&#x27; mounted]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  methods: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    dumpkeys(message, object) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// list of [object] keys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// lista de chaves de [object]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">const</span> ligne = <span style="color:#a31515">&#x27;Liste des clés [&#x27;</span> + message + <span style="color:#a31515">&#x27;]&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      console.log(ligne)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">if</span> (object) {</span></span>
@@ -1324,11 +1328,11 @@
 <ul>
   <li>linha 43: já vimos que o contexto de uma página pode ser encontrado em [this.$nuxt.context];
   </li>
-  <li>linha 42: também exibimos as propriedades do objeto [this.$nuxt];
+  <li>linha 42: também são apresentadas as propriedades do objeto [this.$nuxt];
   </li>
 </ul>
 
-<p>Quando executada pelo servidor, esta página gera os seguintes registos:</p>
+<p>Executada pelo servidor, esta página gera os seguintes registos:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-7-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-7-3"> 3</a></span>
@@ -1386,13 +1390,13 @@
 <a id="__codelineno-7-4" name="__codelineno-7-4"></a><span class="err">[</span>
 <a id="__codelineno-7-5" name="__codelineno-7-5"></a><span class="w">  </span><span class="c1">&#39;_uid&#39;,</span>
 <a id="__codelineno-7-6" name="__codelineno-7-6"></a><span class="w">  </span><span class="c1">&#39;_isVue&#39;,</span>
-<a id="__codelineno-7-7" name="__codelineno-7-7"></a><span class="w">  </span><span class="c1">&#39;$options&#39;,</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7"></a><span class="w">   </span><span class="c1">&#39;$options&#39;,</span>
 <a id="__codelineno-7-8" name="__codelineno-7-8"></a><span class="w">  </span><span class="c1">&#39;_renderProxy&#39;,</span>
 <a id="__codelineno-7-9" name="__codelineno-7-9"></a><span class="w">  </span><span class="c1">&#39;_self&#39;,</span>
-<a id="__codelineno-7-10" name="__codelineno-7-10"></a><span class="w">  </span><span class="c1">&#39;$parent&#39;,</span>
-<a id="__codelineno-7-11" name="__codelineno-7-11"></a><span class="w">  </span><span class="c1">&#39;$root&#39;,</span>
-<a id="__codelineno-7-12" name="__codelineno-7-12"></a><span class="w">  </span><span class="c1">&#39;$children&#39;,</span>
-<a id="__codelineno-7-13" name="__codelineno-7-13"></a><span class="w">  </span><span class="c1">&#39;$refs&#39;,</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10"></a><span class="w">   </span><span class="c1">&#39;$parent&#39;,</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11"></a><span class="w">   </span><span class="c1">&#39;$root&#39;,</span>
+<a id="__codelineno-7-12" name="__codelineno-7-12"></a><span class="w">   </span><span class="c1">&#39;$children&#39;,</span>
+<a id="__codelineno-7-13" name="__codelineno-7-13"></a><span class="w">   </span><span class="c1">&#39;$refs&#39;,</span>
 <a id="__codelineno-7-14" name="__codelineno-7-14"></a><span class="w">  </span><span class="c1">&#39;_watcher&#39;,</span>
 <a id="__codelineno-7-15" name="__codelineno-7-15"></a><span class="w">  </span><span class="c1">&#39;_inactive&#39;,</span>
 <a id="__codelineno-7-16" name="__codelineno-7-16"></a><span class="w">  </span><span class="c1">&#39;_directInactive&#39;,</span>
@@ -1403,13 +1407,13 @@
 <a id="__codelineno-7-21" name="__codelineno-7-21"></a><span class="w">  </span><span class="c1">&#39;_hasHookEvent&#39;,</span>
 <a id="__codelineno-7-22" name="__codelineno-7-22"></a><span class="w">  </span><span class="c1">&#39;_vnode&#39;,</span>
 <a id="__codelineno-7-23" name="__codelineno-7-23"></a><span class="w">  </span><span class="c1">&#39;_staticTrees&#39;,</span>
-<a id="__codelineno-7-24" name="__codelineno-7-24"></a><span class="w">  </span><span class="c1">&#39;$vnode&#39;,</span>
-<a id="__codelineno-7-25" name="__codelineno-7-25"></a><span class="w">  </span><span class="c1">&#39;$slots&#39;,</span>
-<a id="__codelineno-7-26" name="__codelineno-7-26"></a><span class="w">  </span><span class="c1">&#39;$scopedSlots&#39;,</span>
+<a id="__codelineno-7-24" name="__codelineno-7-24"></a><span class="w">   </span><span class="c1">&#39;$vnode&#39;,</span>
+<a id="__codelineno-7-25" name="__codelineno-7-25"></a><span class="w">   </span><span class="c1">&#39;$slots&#39;,</span>
+<a id="__codelineno-7-26" name="__codelineno-7-26"></a><span class="w">   </span><span class="c1">&#39;$scopedSlots&#39;,</span>
 <a id="__codelineno-7-27" name="__codelineno-7-27"></a><span class="w">  </span><span class="c1">&#39;_c&#39;,</span>
-<a id="__codelineno-7-28" name="__codelineno-7-28"></a><span class="w">  </span><span class="c1">&#39;$createElement&#39;,</span>
-<a id="__codelineno-7-29" name="__codelineno-7-29"></a><span class="w">  </span><span class="c1">&#39;$attrs&#39;,</span>
-<a id="__codelineno-7-30" name="__codelineno-7-30"></a><span class="w">  </span><span class="c1">&#39;$listeners&#39;,</span>
+<a id="__codelineno-7-28" name="__codelineno-7-28"></a><span class="w">   </span><span class="c1">&#39;$createElement&#39;,</span>
+<a id="__codelineno-7-29" name="__codelineno-7-29"></a><span class="w">   </span><span class="c1">&#39;$attrs&#39;,</span>
+<a id="__codelineno-7-30" name="__codelineno-7-30"></a><span class="w">   </span><span class="c1">&#39;$listeners&#39;,</span>
 <a id="__codelineno-7-31" name="__codelineno-7-31"></a><span class="w">  </span><span class="c1">&#39;_routerRoot&#39;,</span>
 <a id="__codelineno-7-32" name="__codelineno-7-32"></a><span class="w">  </span><span class="c1">&#39;_router&#39;,</span>
 <a id="__codelineno-7-33" name="__codelineno-7-33"></a><span class="w">  </span><span class="c1">&#39;_route&#39;,</span>
@@ -1430,7 +1434,7 @@
 <a id="__codelineno-7-48" name="__codelineno-7-48"></a><span class="w">  </span><span class="c1">&#39;_computedWatchers&#39;,</span>
 <a id="__codelineno-7-49" name="__codelineno-7-49"></a><span class="w">  </span><span class="c1">&#39;isOffline&#39;,</span>
 <a id="__codelineno-7-50" name="__codelineno-7-50"></a><span class="w">  </span><span class="c1">&#39;error&#39;,</span>
-<a id="__codelineno-7-51" name="__codelineno-7-51"></a><span class="w">  </span><span class="c1">&#39;context&#39;</span>
+<a id="__codelineno-7-51" name="__codelineno-7-51"></a><span class="w">   </span><span class="c1">&#39;contexto&#39;</span>
 <a id="__codelineno-7-52" name="__codelineno-7-52"></a><span class="err">]</span>
 </code></pre></div></td></tr></table></div>
 <p>As propriedades do contexto do servidor na página [index] são as seguintes:</p>
@@ -1477,12 +1481,12 @@
 <a id="__codelineno-8-19" name="__codelineno-8-19"></a>  &#39;_errored&#39;,
 <a id="__codelineno-8-20" name="__codelineno-8-20"></a>  &#39;params&#39;,
 <a id="__codelineno-8-21" name="__codelineno-8-21"></a>  &#39;query&#39;,
-<a id="__codelineno-8-22" name="__codelineno-8-22"></a>  &#39;$axios&#39;
+<a id="__codelineno-8-22" name="__codelineno-8-22"></a>   &#39;$axios&#39;
 <a id="__codelineno-8-23" name="__codelineno-8-23"></a>]
 </code></pre></div></td></tr></table></div>
-<p>Estas são as mesmas propriedades do objeto [context] do plugin.</p>
+<p>São as mesmas propriedades que no objeto [context] do plugin.</p>
 <h2 id="105-o-plugin-executado-pelo-cliente">10.5. <span style="color: #4f81bd">O plugin executado pelo cliente</span></h2>
-<p>Assim que o servidor enviar a página [index] para o navegador do cliente, os scripts do lado do cliente assumem o controlo. O plugin [main.js] será então executado. Estes registos são os seguintes:</p>
+<p>Assim que o servidor enviar a página [index] para o navegador do cliente, os scripts do cliente assumem o controlo. O plugin [main.js] será então executado. Estes são os registos:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-9-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-9-3"> 3</a></span>
@@ -1513,9 +1517,9 @@
 <a id="__codelineno-9-14" name="__codelineno-9-14"></a><span class="err">[main client], context.app.router.options.routes= Array(3)0: {path: &quot;/page1&quot;, name: &quot;page1&quot;, component: ƒ}1: {path: &quot;/page2&quot;, name: &quot;page2&quot;, component: ƒ}2: {path: &quot;/&quot;, name: &quot;index&quot;, component: ƒ}length: 3__proto__: Array(0)</span>
 <a id="__codelineno-9-15" name="__codelineno-9-15"></a><span class="n">inject</span><span class="o">=</span><span class="w"> </span><span class="k">function</span>
 </code></pre></div></td></tr></table></div>
-<p>Encontramos propriedades semelhantes às encontradas no lado do servidor, com algumas propriedades em falta e outras a aparecerem. Por exemplo, na linha 4, as propriedades [req, res] — que eram os pedidos HTTP do navegador do cliente e a resposta HTTP do servidor — estão em falta.</p>
+<p>Encontramos propriedades semelhantes às encontradas no lado do servidor, com algumas propriedades que desapareceram e outras que surgiram. Assim, na linha 4, não se encontram as propriedades [req, res], que correspondiam às solicitações HTTP do navegador do cliente e à resposta HTTP do servidor.</p>
 <h2 id="106-a-pagina-index-do-cliente">10.6. <span style="color: #4f81bd">A página [index] do cliente</span></h2>
-<p>A página [index] do cliente produz os seguintes registos:</p>
+<p>A página [index] do cliente gera os seguintes registos:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-10-1">1</a></span>
 <span class="normal"><a href="#__codelineno-10-2">2</a></span>
 <span class="normal"><a href="#__codelineno-10-3">3</a></span>
@@ -1533,9 +1537,9 @@
 <a id="__codelineno-10-8" name="__codelineno-10-8"></a><span class="err">[home client mounted]</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linha 4: as propriedades do objeto [this.$nuxt]. É um objeto rico com 51 propriedades;
+  <li>linha 4: as propriedades do objeto [this.$nuxt]. Trata-se de um objeto complexo com 51 propriedades;
   </li>
-  <li>linha 6: as propriedades do objeto [this.$nuxt.context]. Estas são as mesmas propriedades encontradas no objeto [context] do plugin do cliente;
+  <li>linha 6: as propriedades do objeto [this.$nuxt.context]. Encontram-se as mesmas propriedades que no objeto [context] do plugin do cliente;
   </li>
 </ul>
 

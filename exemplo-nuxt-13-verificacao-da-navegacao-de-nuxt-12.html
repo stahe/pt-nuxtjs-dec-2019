@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html">
       
       
-        <link rel="prev" href="exemplo-nuxt-12-pedidos-http-com-axios.html">
+        <link rel="prev" href="exemplo-nuxt-12-solicitacoes-http-com-axios.html">
       
       
-        <link rel="next" href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html">
+        <link rel="next" href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12] - Uma introdução ao framework NUXT.JS através de exemplos</title>
+        <title>16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12] - Uma introdução ao framework NUXT.JS através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#16-exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12" class="md-skip">
+        <a href="#16-exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+              16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introducao-a-estrutura-nuxtjs.html" class="md-nav__link">
+      <a href="introducao-ao-framework-nuxtjs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introdução à estrutura NUXT.JS
+    1. Introdução ao framework NUXT.JS
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-01-roteamento-e-navegacao.html" class="md-nav__link">
+      <a href="exemplo-nuxt-01-encaminhamento-e-navegacao.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Exemplo [nuxt-02]: Páginas do servidor e do cliente
+    5. Exemplo [nuxt-02]: páginas do servidor e do cliente
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Exemplo [nuxt-04]: Manutenção de uma sessão cliente/servidor
+    7. Exemplo [nuxt-04]: manutenção de uma sessão cliente/servidor
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Exemplo [nuxt-05]: Persistência do store com um cookie de sessão
+    8. Exemplo [nuxt-05]: persistência do store com um cookie de sessão
   
 
     
@@ -526,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
+      <a href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -573,14 +575,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-08-middleware-de-roteamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-08-middlewares-de-encaminhamento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -607,7 +609,7 @@
   <span class="md-ellipsis">
     
   
-    12. Exemplo [nuxt-09]: Controlo da navegação
+    12. Exemplo [nuxt-09]: controlo da navegação
   
 
     
@@ -627,14 +629,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-10-asyncdata-e-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-10-asyncdata-e-a-carregar.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Exemplo [nuxt-10]: asyncData e carregamento
+    13. Exemplo [nuxt-10]: asyncData e «a carregar»
   
 
     
@@ -654,14 +656,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -681,14 +683,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-12-pedidos-http-com-axios.html" class="md-nav__link">
+      <a href="exemplo-nuxt-12-solicitacoes-http-com-axios.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Exemplo [nuxt-12]: Pedidos HTTP com axios
+    15. Exemplo [nuxt-12]: solicitações HTTP com axios
   
 
     
@@ -724,7 +726,7 @@
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -735,14 +737,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html" class="md-nav__link md-nav__link--active">
+      <a href="exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -768,10 +770,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#161-roteamento-para-a-aplicacao-nuxt" class="md-nav__link">
+  <a href="#161-roteamento-da-aplicacao-nuxt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        16.1. Roteamento para a aplicação [nuxt]
+        16.1. Roteamento da aplicação [nuxt]
       
     </span>
   </a>
@@ -793,7 +795,7 @@
   <a href="#163-roteamento-do-servidor-nuxt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        16.3. Roteamento do servidor [Nuxt]
+        16.3. Roteamento do servidor [nuxt]
       
     </span>
   </a>
@@ -801,10 +803,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#164-execucao" class="md-nav__link">
+  <a href="#164-execution" class="md-nav__link">
     <span class="md-ellipsis">
       
-        16.4. Execução
+        16.4. Exécution
       
     </span>
   </a>
@@ -812,10 +814,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#165-conclusao" class="md-nav__link">
+  <a href="#165-conclusion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        16.5. Conclusão
+        16.5. Conclusion
       
     </span>
   </a>
@@ -837,14 +839,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html" class="md-nav__link">
+      <a href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Exemplo [nuxt-20]: Portar o exemplo [vuejs-22]
+    17. Exemplo [nuxt-20]: adaptação do exemplo [vuejs-22]
   
 
     
@@ -874,31 +876,31 @@
 
 
 
-<h1 id="16-exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12">16. <span style="color: #365f91">Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]</span></h1>
-<p>Neste exemplo, estamos a concentrar-nos na navegação do [nuxt-12]. Não o fizemos no [nuxt-12] porque controlar a navegação teria acrescentado complexidade a um exemplo já de si complexo.</p>
-<p><strong>Objetivo</strong>: queremos que o utilizador possa realizar apenas ações autorizadas:</p>
+<h1 id="16-exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12">16. <span style="color: #365f91">Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]</span></h1>
+<p>Neste exemplo, estamos interessados na navegação do [nuxt-12]. Não o fizemos no [nuxt-12] porque a verificação da navegação teria complicado um exemplo já de si complexo.</p>
+<p><strong>Objetivo</strong>: queremos que o utilizador só possa realizar ações autorizadas:</p>
 <ul>
-  <li>se a sessão JSON não tiver iniciado, então apenas a URL [/] é permitida;
+  <li>se a sessão jSON não tiver sido iniciada, então apenas a sessão URL e a sessão [/] são autorizadas;
   </li>
-  <li>se a sessão JSON tiver começado, mas o utilizador não estiver autenticado, então apenas a URL [/authentication] é permitida;
+  <li>se a sessão jSON tiver sido iniciada, mas o utilizador não estiver autenticado, então apenas as sessões URL e [/authentification] são autorizadas;
   </li>
-  <li>se a sessão JSON tiver iniciado e o utilizador estiver autenticado, então apenas as URLs [/get-admindata, /end-session] são permitidas;
+  <li>se a sessão jSON tiver sido iniciada e o utilizador estiver autenticado, então apenas as sessões URL e [/get-admindata, /fin-session] são autorizadas;
   </li>
-  <li>quando o destino de encaminhamento atual não for autorizado, será efetuado um redirecionamento para uma URL autorizada;
+  <li>quando o destino do encaminhamento atual não for autorizado, proceder-se-á a um redirecionamento para uma URL autorizada;
   </li>
 </ul>
 
-<p>O exemplo [nuxt-13] é obtido inicialmente através da cópia do exemplo [nuxt-12]:</p>
-<p><img src="images/100000000000016A000002088749E060.png" width="145" height="208" style="width:3.829cm;height:5.5cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016A000002088749E060.png" /></p>
-<p>As alterações serão feitas na pasta de roteamento [middleware].</p>
-<h2 id="161-roteamento-para-a-aplicacao-nuxt">16.1. <span style="color: #4f81bd">Roteamento para a aplicação [nuxt]</span></h2>
-<p>O roteamento da aplicação é configurado da seguinte forma no ficheiro [nuxt.config]:</p>
+<p>O exemplo [nuxt-13] é obtido inicialmente por cópia do exemplo [nuxt-12]:</p>
+<p><img src="images/100000000000016A000002088749E060.png" width="145" height="208" style="width:3.829cm;height:5.502cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016A000002088749E060.png" /></p>
+<p>É na pasta de encaminhamento [middleware] que serão efetuadas as alterações.</p>
+<h2 id="161-roteamento-da-aplicacao-nuxt">16.1. <span style="color: #4f81bd">Roteamento da aplicação [nuxt]</span></h2>
+<p>O encaminhamento da aplicação está configurado da seguinte forma no ficheiro [nuxt.config]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">// router</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  router: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// application URL root</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// raiz dos URL da aplicação</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    base: <span style="color:#a31515">&#x27;/nuxt-13/&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// routing middleware</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// middleware de encaminhamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    middleware: [<span style="color:#a31515">&#x27;routing&#x27;</span>]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">},</span></span>
 </code></pre></div>
@@ -911,61 +913,62 @@
 <p>O ficheiro [middleware/routing] é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on importe les middleware du serveur et du client</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importamos os middlewares do servidor e do cliente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> serverRouting </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;./server/routing&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> clientRouting </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;./client/routing&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(context) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// qui exécute ce code ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  console.log(<span style="color:#a31515">&#x27;[middleware], process.server&#x27;</span>, process.server, <span style="color:#a31515">&#x27;, process.client=&#x27;</span>, process.client)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (process.server) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// routage serveur</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// roteamento do servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    serverRouting(context)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  } <span style="color:#0000ff">else</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// routage client</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// roteamento do cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    clientRouting(context)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linhas 10–16: o encaminhamento do cliente e do servidor [nuxt] são tratados de forma diferente. Este é um ponto de diferença importante entre eles;
+  <li>linhas 10-16: o encaminhamento do cliente e do servidor [nuxt] é tratado de forma diferente. Este é um ponto em que diferem significativamente;
   </li>
   <li>linha 4: o encaminhamento do servidor é implementado pelo script [middleware/server/routing];
   </li>
   <li>linha 5: o encaminhamento do cliente é implementado pelo script [middleware/client/routing];
   </li>
 </ul>
+
 <h2 id="162-roteamento-do-cliente-nuxt">16.2. <span style="color: #4f81bd">Roteamento do cliente [nuxt]</span></h2>
-<p>O encaminhamento do lado do cliente [nuxt] permanece o mesmo que era no [nuxt-12]:</p>
+<p>O encaminhamento do cliente [nuxt] permanece tal como estava no [nuxt-12]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(context) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// who executes this code?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span>&#x27;[middleware client], process.server&#x27;<span style="color:#000000">, process.server, </span>&#x27;, process.client=&#x27;<span style="color:#000000">, process.client)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// management of the PHP session cookie in the browser</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the browser&#x27;s PHP session cookie must be identical to the one found in the nuxt session</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// acion [fin-session] receives a new cookie PHP (server as nuxt client)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// if the server receives it, the client must pass it on to the browser</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// for its own exchanges with the PHP server</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// this is customer routing</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// retrieve the session cookie PHP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão do cookie de sessão PHP no navegador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o cookie de sessão PHP do navegador deve ser idêntico ao encontrado na sessão Nuxt</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a ação [fin-session] recebe um novo cookie PHP (tanto no servidor como no cliente Nuxt)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// se for o servidor a recebê-lo, o cliente deve transmiti-lo ao navegador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// para as suas próprias comunicações com o servidor PHP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// estamos aqui num encaminhamento do cliente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// recuperamos o cookie da sessão PHP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> phpSessionCookie = context.store.state.phpSessionCookie</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (phpSessionCookie) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// if it exists, we assign the PHP session cookie to the browser</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// se existir, atribui-se o cookie de sessão PHP ao navegador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    document.cookie = phpSessionCookie</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  ...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Para impedir que o cliente aceda a percursos não autorizados, basta disponibilizar apenas os percursos autorizados no menu de navegação do cliente. O componente [components/navigation] passa a ter o seguinte aspeto:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<p>Para evitar que o cliente aceda a percursos não autorizados, basta apresentar-lhe, no menu de navegação do cliente, apenas os percursos autorizados. O componente [components/navigation] passa a ter o seguinte aspeto:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- bootstrap menu with three options --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- menu Bootstrap com três opções --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-nav</span><span style="color:#000000"> </span>vertical<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">b-nav-item</span><span style="color:#000000"> </span><span style="color:#ff0000">v-if</span>=&quot;$store.state.jsonSessionStarted &amp;&amp; !$store.state.userAuthenticated&quot;<span style="color:#000000"> </span><span style="color:#ff0000">to</span>=&quot;/authentification&quot;<span style="color:#000000"> </span><span style="color:#ff0000">exact</span><span style="color:#000000"> </span><span style="color:#ff0000">exact-active-class</span>=&quot;active&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Authentification</span></span>
@@ -986,75 +989,76 @@
 </code></pre></div>
 
 <ul>
-  <li>linha 4: a opção [Authentication] só está disponível se a sessão JSON tiver sido iniciada, mas o utilizador não estiver autenticado. Se a sessão JSON não tiver sido iniciada ou se o utilizador já estiver autenticado, a opção não estará disponível;
+  <li>linha 4: a opção [Authentification] só é apresentada se a sessão jSON tiver sido iniciada, mas o utilizador não estiver autenticado. Se a sessão jSON não tiver sido iniciada ou se o utilizador já estiver autenticado, a opção não é apresentada;
   </li>
-  <li>Linhas 7–11: a opção [AdminData Request] só está disponível se a sessão JSON tiver iniciado, o utilizador estiver autenticado e os dados [AdminData] ainda não tiverem sido recuperados. Se alguma destas três condições não for cumprida (sessão JSON não iniciada, utilizador não autenticado ou dados [AdminData] já recuperados), a opção não é apresentada;
+  <li>linhas 7-11: a opção [Requête AdminData] só é disponibilizada se a sessão jSON tiver sido iniciada, se o utilizador estiver autenticado e se os dados [AdminData] ainda não tiverem sido recuperados. Se uma destas três condições não for satisfeita (sessão jSON não iniciada, utilizador não autenticado ou os dados [AdminData] já recuperados), a opção não é disponibilizada;
   </li>
-  <li>linha 15: a opção [End Tax Session] está disponível assim que a sessão JSON tiver sido iniciada e o utilizador estiver autenticado; caso contrário, não está disponível;
-  </li>
-</ul>
-<p><a id="nuxt13routagenuxtserver"></a>
-<a id="refheadingtoc1463512091980367"></a></p>
-<h2 id="163-roteamento-do-servidor-nuxt">16.3. <span style="color: #4f81bd">Roteamento do servidor [Nuxt]</span></h2>
-<p>O encaminhamento do servidor é geralmente mais complexo do que o encaminhamento do lado do cliente, porque o utilizador pode digitar qualquer URL na barra de endereços do navegador. Podemos deixar isso acontecer (afinal, o utilizador não deve fazer isso) ou tentar controlá-lo. É isso que faremos aqui, para efeitos deste exemplo, porque no caso da aplicação [nuxt-12], podemos facilmente passar sem isso, uma vez que o servidor de cálculo de impostos está bem protegido contra estas URLs introduzidas manualmente e sabe como enviar as mensagens de erro apropriadas. Vimos isto em [next-12], onde não havia controlo de encaminhamento.</p>
-<p>O encaminhamento num servidor [nuxt] é muito diferente do de um cliente [nuxt] em termos de redirecionamento:</p>
-<ul>
-  <li>quando um servidor [nuxt] é redirecionado, ele envia um pedido de redirecionamento para o navegador do cliente com o destino do redirecionamento. O navegador, então, faz um novo pedido ao servidor [nuxt], solicitando o destino que lhe foi enviado. É como se o utilizador tivesse digitado manualmente o URL do destino do redirecionamento: toda a aplicação [nuxt] reinicia e, com ela, todo o seu ciclo de vida (plugins de servidor, store, roteamento de servidor, páginas);
-  </li>
-  <li>quando um cliente [nuxt] é redirecionado, nada disso acontece. Há simplesmente uma mudança de página, tal como teria ocorrido se o utilizador tivesse clicado num link que conduz ao destino do redirecionamento. O ciclo de vida é então diferente (roteamento do lado do cliente, renderização do destino da rota);
+  <li>linha 15: a opção [Fin session impôt] é disponibilizada assim que a sessão jSON for iniciada e o utilizador estiver autenticado; caso contrário, não é disponibilizada;
   </li>
 </ul>
 
-<p>Por esta razão, é preferível separar o encaminhamento do lado do cliente do encaminhamento do lado do servidor, mesmo que as duas bases de código possam parecer semelhantes.</p>
-<p>O script de roteamento do servidor [middleware/server/routing] será o seguinte:</p>
+<p><span id="nuxt13routagenuxtserver" name="nuxt13routagenuxtserver" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc1463512091980367" name="refheadingtoc1463512091980367" class="odt-bookmark-anchor"></span></p>
+<h2 id="163-roteamento-do-servidor-nuxt">16.3. <span style="color: #4f81bd"><strong>Roteamento do servidor [nuxt]</strong></span></h2>
+<p>O encaminhamento do servidor é, em geral, mais complexo do que o do cliente, pois o utilizador pode digitar qualquer URL na barra de endereços do seu navegador. Podemos deixar isso acontecer (afinal, o utilizador não deve fazer isso) ou tentar controlar a situação. É isso que vamos fazer aqui, a título de exemplo, pois no caso da aplicação [nuxt-12], podemos muito bem dispensar esse controlo, uma vez que o servidor de cálculo de impostos está bem protegido contra esses URL introduzidos manualmente e sabe enviar as mensagens de erro adequadas. Vimos isso no [next-12], onde não havia qualquer controlo de encaminhamento.</p>
+<p>O encaminhamento de um servidor [nuxt] é muito diferente do de um cliente [nuxt] no que diz respeito ao conceito de redirecionamento:</p>
+<ul>
+  <li>quando um servidor [nuxt] é redirecionado, envia uma ordem de redirecionamento ao navegador do cliente com o destino do redirecionamento. O navegador faz então uma nova solicitação ao servidor [nuxt], pedindo-lhe o destino que lhe foi transmitido. Tudo acontece como se o utilizador tivesse digitado manualmente o endereço URL do destino da redireção: toda a aplicação [nuxt] é reiniciada e, consequentemente, todo o seu ciclo de vida (plugins do servidor, armazenamento, encaminhamento do servidor, páginas);
+  </li>
+  <li>quando um cliente [nuxt] é redirecionado, nada disso acontece. Ocorre uma simples mudança de página, a mesma que teria ocorrido se o utilizador tivesse clicado num link que levasse ao destino da redireção. O ciclo de vida é, então, diferente (roteamento do cliente, exibição do destino da rota);
+  </li>
+</ul>
+
+<p>Por esta razão, é preferível separar o encaminhamento do cliente do encaminhamento do servidor, mesmo que os dois códigos possam parecer semelhantes.</p>
+<p>O script de encaminhamento do servidor [middleware/server/routing] será o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(context) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// qui exécute ce code ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span>&#x27;[middleware server], process.server&#x27;<span style="color:#000000">, process.server, </span>&#x27;, process.client=&#x27;<span style="color:#000000">, process.client)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on récupère quelques informations dans le store [nuxt]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// recuperamos algumas informações do store [nuxt]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> store = context.store</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// d&#x27;où vient-on ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// de onde viemos?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> from = store.state.from || <span style="color:#a31515">&#x27;nowhere&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  ...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>No roteamento do lado do cliente, a função de roteamento recebe o contexto [context] com a propriedade [context.from], que é a rota da página de onde viemos. A rota para onde estamos indo é obtida através de [context.route];
+  <li>no encaminhamento do cliente, a função de encaminhamento recebe o contexto [context] com a propriedade [context.from], que é a rota da página de onde se vem. A rota para onde se vai é obtida por [context.route];
   </li>
-  <li>No roteamento do lado do servidor, a função de roteamento recebe o contexto [context] <b>sem </b>a propriedade [context.from]. O roteamento do lado do servidor só ocorre quando uma URL é solicitada manualmente ao servidor [nuxt]. Sabemos que toda a aplicação [nuxt] é então reiniciada. É como se estivéssemos a começar do zero, pelo que não existe o conceito de uma «página anterior»;
+  <li>no encaminhamento do servidor, a função de encaminhamento recebe o contexto [context] <b>sem </b>a propriedade [context.from]. O encaminhamento do servidor só intervém quando um URL é solicitado manualmente ao servidor [nuxt]. Sabe-se que, nessa altura, toda a aplicação [nuxt] é reiniciada. É como se se recomeçasse do zero e, por isso, não existe a noção de «página anterior»;
   </li>
-  <li>graças à sessão [nuxt], sabemos que o servidor pode recuperar esta sessão e, assim, evitar começar do zero. É, portanto, nesta sessão [nuxt], e mais especificamente no armazenamento da sessão, que iremos guardar o nome da última página exibida pelo navegador do cliente antes de uma URL ser solicitada ao servidor [nuxt];
+  <li>graças à sessão [nuxt], sabemos que o servidor pode recuperar essa sessão e, assim, não recomeçar do zero. É, portanto, nesta sessão [nuxt] e, mais especificamente, no armazenamento desta sessão, que iremos guardar o nome da última página apresentada pelo navegador do cliente antes de uma URL ser solicitada ao servidor [nuxt];
   </li>
-  <li>Linhas 7–9: Recuperamos o nome da última página exibida pelo navegador do cliente. Quando a aplicação é iniciada, esta informação [from] não existe no armazenamento. Atribuímos então o nome [nowhere] à variável [from];
+  <li>linhas 7-9: recuperamos o nome da última página apresentada pelo navegador do cliente. Ao iniciar a aplicação, esta informação [from] não existe no armazenamento. Atribui-se então o nome [nowhere] à variável [from];
   </li>
 </ul>
 
-<p>Para que o servidor [nuxt] possa recuperar do store o nome da última página apresentada pelo navegador do cliente, o cliente [nuxt] também deve inserir essa informação no store. O script de encaminhamento do cliente [nuxt] fica, portanto, completo da seguinte forma:</p>
+<p>Para que o servidor [nuxt] possa recuperar do armazenamento o nome da última página apresentada pelo navegador do cliente, é necessário que o cliente [nuxt] também coloque essa informação no armazenamento. O script de encaminhamento do cliente [nuxt] é, portanto, completado da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(context) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// qui exécute ce code ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// Quem está a executar este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span>&#x27;[middleware client], process.server&#x27;<span style="color:#000000">, process.server, </span>&#x27;, process.client=&#x27;<span style="color:#000000">, process.client)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestion du cookie de la session PHP dans le navigateur</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// le cookie de la session PHP du navigateur doit être identique à celui trouvé en session nuxt</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// l&#x27;acion [fin-session] reçoit un nouveau cookie PHP (serveur comme client nuxt)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// si c&#x27;est le serveur qui le reçoit, le client doit le transmettre au navigateur</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// pour ses propres échanges avec le serveur PHP</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on est ici dans un routing client</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on récupère le cookie de la session PHP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão do cookie de sessão PHP no navegador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// O cookie de sessão PHP do navegador deve ser idêntico ao encontrado na sessão Nuxt</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a ação [fin-session] recebe um novo cookie PHP (tanto no servidor como no cliente Nuxt)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// se for o servidor a recebê-lo, o cliente deve transmiti-lo ao navegador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// para as suas próprias comunicações com o servidor PHP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// estamos aqui num encaminhamento do cliente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// recuperamos o cookie da sessão PHP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> phpSessionCookie = context.store.state.phpSessionCookie</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (phpSessionCookie) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// s&#x27;il existe, on affecte le cookie de session PHP au navigateur</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// se existir, atribui-se o cookie de sessão PHP ao navegador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    document.cookie = phpSessionCookie</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on met dans la session le nom de la page où on va - pas de redirection serveur</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// coloca-se na sessão o nome da página para onde se vai - sem redirecionamento do servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  context.store.commit(<span style="color:#a31515">&#x27;replace&#x27;</span>, { serverRedirection: <span style="color:#0000ff">false</span>, from: context.route.name })</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on sauvegarde le store dans la session [nuxt]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// guardamos o store na sessão [nuxt]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> session = context.app.$session()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  session.value.store = context.store.state</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  session.save(context)</span></span>
@@ -1062,93 +1066,93 @@
 </code></pre></div>
 
 <ul>
-  <li>São adicionadas as linhas 19–24;
+  <li>são adicionadas as linhas 19-24;
   </li>
-  <li>Linha 20: Armazenamos o nome da página [<span style="color: #000000">context.route.name</span>] que será exibida na loja, que servirá então como a página de onde viemos durante o próximo passo de roteamento. Além disso, veremos que, no roteamento do servidor [nuxt], ele precisa saber se o roteamento atual decorre de um redirecionamento anterior pelo servidor [nuxt]. Aqui, esse não é o caso, por isso definimos a propriedade [<span style="color: #000000">serverRedirection</span>] como [false];
+  <li>linha 20: insere-se na memória o nome da página [context.route.name] que vai ser apresentada e que será, assim, no encaminhamento seguinte, a página de onde se vem. Além disso, veremos que, no encaminhamento do servidor [nuxt], este precisa de saber se o encaminhamento em curso resulta de um redirecionamento anterior do servidor [nuxt]. Neste caso, não é esse o caso, pelo que definimos a propriedade [serverRedirection] como [false];
   </li>
-  <li>linhas 22–24: o estado do store é colocado na sessão [nuxt] (linha 23), depois a sessão [nuxt] é guardada num cookie (linha 24), que por sua vez será guardado no navegador do cliente [nuxt];
+  <li>linhas 22-24: o estado do armazenamento é colocado na sessão [nuxt] (linha 23) e, em seguida, a sessão [nuxt] é guardada num cookie (linha 24), que, por sua vez, será guardado no navegador do cliente [nuxt];
   </li>
 </ul>
 
-<p>Voltemos ao script de roteamento do servidor [nuxt]:</p>
+<p>Voltemos ao script de encaminhamento do servidor [nuxt]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> </span>function<span style="color:#000000">(context) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// qui exécute ce code ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// Quem executa este código?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span>&#x27;[middleware server], process.server&#x27;<span style="color:#000000">, process.server, </span>&#x27;, process.client=&#x27;<span style="color:#000000">, process.client)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on récupère quelques informations dans le store [nuxt]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// recuperamos algumas informações do armazenamento [nuxt]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> store = context.store</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// d&#x27;où vient-on ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// de onde viemos?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> from = store.state.from || <span style="color:#a31515">&#x27;nowhere&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// où va-t-on ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// Para onde vamos?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> to = context.route.name</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// éventuelle redirection</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// eventual redirecionamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">let</span> redirection = <span style="color:#a31515">&#x27;&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestion du routage terminé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gestão do encaminhamento concluída</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">let</span> done = <span style="color:#0000ff">false</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// est-on déjà dans une redirection du serveur [nuxt]?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// já estamos num redirecionamento do servidor [nuxt]?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (store.state.serverRedirection) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// rien à faire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// não há nada a fazer</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    done = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// est-ce un rechargement de page ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// trata-se de uma atualização da página?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (to === from) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// rien à faire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// não há nada a fazer</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    done = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// contrôle de la navigation du serveur [nuxt]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on s&#x27;inspire de la navigation client dans le composant [navigation]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// cas où la session PHP n&#x27;a pas démarré</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// controlo da navegação do servidor [nuxt]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// baseia-se na navegação do cliente no componente [navigation]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// caso em que a sessão PHP não tenha sido iniciada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (!done &amp;&amp; !store.state.jsonSessionStarted &amp;&amp; to !== <span style="color:#a31515">&#x27;index&#x27;</span>) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// redirection</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// redirecionamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    redirection = <span style="color:#a31515">&#x27;index&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// travail terminé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// trabalho concluído</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    done = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// cas où l&#x27;utilisateur n&#x27;est pas authentifié</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// caso em que o utilizador não esteja autenticado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (!done &amp;&amp; store.state.jsonSessionStarted &amp;&amp; !store.state.userAuthenticated &amp;&amp; to !== <span style="color:#a31515">&#x27;authentification&#x27;</span>) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// redirection</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// redirecionamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    redirection = from</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// travail terminé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// trabalho concluído</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    done = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// cas où l&#x27;utilisateur a été authentifié</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// caso em que o utilizador foi autenticado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (!done &amp;&amp; store.state.jsonSessionStarted &amp;&amp; store.state.userAuthenticated &amp;&amp; to !== <span style="color:#a31515">&#x27;get-admindata&#x27;</span> &amp;&amp; to !== <span style="color:#a31515">&#x27;fin-session&#x27;</span>) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on reste sur la même page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// permanece-se na mesma página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    redirection = from</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// travail terminé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// trabalho concluído</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    done = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// cas où [adminData] a été obtenu</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// caso em que [adminData] foi obtido</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (!done &amp;&amp; store.state.jsonSessionStarted &amp;&amp; store.state.userAuthenticated &amp;&amp; store.state.adminData &amp;&amp; to !== <span style="color:#a31515">&#x27;fin-session&#x27;</span>) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on reste sur la même page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// permanece-se na mesma página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    redirection = from</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// travail terminé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// trabalho concluído</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    done = <span style="color:#0000ff">true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on a fait tous les contrôles ---------------------</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// redirection ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// foram realizadas todas as verificações ---------------------</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// redirecionamento?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (redirection) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on note la redirection dans le store</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// regista-se o redirecionamento na loja</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    store.commit(<span style="color:#a31515">&#x27;replace&#x27;</span>, { serverRedirection: <span style="color:#0000ff">true</span> })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  } <span style="color:#0000ff">else</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// pas de redirection</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem redirecionamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    store.commit(<span style="color:#a31515">&#x27;replace&#x27;</span>, { serverRedirection: <span style="color:#0000ff">false</span>, from: to })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on sauvegarde le store dans la session [nuxt]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// guardamos o armazenamento na sessão [nuxt]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> session = context.app.$session()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  session.value.store = store.state</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  session.save(context)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// on fait l&#x27;éventuelle redirection</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// é efetuado o eventual redirecionamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">if</span> (redirection) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.redirect({ name: redirection })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -1156,84 +1160,84 @@
 </code></pre></div>
 
 <ul>
-  <li>linhas 6–9: recuperam o valor de [from] do armazenamento do servidor [nuxt];
+  <li>linhas 6-9: recupera-se o valor de [from] na memória do servidor [nuxt];
   </li>
-  <li>linha 11: registamos o destino da rota atual;
+  <li>linha 11: regista-se o destino do encaminhamento atual;
   </li>
-  <li>linha 13: o encaminhamento pode resultar num redirecionamento do navegador do cliente. [redirection] será o destino desse redirecionamento;
+  <li>linha 13: o encaminhamento pode levar a um redirecionamento do navegador do cliente. [redirection] será o destino desse redirecionamento;
   </li>
-  <li>linha 15: [done] definido como [true] indica que o encaminhamento está concluído;
+  <li>linha 15: [done] para [true] indica que o encaminhamento está concluído;
   </li>
-  <li>linhas 17–21: Primeiro, verificamos se o encaminhamento atual resultou de um pedido de redirecionamento enviado para o navegador do cliente. Esta informação está armazenada na propriedade [serverRedirection] do armazenamento. Se esta propriedade for verdadeira, então o servidor [nuxt] enviou um redirecionamento para o navegador do cliente durante o pedido anterior ao servidor [nuxt]. Neste caso, não é necessário qualquer encaminhamento. Durante a solicitação anterior, o roteador do servidor [nuxt] decidiu que o navegador do cliente deveria ser redirecionado. Essa decisão não precisa ser substituída por um novo roteamento;
+  <li>linhas 17-21: verifica-se primeiro se o encaminhamento atual resulta de um pedido de redirecionamento enviado ao navegador do cliente. Esta informação está armazenada na propriedade [serverRedirection] do armazenamento. Se esta propriedade for verdadeira, significa que o servidor [nuxt] enviou um redirecionamento para o navegador do cliente durante a solicitação anterior ao servidor [nuxt]. Neste caso, não há encaminhamento a efetuar. Na solicitação anterior, o encaminhador do servidor [nuxt] decidiu que o navegador do cliente deveria ser redirecionado. Esta decisão não deve ser posta em causa por um novo encaminhamento;
   </li>
-  <li>linhas 23–27: verificamos se o encaminhamento atual é uma recarga da página. Se for, deixamos que prossiga;
+  <li>linhas 23-27: verifica-se se o encaminhamento em curso corresponde a uma atualização da página. Se for o caso, deixa-se que o processo siga o seu curso;
   </li>
-  <li>A partir da linha 29, retomamos as regras aplicadas no componente [navigation] do cliente [nuxt] (ver parágrafo anterior);
+  <li>a partir da linha 29, retomam-se as regras aplicadas no componente [navigation] do cliente [nuxt] (ver parágrafo anterior);
   </li>
-  <li>linhas 32–38: tratamos o caso em que a sessão JSON não foi iniciada e o destino do roteamento não é a página [index]. Neste caso, redirecionamos o navegador do cliente para a página [index];
+  <li>linhas 32-38: trata-se do caso em que a sessão jSON não foi iniciada e o destino do encaminhamento não é a página [index]. Neste caso, redireciona-se o navegador do cliente para a página [index];
   </li>
-  <li>linhas 40–46: tratamos o caso em que a sessão JSON já começou, o utilizador não está autenticado e o destino do encaminhamento atual não é a página [authentication]. Neste caso, rejeitamos o encaminhamento e permanecemos onde estávamos;
+  <li>linhas 40-46: trata-se do caso em que a sessão jSON foi iniciada, o utilizador não está autenticado e o destino do encaminhamento atual não é a página [authentification]. Neste caso, o encaminhamento é recusado e permanece-se na página atual;
   </li>
-  <li>linhas 48–54: trata do caso em que a sessão JSON já começou, o utilizador está autenticado e o destino de encaminhamento atual não é nem a página [get-admindata] nem a página [end-session], que são então os únicos destinos possíveis. Neste caso, o encaminhamento solicitado é rejeitado e voltamos para onde estávamos anteriormente;
+  <li>linhas 48-54: tratamos o caso em que a sessão jSON foi iniciada, o utilizador está autenticado e o destino do encaminhamento atual não é nem a página [get-admindata], nem a página [fin-session], que são, nesse momento, os únicos destinos possíveis. Neste caso, rejeita-se o encaminhamento solicitado e regressa-se ao ponto em que se estava anteriormente;
   </li>
-  <li>linhas 56–62: tratamos o caso em que [adminData] foi obtido. Neste caso, existe apenas um destino de encaminhamento possível: a página [fin-session]. Se essa não fosse a página solicitada, rejeitamos o encaminhamento e voltamos para onde estávamos anteriormente;
+  <li>linhas 56-62: trata-se do caso em que se obteve [adminData]. Neste caso, existe apenas um destino possível para o encaminhamento: a página [fin-session]. Se não fosse esta a página solicitada, rejeita-se o encaminhamento e regressa-se ao ponto anterior;
   </li>
-  <li>linhas 64–72: se ocorreu um redirecionamento, registamo-lo no armazenamento do servidor [nuxt]: [<span style="color: #000000">serverRedirection: </span><span style="color: #0000ff">true</span>]. Note que não atribuímos um valor à propriedade [from] do armazenamento. A razão é que haverá um redirecionamento a partir do navegador do cliente e vimos que, neste caso, não houve encaminhamento (linhas 17–20) e a propriedade [from] do armazenamento não é utilizada;
+  <li>linhas 64-72: se tiver havido redirecionamento, regista-se no armazenamento do servidor [nuxt]: [serverRedirection: true]. Note-se que não se atribui qualquer valor à propriedade [from] do armazenamento. A razão para isso é que vai haver um redirecionamento do navegador do cliente e vimos que, neste caso, não houve encaminhamento (linhas 17-20) e a propriedade [from] do armazenamento não é utilizada;
   </li>
-  <li>Linhas 66–69: Se não houver redirecionamento, isso também é anotado no armazenamento do servidor [nuxt]: [<span style="color: #000000">serverRedirection: </span><span style="color: #0000ff">false</span>]. Além disso, o roteamento atual exibirá a página [to], que para a próxima solicitação (cliente ou servidor [nuxt]) se tornará a página anterior. É por isso que escrevemos [<span style="color: #000000"><mark style="background-color: #ffff00">from: to</mark></span>];
+  <li>linhas 66-69: se não houver redirecionamento, então isso também é registado no armazenamento do servidor [nuxt]: [serverRedirection: false]. Além disso, o encaminhamento em curso irá apresentar a página [to], que, para o pedido seguinte (cliente ou servidor [nuxt]), se tornará a página anterior. É por isso que se escreve [from: to];
   </li>
-  <li>linhas 73–76: Guardamos o store na sessão [nuxt], que por sua vez é guardada num cookie;
+  <li>linhas 73-76: guardamos o store na sessão [nuxt], que por sua vez é guardada num cookie;
   </li>
-  <li>linhas 77–80: se [redirection] não estiver vazio, instruímos o navegador a redirecionar. Caso contrário (não mostrado aqui), o ciclo de vida do servidor [nuxt] continuará: a página [to] será processada pelo servidor [nuxt] e enviada para o navegador do cliente [nuxt] juntamente com o cookie de sessão [nuxt];
+  <li>linhas 77-80: se [redirection] não estiver vazio, solicita-se ao navegador que se redirecione. Caso contrário (o que não se vê aqui), o ciclo de vida do servidor [nuxt] continuará: a página [to] será processada pelo servidor [nuxt] e enviada para o navegador do cliente [nuxt] com o cookie de sessão [nuxt];
   </li>
 </ul>
 
-<p>O roteamento escolhido aqui para o servidor [nuxt] é arbitrário. Poderíamos ter escolhido outro ou, como mencionado, não ter usado roteamento algum. O escolhido acima tem a vantagem de manter sempre a aplicação num estado estável, independentemente da URL solicitada pelo utilizador.</p>
-<p>Podemos melhorar ligeiramente isto quando a página que é carregada no final é a página original. Existem dois casos:</p>
+<p>O encaminhamento aqui escolhido para o servidor [nuxt] é arbitrário. Poderia ter-se escolhido outro ou, como já foi referido, não se poderia ter feito qualquer encaminhamento. O escolhido acima tem a vantagem de manter sempre a aplicação num estado estável, independentemente da página URL solicitada pelo utilizador.</p>
+<p>É possível melhorar um aspeto quando a página carregada no final é a página original. Existem dois casos:</p>
 <ul>
-  <li>o utilizador tenha acionado uma atualização da página (to===from);
+  <li>o utilizador provocou uma recarga da página (to===from);
   </li>
-  <li>existem redirecionamentos para a página original (redirecionamento===de);
+  <li>existem redirecionamentos para a página original (redirecionamento===from);
   </li>
 </ul>
 
-<p>Em ambos os casos, a página original será executada novamente com a sua chamada assíncrona para o servidor de cálculo de impostos. Vejamos um exemplo. Se, uma vez autenticado, o utilizador recarregar a página (F5). Neste caso, no roteamento acima, temos: [to]=[from]=[authentication]. Não há redirecionamento. A página [para=autenticação] será executada pelo servidor [nuxt]. Se não fizermos nada, a função [asyncData] será executada novamente. Isto é desnecessário, uma vez que a autenticação já foi realizada.</p>
-<p>Podemos melhorar isto modificando ligeiramente a página [authentication]:</p>
+<p>Em ambos os casos, a página original será novamente executada com a sua chamada assíncrona ao servidor de cálculo do imposto. Vejamos um exemplo. Se, uma vez autenticado, o utilizador recarregar a página (F5). Neste caso, no roteamento acima, temos: [to]=[from]=[authentification]. Não há redirecionamento. A página [to=authentification] será executada pelo servidor [nuxt]. Se não for tomada nenhuma medida, a função [asyncData] será executada novamente. Isso é desnecessário, uma vez que a autenticação já foi efetuada.</p>
+<p>É possível melhorar a situação alterando ligeiramente a página [authentification]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
-<span class="odt-code-line"><span class="odt-code-line-content">// asynchronous data</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// dados assíncronos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">async</span> asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[authentification asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// don&#x27;t do things twice if the page has already been requested</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// não se repetem as operações se a página já tiver sido solicitada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.server &amp;&amp; context.store.state.userAuthenticated) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[authentification asyncData canceled]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">return</span> { result: <span style="color:#a31515">&#x27;[succès]&#x27;</span> }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      // customer [nuxt]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">     // cliente [nuxt]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.client) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">try</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// authenticate to the server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// autenticação no servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linhas 6-9: se a página estiver a ser servida pelo servidor [nuxt] e verificarmos no store que a autenticação já foi realizada, então devolvemos o resultado desejado diretamente (linha 8);
+  <li>linhas 6-9: se a página for executada pelo servidor [nuxt] e se for detetado na memória que a autenticação já foi efetuada, então devolve-se diretamente o resultado pretendido (linha 8);
   </li>
 </ul>
 
-<p>Fazemos o mesmo para todas as páginas:</p>
+<p>Faz-se o mesmo para todas as páginas:</p>
 <p><strong>Página [index]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
-<span class="odt-code-line"><span class="odt-code-line-content">// asynchronous data</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// dados assíncronos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">async</span> asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[index asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// don&#x27;t do things twice if the page has already been requested</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// não se repete o processo se a página já tiver sido solicitada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.server &amp;&amp; context.store.state.jsonSessionStarted) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[index asyncData canceled]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">return</span> { result: <span style="color:#a31515">&#x27;[succès]&#x27;</span> }</span></span>
@@ -1244,54 +1248,54 @@
 
 <p><strong>Página [get-admindata]</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
-<span class="odt-code-line"><span class="odt-code-line-content">// asynchronous data</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// dados assíncronos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">async</span> asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[get-admindata asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// don&#x27;t do things twice if the page has already been requested</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// não se faz as coisas duas vezes se a página já tiver sido solicitada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.server &amp;&amp; context.store.state.adminData) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[get-admindata asyncData canceled]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">return</span> { result: context.store.state.adminData }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.client) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">try</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ...  </span></span>
 </code></pre></div>
 
-<p><strong>Página [fim da sessão]</strong></p>
+<p><strong>Página [fin-session]</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
-<span class="odt-code-line"><span class="odt-code-line-content">// asynchronous data</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// dados assíncronos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">async</span> asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[fin-session asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// don&#x27;t do things twice if the page has already been requested</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// não se repete o processo se a página já tiver sido solicitada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.server &amp;&amp; context.store.state.jsonSessionStarted &amp;&amp; !context.store.state.userAuthenticated) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[fin-session asyncData canceled]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> { result: </span>&quot;[succès]. La session jSON reste initialisée mais vous n&#x27;êtes plus authentifié(e).&quot;<span style="color:#000000"> }</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer case [nuxt]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// caso do cliente [nuxt]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (process.client) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">try</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   </span></span>
 </code></pre></div>
 
-<h2 id="164-execucao">16.4. <span style="color: #4f81bd">Execução</span></h2>
-<p>Para executar este exemplo, certifique-se de que apaga o cookie de sessão [nuxt] e o cookie PHP do navegador que está a executar o cliente [nuxt] antes da execução, para começar do zero. Segue-se um exemplo utilizando o navegador Chrome:</p>
-<p><img src="images/1000000000000380000001D2F02C8ECA.png" width="358" height="186" style="width:9.479cm;height:4.93cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000380000001D2F02C8ECA.png" /></p>
-<h2 id="165-conclusao">16.5. <span style="color: #4f81bd">Conclusão</span></h2>
-<p>O encaminhamento no servidor [nuxt] é complexo porque é necessário antecipar todos os URLs que o utilizador possa digitar manualmente. Este é um exemplo clássico. Uma aplicação [nuxt] não se destina a ser utilizada desta forma. Assim que a página [index] for servida pelo encaminhador do servidor [nuxt], os pedidos subsequentes feitos ao servidor poderão ser redirecionados para uma página de erro.</p>
-<p>No caso específico do nosso exemplo [nuxt-13], o encaminhamento no servidor [nuxt] era desnecessário. O comportamento padrão (essencialmente sem encaminhamento) no exemplo [nuxt-12] funcionou perfeitamente.</p>
+<h2 id="164-execution">16.4. <span style="color: #4f81bd">Exécution</span></h2>
+<p>Para executar este exemplo, é necessário, antes da execução, eliminar o cookie de sessão [nuxt] e o cookie PHP do navegador que está a executar o cliente [nuxt], de modo a partir de uma situação limpa. Segue-se um exemplo com o navegador Chrome:</p>
+<p><img src="images/1000000000000380000001D2F02C8ECA.png" width="358" height="186" style="width:9.479cm;height:4.932cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000380000001D2F02C8ECA.png" /></p>
+<h2 id="165-conclusion">16.5. <span style="color: #4f81bd">Conclusion</span></h2>
+<p>O encaminhamento do servidor [nuxt] é complexo, pois é necessário prever todos os URL que o utilizador possa digitar manualmente. Trata-se de um caso clássico. Uma aplicação [nuxt] não se destina a ser utilizada desta forma. Assim que a página [index] for servida pelo router do servidor [nuxt], seria possível redirecionar as chamadas seguintes feitas ao servidor para uma página de erro.</p>
+<p>No caso específico do nosso exemplo [nuxt-13], o encaminhamento do servidor [nuxt] era desnecessário. O encaminhamento por predefinição (ou seja, a ausência de encaminhamento) no exemplo [nuxt-12] era perfeitamente adequado.</p>
 
 
 

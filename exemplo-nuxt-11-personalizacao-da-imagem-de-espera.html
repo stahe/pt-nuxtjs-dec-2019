@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-nuxtjs-dec-2019/exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html">
       
       
-        <link rel="prev" href="exemplo-nuxt-10-asyncdata-e-carregamento.html">
+        <link rel="prev" href="exemplo-nuxt-10-asyncdata-e-a-carregar.html">
       
       
-        <link rel="next" href="exemplo-nuxt-12-pedidos-http-com-axios.html">
+        <link rel="next" href="exemplo-nuxt-12-solicitacoes-http-com-axios.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento - Uma introdução ao framework NUXT.JS através de exemplos</title>
+        <title>14. Exemplo [nuxt-11]: personalização da imagem de espera - Uma introdução ao framework NUXT.JS através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#14-exemplo-nuxt-11-personalizar-a-imagem-de-carregamento" class="md-skip">
+        <a href="#14-exemplo-nuxt-11-personalizacao-da-imagem-de-espera" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+              14. Exemplo [nuxt-11]: personalização da imagem de espera
             
           </span>
         </div>
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introducao-a-estrutura-nuxtjs.html" class="md-nav__link">
+      <a href="introducao-ao-framework-nuxtjs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Introdução à estrutura NUXT.JS
+    1. Introdução ao framework NUXT.JS
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-01-roteamento-e-navegacao.html" class="md-nav__link">
+      <a href="exemplo-nuxt-01-encaminhamento-e-navegacao.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Exemplo [nuxt-01]: Roteamento e Navegação
+    4. Exemplo [nuxt-01]: encaminhamento e navegação
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Exemplo [nuxt-02]: Páginas do servidor e do cliente
+    5. Exemplo [nuxt-02]: páginas do servidor e do cliente
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Exemplo [nuxt-04]: Manutenção de uma sessão cliente/servidor
+    7. Exemplo [nuxt-04]: manutenção de uma sessão cliente/servidor
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    8. Exemplo [nuxt-05]: Persistência do store com um cookie de sessão
+    8. Exemplo [nuxt-05]: persistência do store com um cookie de sessão
   
 
     
@@ -526,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. Exemplo [nuxt-06]: Injeção no contexto de um gestor de sessão
+    9. Exemplo [nuxt-06]: injeção no contexto de um gestor de sessão
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-07-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
+      <a href="exemplo-nuxt-07-os-contextos-do-cliente-e-do-servidor.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo [nuxt-07]: Contextos do Cliente e do Servidor
+    10. Exemplo [nuxt-07]: os contextos do cliente e do servidor
   
 
     
@@ -573,14 +575,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-08-middleware-de-roteamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-08-middlewares-de-encaminhamento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Exemplo [nuxt-08]: Middleware de roteamento
+    11. Exemplo [nuxt-08]: middlewares de encaminhamento
   
 
     
@@ -607,7 +609,7 @@
   <span class="md-ellipsis">
     
   
-    12. Exemplo [nuxt-09]: Controlo da navegação
+    12. Exemplo [nuxt-09]: controlo da navegação
   
 
     
@@ -627,14 +629,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-10-asyncdata-e-carregamento.html" class="md-nav__link">
+      <a href="exemplo-nuxt-10-asyncdata-e-a-carregar.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Exemplo [nuxt-10]: asyncData e carregamento
+    13. Exemplo [nuxt-10]: asyncData e «a carregar»
   
 
     
@@ -670,7 +672,7 @@
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -681,14 +683,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="exemplo-nuxt-11-personalizar-a-imagem-de-carregamento.html" class="md-nav__link md-nav__link--active">
+      <a href="exemplo-nuxt-11-personalizacao-da-imagem-de-espera.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Exemplo [nuxt-11]: Personalizar a imagem de carregamento
+    14. Exemplo [nuxt-11]: personalização da imagem de espera
   
 
     
@@ -769,15 +771,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#146-execucao" class="md-nav__link">
+  <a href="#146-execution" class="md-nav__link">
     <span class="md-ellipsis">
       
-        14.6. Execução
+        14.6. Exécution
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="14.6. Execução">
+    <nav class="md-nav" aria-label="14.6. Exécution">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -792,10 +794,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1462-a-pagina-index-servida-pelo-servidor" class="md-nav__link">
+  <a href="#1462-l-uma-pagina-index-executada-pelo-servidor" class="md-nav__link">
     <span class="md-ellipsis">
       
-        14.6.2. A página [index] servida pelo servidor
+        14.6.2. L, uma página [index] executada pelo servidor
       
     </span>
   </a>
@@ -877,14 +879,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-12-pedidos-http-com-axios.html" class="md-nav__link">
+      <a href="exemplo-nuxt-12-solicitacoes-http-com-axios.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Exemplo [nuxt-12]: Pedidos HTTP com axios
+    15. Exemplo [nuxt-12]: solicitações HTTP com axios
   
 
     
@@ -904,14 +906,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-13-verificar-a-navegacao-do-nuxt-12.html" class="md-nav__link">
+      <a href="exemplo-nuxt-13-verificacao-da-navegacao-de-nuxt-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Exemplo [nuxt-13]: Verificar a navegação do [nuxt-12]
+    16. Exemplo [nuxt-13]: verificação da navegação de [nuxt-12]
   
 
     
@@ -931,14 +933,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-nuxt-20-portar-o-exemplo-vuejs-22.html" class="md-nav__link">
+      <a href="exemplo-nuxt-20-adaptacao-do-exemplo-vuejs-22.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Exemplo [nuxt-20]: Portar o exemplo [vuejs-22]
+    17. Exemplo [nuxt-20]: adaptação do exemplo [vuejs-22]
   
 
     
@@ -968,72 +970,73 @@
 
 
 
-<h1 id="14-exemplo-nuxt-11-personalizar-a-imagem-de-carregamento">14. <span style="color: #365f91">Exemplo [nuxt-11]: Personalizar a imagem de carregamento</span></h1>
-<p>Por predefinição, a imagem de carregamento do [nuxt] é uma barra de progresso. O exemplo [nuxt-11] mostra que pode substituí-la pela sua própria imagem de carregamento:</p>
-<p><img src="images/10000000000008550000030A852B5A87.png" width="533" height="194" style="width:14.109cm;height:5.145cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008550000030A852B5A87.png" /></p>
-<p>O exemplo [nuxt-11] também mostra como lidar com erros de carregamento.</p>
-<p><img src="images/1000000000000855000003274C636D62.png" width="533" height="202" style="width:14.109cm;height:5.338cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000855000003274C636D62.png" /></p>
-<p>O exemplo [nuxt-11] deriva inicialmente do exemplo [nuxt-10]:</p>
-<p><img src="images/100000000000011E00000154E95F9BA4.png" width="143" height="170" style="width:3.782cm;height:4.496cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011E00000154E95F9BA4.png" /></p>
-<p>Em [1], vamos adicionar um plugin para o cliente que será responsável por gerir eventos entre componentes.</p>
-<p><a id="nuxt11eventbus"></a>
-<a id="refheadingtoc1254732440889551"></a></p>
+<h1 id="14-exemplo-nuxt-11-personalizacao-da-imagem-de-espera">14. <span style="color: #365f91">Exemplo [nuxt-11]: personalização da imagem de espera</span></h1>
+<p>Por predefinição, a imagem de espera da função [nuxt] é uma barra de progresso. O exemplo [nuxt-11] mostra que é possível substituí-la pela sua própria imagem de espera:</p>
+<p><img src="images/10000000000008550000030A852B5A87.png" width="533" height="195" style="width:14.109cm;height:5.151cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008550000030A852B5A87.png" /></p>
+<p>O exemplo [nuxt-11] também mostra como gerir erros de carregamento.</p>
+<p><img src="images/1000000000000855000003274C636D62.png" width="533" height="201" style="width:14.109cm;height:5.33cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000855000003274C636D62.png" /></p>
+<p>O exemplo [nuxt-11] é obtido inicialmente por cópia do exemplo [nuxt-10]:</p>
+<p><img src="images/100000000000011E00000154E95F9BA4.png" width="143" height="170" style="width:3.782cm;height:4.5cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011E00000154E95F9BA4.png" /></p>
+<p>Vamos adicionar, no [1], um plugin para o cliente cuja função será gerir eventos entre componentes.</p>
+<p><span id="nuxt11eventbus" name="nuxt11eventbus" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc1254732440889551" name="refheadingtoc1254732440889551" class="odt-bookmark-anchor"></span></p>
 <h2 id="141-o-plugin-event-bus">14.1. <span style="color: #4f81bd">O plugin [event-bus]</span></h2>
-<p>O plugin [event-bus] será executado tanto pelo cliente como pelo servidor, mas veremos que não funciona no lado do servidor. O seu código é o seguinte:</p>
+<p>O plugin [event-bus] será executado pelo cliente e pelo servidor, mas veremos que não funciona no lado do servidor. O seu código é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">// on crée un bus d&#x27;événements entre les vues</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// cria-se um barramento de eventos entre as vistas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> Vue </span>from<span style="color:#000000"> </span><span style="color:#a31515">&#x27;vue&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span> <span style="color:#0000ff">default</span> (context, inject) =&gt; {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// le bus d&#x27;événements</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// o barramento de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">const</span> eventBus = <span style="color:#0000ff">new</span> Vue()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// injection d&#x27;une fonction [eventBus] dans le contexte</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// injeção de uma função [eventBus] no contexto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  inject(<span style="color:#a31515">&#x27;eventBus&#x27;</span>, () =&gt; eventBus)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 5: o event bus é uma instância da classe [Vue]. Esta classe fornece métodos para lidar com eventos:
+  <li>linha 5: o barramento de eventos é uma instância da classe [Vue]. Com efeito, esta classe possui os métodos para gerir eventos:
     <ul>
       <li>[$emit]: para emitir um evento;
       </li>
-      <li>[$on]: para ouvir um evento específico;
+      <li>[$on]: para ficar à escuta de um evento específico;
       </li>
     </ul>
   </li>
 </ul>
 
-<p>Este barramento de eventos irá lidar apenas com um evento, [loading], que será utilizado pelas páginas para iniciar/parar a animação de carregamento enquanto se aguarda a conclusão de uma função assíncrona;</p>
+<p>Este barramento de eventos irá gerir apenas um evento, [loading], que será utilizado pelas páginas para iniciar/parar a animação de espera pelo fim de uma função assíncrona;</p>
 <ul>
-  <li>linha 7: criamos uma função [$eventBus] (primeiro argumento) cuja função será devolver o objeto [eventBus] que acabámos de criar (segundo argumento). Esta função é injetada no contexto para que esteja disponível nos objetos [context.app] e [this] das páginas;
+  <li>linha 7: cria-se uma função [$eventBus] (1.º argumento), cuja função será devolver o objeto [eventBus] que acabámos de criar (2.º argumento). Esta função é inserida no contexto para que esteja disponível nos objetos [context.app] e [this] das páginas;
   </li>
 </ul>
-<p><a id="nuxt11defaultvue"></a>
-<a id="refheadingtoc131381849848624"></a></p>
+
+<p><span id="nuxt11defaultvue" name="nuxt11defaultvue" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc131381849848624" name="refheadingtoc131381849848624" class="odt-bookmark-anchor"></span></p>
 <h2 id="142-o-layout-defaultvue">14.2. <span style="color: #4f81bd">O layout [default.vue]</span></h2>
 <p>O layout [default.vue] evolui da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">div</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span>=&quot;container&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span>b-card<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- un message --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- uma mensagem --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;success&quot;<span style="color:#000000"> </span><span style="color:#ff0000">align</span>=&quot;center&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span>[nuxt-11] : personnalisation de l&#x27;attente, gestion des erreurs<span style="color:#0000ff">&lt;/</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- la vue courante du routage --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- a vista atual do encaminhamento --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">&lt;</span><span style="color:#800000">nuxt</span> <span style="color:#0000ff">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- loading --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- a carregar --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">v-if</span>=&quot;showLoading&quot;<span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;light&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span>Requête au serveur de données en cours...<span style="color:#0000ff">&lt;/</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>&lt;<span style="color:#800000">div</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span>=&quot;spinner-border ml-auto&quot;<span style="color:#000000"> </span><span style="color:#ff0000">role</span>=&quot;status&quot;<span style="color:#000000"> </span><span style="color:#ff0000">aria-hidden</span>=&quot;true&quot;&gt;&lt;/<span style="color:#800000">div</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- erreur de chargement --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- erro de carregamento --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">v-if</span>=&quot;showErrorLoading&quot;<span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;danger&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span>La requête au serveur de données a échoué : <span style="font-weight:bold">{{</span> <span style="color:#800080">errorLoadingMessage</span> <span style="font-weight:bold">}}</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-card<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;/<span style="color:#800000">div</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
@@ -1044,15 +1047,15 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      showErrorLoading: <span style="color:#0000ff">false</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[default beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[default created]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// listen to the evt [loading]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// a escutar o evento [loading]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">this</span>.$eventBus().$on(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">this</span>.mShowLoading)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// and the [errorLoadingMessage] event</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// bem como o evento [errorLoadingMessage]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">this</span>.$eventBus().$on(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">this</span>.mShowErrorLoading)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount() {</span></span>
@@ -1062,12 +1065,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[default mounted]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  methods: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// load management</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// gestão do carregamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    mShowLoading(value) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[default mShowLoading], showLoading=&#x27;<span style="color:#000000">, value)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.showLoading = value</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// loading error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// erro de carregamento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    mShowErrorLoading(value, errorLoadingMessage) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[default mShowErrorLoading], showErrorLoading=&#x27;<span style="color:#000000">, value, </span>&#x27;errorLoadingMessage=&#x27;<span style="color:#000000">, errorLoadingMessage)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.showErrorLoading = value</span></span>
@@ -1079,79 +1082,80 @@
 </code></pre></div>
 
 <ul>
-  <li>linhas 11–14: a animação de carregamento. É exibida apenas se a propriedade [showLoading] for verdadeira (linha 29);
+  <li>linhas 11-14: a animação de espera. Só é apresentada se a propriedade [showLoading] for verdadeira (linha 29);
   </li>
-  <li>linhas 16–18: a mensagem de erro de carregamento. É exibida apenas se a propriedade [showErrorLoading] (linha 30) for verdadeira;
+  <li>linhas 16-18: a mensagem de erro de carregamento. Só é apresentada se a propriedade [showErrorLoading] (linha 30) for verdadeira;
   </li>
-  <li>linhas 29-30: quando o componente é carregado inicialmente, a animação de carregamento é ocultada, assim como a mensagem de erro;
+  <li>linhas 29-30: no carregamento inicial do componente, a animação de espera é ocultada, assim como a mensagem de erro;
   </li>
-  <li>linhas 37–43: quando criada, a página aguarda o evento [loading] (primeiro argumento) no barramento de eventos criado pelo plugin. Ao recebê-lo, executa o método [mShowLoading] nas linhas 52–55 (segundo argumento);
+  <li>linhas 37-43: quando é criada, a página escuta o evento [loading] (1.º argumento) no barramento de eventos criado pelo plugin. Ao recebê-lo, executa o método [mShowLoading] das linhas 52-55 (2.º argumento);
   </li>
-  <li>linhas 52–55: O valor recebido pelo método [mShowLoading] será um booleano (verdadeiro/falso). É utilizado para mostrar ou ocultar a mensagem de carregamento;
+  <li>linhas 52-55: o valor recebido pelo método [mShowLoading] será um valor booleano (true/false). Serve para mostrar/ocultar a mensagem de espera;
   </li>
-  <li>linhas 41–42: Quando a página é criada, ela escuta o evento [errorLoading] (primeiro argumento) no barramento de eventos criado pelo plugin. Ao recebê-lo, ela executa o método [mShowErrorLoading] nas linhas 57–61 (segundo argumento);
+  <li>linhas 41-42: quando é criada, a página escuta o evento [errorLoading] (1.º argumento) no barramento de eventos criado pelo plugin. Ao recebê-lo, executa o método [mShowErrorLoading] das linhas 57-61 (2.º argumento);
   </li>
   <li>linha 57: o método [mShowErrorLoading] recebe dois argumentos:
     <ul>
-      <li>o primeiro argumento é um booleano (true/false) para mostrar ou ocultar a mensagem de erro;
+      <li>o primeiro argumento é um valor booleano (true/false) para mostrar ou ocultar a mensagem de erro;
       </li>
-      <li>o segundo argumento só está presente se tiver ocorrido um erro. Representa a mensagem de erro a ser exibida;
+      <li>o segundo argumento só está presente se tiver ocorrido um erro. Representa a mensagem de erro a apresentar;
       </li>
     </ul>
   </li>
-  <li>Os registos nas linhas 53 e 58 mostram-nos que os métodos [showLoading] e [showErrorLoading] <b>não são executados </b>no lado do servidor;
+  <li>os registos das linhas 53 e 58 vão mostrar-nos que os métodos [showLoading] e [showErrorLoading] <b>não são executados </b>no lado do servidor;
   </li>
 </ul>
+
 <h2 id="143-a-pagina-page1">14.3. <span style="color: #4f81bd">A página [page1]</span></h2>
-<p>O código da página [page1] altera-se da seguinte forma:</p>
+<p>O código da página [page1] evolui da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- vue n° 1 --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- vista n.º 1 --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">&lt;</span><span style="color:#800000">b-alert</span> <span style="color:#ff0000">slot</span><span style="color:#0000ff">=&quot;right&quot;</span> <span style="color:#ff0000">show</span> <span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;primary&quot;&gt;</span> Page 1 -- result=<span style="font-weight:bold">{{</span> <span style="color:#800080">result</span> <span style="font-weight:bold">}}</span> <span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-alert</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-timing-in-fetch-data */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Page1&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// asynchronous data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// dados assíncronos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a promise</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// retorna uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate an asynchronous function</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simulação de uma função assíncrona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(<span style="color:#0000ff">function</span>() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// end waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        console.log(</span>&#x27;[page1 asyncData finished]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// we make the result asynchronous - a random number here</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// retornamos o resultado assíncrono — um número aleatório aqui</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        resolve({ result: Math.floor(Math.random() * Math.floor(100)) })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 5000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
@@ -1169,70 +1173,70 @@
 </code></pre></div>
 
 <ul>
-  <li>As alterações ocorrem na função [asyncData] nas linhas 26–47;
+  <li>as alterações ocorrem na função [asyncData], nas linhas 26-47;
   </li>
-  <li>linhas 29–30: Antes de a função assíncrona começar, o evento [loading] é emitido para as outras páginas da aplicação. Note-se que em [asyncData] ainda não temos acesso ao objeto [this], que ainda não foi criado. Por isso, usamos o contexto passado como argumento para a função [asyncData] (linha 26);
+  <li>linhas 29-30: antes do início da função assíncrona, é emitido o evento [loading] para as outras páginas da aplicação. Recorde-se que, na função [asyncData], ainda não se tem acesso ao objeto [this], que ainda não foi criado. Utiliza-se, então, o contexto que a função [asyncData] recebe como argumento (linha 26);
   </li>
-  <li>linha 30: o barramento de eventos é utilizado para indicar que o carregamento está prestes a começar;
+  <li>linha 30: utiliza-se o barramento de eventos para indicar que o carregamento está prestes a começar;
   </li>
-  <li>linha 38: Utilizamos o barramento de eventos para indicar que o carregamento está concluído;
+  <li>linha 38: utiliza-se o barramento de eventos para indicar que o carregamento está concluído;
   </li>
 </ul>
 
-<p><strong>Nota</strong>: Em tempo de execução, quando a página [page1] é solicitada ao servidor, a imagem de carregamento não é exibida. Nos registos, vemos que, no lado do servidor, o método [default.mShowLoading] não é chamado. De qualquer forma, ver a imagem de carregamento não faz sentido quando a página é solicitada ao servidor. O servidor só envia a página para o navegador do cliente depois de a função [asyncData] ter terminado. A imagem de carregamento é, portanto, desnecessária. Este será o caso para todas as páginas da aplicação solicitadas diretamente ao servidor.</p>
+<p><strong>Nota</strong>: Durante a execução, quando a página [page1] é solicitada ao servidor, a imagem de espera não é exibida. Nos registos, verifica-se que, do lado do servidor, o método [default.mShowLoading] não é chamado. De qualquer forma, ver a imagem de espera não faz sentido quando a página é solicitada ao servidor. Este só envia a página para o navegador do cliente depois de a função [asyncData] ter terminado. A imagem de espera torna-se, então, desnecessária. Este será o caso para todas as páginas da aplicação solicitadas diretamente ao servidor.</p>
 <h2 id="144-a-pagina-index">14.4. <span style="color: #4f81bd">A página [index]</span></h2>
 <p>O código da página [index] é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- page principale --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- página principal --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;<span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;warning&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Home</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-timing-in-fetch-data */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Home&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// asynchronous data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// dados assíncronos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a promise</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// retorna uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate an asynchronous function</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simulação de uma função assíncrona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(<span style="color:#0000ff">function</span>() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// end waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        console.log(</span>&#x27;[page1 asyncData finished]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// we return an error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// retorna um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        reject(</span><span style="color:#0000ff">new</span><span style="color:#000000"> Error(</span>&quot;le serveur n&#x27;a pas répondu assez vite&quot;<span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 5000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }).catch((e) =&gt; context.error({ statusCode: 500, message: e.message }))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[home beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
@@ -1244,7 +1248,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[home mounted]&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">this</span>.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
@@ -1252,11 +1256,11 @@
 </code></pre></div>
 
 <ul>
-  <li>linhas 30–49: a função [asyncData] é idêntica à da página [page1], com uma exceção: na linha 46, a função assíncrona é encerrada em caso de falha (usando o método [reject]);
+  <li>linhas 30-49: a função [asyncData] é idêntica à da página [page1], com uma única diferença: na linha 46, a função assíncrona é encerrada em caso de falha (utilização do método [reject]);
   </li>
   <li>linha 46: o parâmetro da função [reject] é uma instância da classe [Error]. O parâmetro do construtor [Error] é a mensagem de erro;
   </li>
-  <li>linha 48: este erro é capturado pelo método [catch] do [Promise], que recebe o erro como parâmetro. Em seguida, usamos a função [context.error] para reportar o erro. O parâmetro da função [context.error] é um objeto com duas propriedades aqui:
+  <li>linha 48: este erro é interceptado pelo método [catch] da classe [Promise], que recebe o erro como parâmetro. Em seguida, utiliza-se a função [context.error] para declarar o erro. O parâmetro da função [context.error] é um objeto com, neste caso, duas propriedades:
     <ul>
       <li>[statusCode]: um código de erro HTTP;
       </li>
@@ -1266,126 +1270,126 @@
   </li>
 </ul>
 
-<p>Quer o [asyncData] seja executado pelo cliente ou pelo servidor, no caso de um [context.error], o [nuxt] apresenta a página [<strong>layouts/error.vue</strong>]:</p>
-<p><img src="images/1000000000000172000001D9BB99F161.png" width="148" height="189" style="width:3.911cm;height:5.001cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000172000001D9BB99F161.png" /></p>
-<p>Embora seja uma página, a página [error.vue] é procurada na pasta [layouts] (talvez para evitar que seja incluída nas rotas da aplicação?). Aqui, a página [error.vue] é a seguinte:</p>
+<p>Quer a função [asyncData] seja executada pelo cliente ou pelo servidor, em caso de erro [context.error], a função [nuxt] apresenta a página [layouts / error.vue]:</p>
+<p><img src="images/1000000000000172000001D9BB99F161.png" width="148" height="189" style="width:3.911cm;height:5.009cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000172000001D9BB99F161.png" /></p>
+<p>Embora se trate de uma página, a página [error.vue] é procurada na pasta [layouts] (talvez para evitar que seja incluída nas rotas da aplicação?). Aqui, a página [error.vue] é a seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- définition HTML de la vue --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- definição HTML da vista --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- mise en page --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- formatação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- alerte dans la colonne de droite --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- alerta na coluna da direita --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">template</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- message sur fond jaune --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- mensagem sobre fundo amarelo --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;danger&quot;<span style="color:#000000"> </span><span style="color:#ff0000">align</span>=&quot;center&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">&lt;</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span>L&#x27;erreur suivante s&#x27;est produite : <span style="font-weight:bold">{{</span> <span style="color:#800080">JSON.stringify(error)</span> <span style="font-weight:bold">}}</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- menu de navigation dans la colonne de gauche --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- menu de navegação na coluna da esquerda --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-undef */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-env-in-hooks */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Error&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// property [props]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// propriedade [props]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  props: { error: { type: Object, default: () =&gt; <span style="color:#a31515">&#x27;waiting ...&#x27;</span> } },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[error beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// client and server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente e servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[error created, error=]&#x27;</span>, <span style="color:#0000ff">this</span>.error)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeMount() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[error beforeMount]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// apenas cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[error mounted]&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>script<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Quando o [nuxt] renderiza a página [error.vue], passa o erro que ocorreu como uma propriedade [props] (linha 33). Se o erro foi causado por [context.error(<strong>object1</strong>)], a propriedade [props] da página [error.vue] terá o valor [<strong>object1</strong>]. A documentação do [nuxt] indica que [object1] deve ter, no mínimo, os atributos [statusCode, message]. A linha 9 apresenta a cadeia JSON do objeto [object1] recebido.</p>
+<p>Quando [nuxt] apresenta a página [error.vue], passa-lhe como propriedade [props], o erro que ocorreu (linha 33). Se o erro tiver sido causado por [context.error(objet1)], a propriedade [props] da página [error.vue] terá o valor [objet1]. A documentação [nuxt] indica que [objet1] deve ter, pelo menos, os atributos [statusCode, message]. A linha 9 apresenta a cadeia jSON do objeto [objet1] recebido.</p>
 <h2 id="145-a-pagina-page2">14.5. <span style="color: #4f81bd">A página [page2]</span></h2>
-<p>A página [page2] mostra outra forma de lidar com o erro:</p>
+<p>A página [page2] mostra outra forma de gerir o erro:</p>
 <ul>
-  <li>na [page1], o erro é exibido numa página separada [error.vue];
+  <li>em [page1], o erro é apresentado numa página separada, [error.vue];
   </li>
-  <li>em [page2], o erro será exibido na página [page2] que causou o erro;
+  <li>em [page2], o erro será apresentado na página [page2] que provocou o erro;
   </li>
 </ul>
 
-<p>O código para [página2] é o seguinte:</p>
+<p>O código de [page2] é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- vue n° 2 --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- vista n.º 2 --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>template<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span>&lt;<span style="color:#800000">Layout</span><span style="color:#000000"> </span><span style="color:#ff0000">:left</span>=&quot;true&quot;<span style="color:#000000"> </span><span style="color:#ff0000">:right</span>=&quot;true&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navigation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- navegação --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">Navigation</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;left&quot;<span style="color:#000000"> </span>/&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- mensagem --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;<span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">slot</span>=&quot;right&quot;<span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span>=&quot;secondary&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Page 2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span>b-alert<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span>Layout<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>template<span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>script<span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable no-console */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">/* eslint-disable nuxt/no-timing-in-fetch-data */</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Navigation </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/navigation&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Layout </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>&#x27;@/components/layout&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export<span style="color:#000000"> </span>default<span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  name: <span style="color:#a31515">&#x27;Page2&#x27;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// components used</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// componentes utilizados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Layout,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Navigation</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// asynchronous data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// dados assíncronos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page2 asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a promise</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// retorna uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate an asynchronous function</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simulação de uma função assíncrona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(<span style="color:#0000ff">function</span>() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// end waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// arbitrarily generate an error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// gera-se um erro arbitrário</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">const</span><span style="color:#000000"> errorLoadingMessage = </span>&quot;le serveur n&#x27;a pas répondu assez vite&quot;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// successful completion</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim com sucesso</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        resolve({ showErrorLoading: <span style="color:#0000ff">true</span>, errorLoadingMessage })</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        console.log(</span>&#x27;[page2 asyncData finished]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 5000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// life cycle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ciclo de vida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  beforeCreate() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page2 beforeCreate]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
@@ -1397,7 +1401,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  mounted() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[page2 mounted]&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (<span style="color:#0000ff">this</span>.showErrorLoading) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[page2 mounted, showErrorLoading=true]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">true</span>, <span style="color:#0000ff">this</span>.errorLoadingMessage)</span></span>
@@ -1407,18 +1411,19 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span>script<span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Mais uma vez, inserimos uma função [asyncData] no código da página e, tal como [index], [page2] irá gerar um erro que, desta vez, iremos tratar de forma diferente.</p>
+<p>Mais uma vez, insere-se uma função [asyncData] no código da página e, tal como [index], [page2] irá gerar um erro que, desta vez, iremos tratar de forma diferente.</p>
 <ul>
-  <li>linha 44: tanto o servidor como o cliente resolvem a promessa com sucesso, devolvendo o resultado [<span style="color: #000000"><mark style="background-color: #ffff00">{ showErrorLoading: </mark></span><span style="color: #0000ff"><mark style="background-color: #ffff00">true</mark></span><span style="color: #000000"><mark style="background-color: #ffff00">, errorLoadingMessage }</mark></span>]. Sabemos que isto irá incluir as propriedades [showErrorLoading, errorLoadingMessage] nas propriedades [data] da página e que o cliente irá receber essas propriedades;
+  <li>linha 44: tanto o servidor como o cliente concluem a promessa com sucesso, devolvendo o resultado [{ showErrorLoading: true, errorLoadingMessage }]. Sabemos que isto terá como efeito incluir as propriedades [showerrorLoading, errorLoadingMessage] nas propriedades [data] da página e que o cliente irá receber essas propriedades;
   </li>
-  <li>linhas 60–67: sabemos que a função [mounted] é executada apenas pelo cliente;
+  <li>linhas 60-67: sabe-se que a função [mounted] só é executada pelo cliente;
   </li>
-  <li>linha 63: o cliente verifica se a propriedade [<span style="color: #000000">showErrorLoading</span>] foi definida (pelo servidor ou pelo cliente, conforme apropriado). Se for o caso, emite o evento [‘errorLoading’] (linha 65) para que a página [default] exiba a mensagem de erro [<span style="color: #0000ff">this</span><span style="color: #000000">.errorLoadingMessage</span>]. Por fim, o servidor envia uma página <b>sem que seja exibida qualquer mensagem de erro</b>. A mensagem de erro é exibida no último momento pelo cliente quando a página é «montada»;
+  <li>linha 63: o cliente verifica se a propriedade [showErrorLoading] foi definida (pelo servidor ou pelo cliente, conforme o caso). Se sim, emite o evento [‘errorLoading’] (linha 65) para que a página [default] exiba a mensagem de erro [this.errorLoadingMessage]. Por fim, o servidor envia uma página <b>sem qualquer mensagem de erro visível</b>. Esta é apresentada no último momento pelo cliente quando a página é «carregada»;
   </li>
 </ul>
-<h2 id="146-execucao">14.6. <span style="color: #4f81bd">Execução</span></h2>
+
+<h2 id="146-execution">14.6. <span style="color: #4f81bd">Exécution</span></h2>
 <h3 id="1461-nuxtconfig">14.6.1. <span style="color: #4f81bd">[nuxt.config]</span></h3>
-<p>O ficheiro de tempo de execução [nuxt.config.js] é o seguinte:</p>
+<p>O ficheiro de execução [nuxt.config.js] é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">export default {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  mode: </span>&#x27;universal&#x27;<span style="color:#000000">,</span></span></span>
@@ -1442,7 +1447,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Customize the progress-bar color</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  loading: <span style="color:#0000ff">false</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008000">/*</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ** Global CSS</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   */</span></span>
@@ -1464,7 +1469,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  modules: [</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Doc: https://bootstrap-vue.js.org</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;bootstrap-vue/nuxt&#x27;,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Doc: https://axios.nuxtjs.org/usage</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Documentação: https://axios.nuxtjs.org/usage</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;@nuxtjs/axios&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  ],</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008000">/*</span></span></span>
@@ -1481,45 +1486,46 @@
 <span class="odt-code-line"><span class="odt-code-line-content">     */</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    extend(config, ctx) {}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// source code directory</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// diretório do código-fonte</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  srcDir: <span style="color:#a31515">&#x27;nuxt-11&#x27;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// router</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  router: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// application URL root</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// raiz da aplicação URL</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    base: </span>&#x27;/nuxt-11/&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// server</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  server: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// service port, default 3000</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// porta de serviço, 3000 por predefinição</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    port: 81,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// network addresses listened to, default localhost: 127.0.0.1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// 0.0.0.0 = all the machine&#x27;s network addresses</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// endereços de rede em escuta, por predefinição localhost: 127.0.0.1</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// 0.0.0.0 = todos os endereços de rede do computador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    host: </span>&#x27;localhost&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 22: defina a propriedade [loading] como [false] para que o [nuxt] não utilize a sua imagem de carregamento predefinida;
+  <li>linha 22: define-se a propriedade [loading] como [false] para que [nuxt] não utilize a sua imagem de espera por predefinição;
   </li>
   <li>linha 31: o plugin que define o barramento de eventos;
   </li>
 </ul>
-<h3 id="1462-a-pagina-index-servida-pelo-servidor">14.6.2. <span style="color: #4f81bd"><strong>A página [index]</strong> <em>servida pelo</em> <strong>servidor</strong></span></h3>
-<p>Vamos solicitar a página [index] ao servidor (digitamos a URL [http://localhost:81/nuxt-11/] manualmente). A página apresentada pelo navegador do cliente é a seguinte:</p>
+
+<h3 id="1462-l-uma-pagina-index-executada-pelo-servidor">14.6.2. <span style="color: #4f81bd"><strong>L, uma página [index]</strong> <em>executada pelo</em> <strong>servidor</strong></span></h3>
+<p>Vamos solicitar a página [index] ao servidor (digitamos manualmente URL [http://localhost:81/nuxt-11/]). A página apresentada pelo navegador do cliente é a seguinte:</p>
 <p><img src="images/10000000000009BD000002BC00286B31.png" width="623" height="175" style="width:16.491cm;height:4.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009BD000002BC00286B31.png" /></p>
 <p>Os registos são os seguintes:</p>
-<p><img src="images/1000000000000440000004CB1DF945BE.png" width="327" height="368" style="width:8.64cm;height:9.744cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000440000004CB1DF945BE.png" /></p>
+<p><img src="images/1000000000000440000004CB1DF945BE.png" width="327" height="368" style="width:8.64cm;height:9.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000440000004CB1DF945BE.png" /></p>
 <ul>
-  <li>em [3], vemos que o servidor envia a página [error.vue];
+  <li>em [3], verifica-se que o servidor envia a página [error.vue];
   </li>
-  <li>Em [4], vemos que o cliente também exibe a página [error] com o mesmo erro que o servidor;
+  <li>em [4], verifica-se que o cliente também apresenta a página [error] com o mesmo erro que o servidor;
   </li>
-  <li>Podemos ver que o método [mShowLoading] da página [default] não foi chamado no lado do servidor, apesar de a página [index] ter acionado uma espera. Este método é chamado ao receber um evento e, claramente, o tratamento de eventos não está implementado no lado do servidor;
+  <li>pode-se observar que o método [mShowLoading] da página [default] não foi chamado no lado do servidor, apesar de a página [index] ter ativado uma espera. Este método é chamado aquando da receção de um evento e, aparentemente, a gestão de eventos não está implementada no lado do servidor;
   </li>
 </ul>
 
-<p>Vamos examinar o código-fonte da página recebida pelo navegador do cliente:</p>
+<p>Vamos analisar o código-fonte da página recebida pelo navegador do cliente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span>!doctype<span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#000000"> </span>data-n-head-ssr<span style="color:#0000ff">&gt;</span></span></span>
@@ -1599,59 +1605,62 @@
 </code></pre></div>
 
 <ul>
-  <li>linha 57: vemos que o servidor enviou um objeto [d] representando o erro que ocorreu no lado do servidor;
+  <li>linha 57: verifica-se que o servidor enviou um objeto [d] que representa o erro que ocorreu no lado do servidor;
   </li>
-  <li>linha 59: vemos uma propriedade [error] cujo valor é o objeto [d]. Podemos assumir que é a presença da propriedade [error] na página enviada pelo servidor que faz com que os scripts do lado do cliente exibam a página [error.vue] com o erro [error];
+  <li>linha 59: observa-se uma propriedade [error] cujo valor é o objeto [d]. É possível imaginar que seja a presença da propriedade [error] na página enviada pelo servidor que faz com que os scripts do cliente apresentem a página [error.vue] com o erro [error];
   </li>
 </ul>
+
 <h3 id="1463-a-pagina-page1-executada-pelo-servidor">14.6.3. <span style="color: #4f81bd">A página [page1] executada pelo servidor</span></h3>
-<p>Digitamos manualmente a URL [http://localhost:81/nuxt-11/page1]. Após 5 segundos, o navegador exibe a seguinte página:</p>
-<p><img src="images/10000000000007E200000297DCE3A3BB.png" width="505" height="166" style="width:13.353cm;height:4.387cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007E200000297DCE3A3BB.png" /></p>
+<p>Digita-se manualmente URL [http://localhost:81/nuxt-11/page1]. Após 5 segundos, o navegador apresenta a seguinte página:</p>
+<p><img src="images/10000000000007E200000297DCE3A3BB.png" width="505" height="166" style="width:13.353cm;height:4.382cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007E200000297DCE3A3BB.png" /></p>
 <p>Os registos apresentados são os seguintes:</p>
-<p><img src="images/10000000000003A6000003A2963CB67C.png" width="280" height="279" style="width:7.412cm;height:7.38cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003A6000003A2963CB67C.png" /></p>
+<p><img src="images/10000000000003A6000003A2963CB67C.png" width="280" height="279" style="width:7.412cm;height:7.382cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003A6000003A2963CB67C.png" /></p>
 <ul>
-  <li>em [1], os registos do servidor. Note-se que o método [mShowLoading] da página [default] não foi chamado;
+  <li>em [1], os registos do servidor. É possível observar que o método [mShowLoading] da página [default] não foi chamado;
   </li>
   <li>em [2], os registos do cliente;
   </li>
 </ul>
+
 <h3 id="1464-a-pagina-page2-executada-pelo-servidor">14.6.4. <span style="color: #4f81bd">A página [page2] executada pelo servidor</span></h3>
-<p>Digitamos manualmente o URL [http://localhost:81/nuxt-11/page2]. Após 5 segundos, o navegador exibe a seguinte página:</p>
-<p><img src="images/10000000000007DD00000309D7D619B7.png" width="604" height="233" style="width:15.983cm;height:6.168cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007DD00000309D7D619B7.png" /></p>
-<p>Vamos examinar os registos apresentados no navegador:</p>
-<p><img src="images/10000000000005E200000405DB47D4BA.png" width="452" height="309" style="width:11.95cm;height:8.165cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005E200000405DB47D4BA.png" /></p>
+<p>Digitamos manualmente URL [http://localhost:81/nuxt-11/page2]. Após 5 segundos, o navegador apresenta a seguinte página:</p>
+<p><img src="images/10000000000007DD00000309D7D619B7.png" width="604" height="233" style="width:15.983cm;height:6.172cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007DD00000309D7D619B7.png" /></p>
+<p>Analisemos os registos apresentados no navegador:</p>
+<p><img src="images/10000000000005E200000405DB47D4BA.png" width="452" height="309" style="width:11.95cm;height:8.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005E200000405DB47D4BA.png" /></p>
 <ul>
-  <li>em [1], os registos do servidor. Recorde-se que o servidor incluiu as propriedades [showErrorLoading, errorLoadingMessage] na página enviada para o navegador do cliente. Sabemos que estas propriedades serão então incluídas nos [dados] da página apresentada pelo cliente
+  <li>em [1], os registos do servidor. Recorde-se que o servidor inseriu as propriedades [showErrorLoading, errorLoadingMessage] na página enviada ao navegador do cliente. Sabemos que, nessa altura, essas propriedades serão integradas nos [data] da página apresentada pelo cliente
   </li>
-  <li>em [3], quando a página [page2] é carregada, encontra a propriedade [showErrorLoading] definida como true. Em seguida, envia um evento para a página [default], para que esta exiba a mensagem de erro enviada pelo servidor [4];
+  <li>em [3]; quando a página [page2] é carregada, encontra a propriedade [showErrorLoading] com o valor «verdadeiro». Envia então um evento para a página [default], para que esta exiba a mensagem de erro enviada pelo servidor [4];
   </li>
 </ul>
+
 <h3 id="1465-a-pagina-index-executada-pelo-cliente">14.6.5. <span style="color: #4f81bd">A página [index] executada pelo cliente</span></h3>
-<p>Utilizamos agora os links de navegação para exibir as três páginas. Todas as páginas exibidas pelo cliente são idênticas às exibidas pelo servidor. A única diferença é que a imagem de carregamento de 5 segundos é exibida em cada ocasião.</p>
-<p>Começamos pela página [index]. A imagem de carregamento é então exibida:</p>
-<p><img src="images/10000000000007F90000030E84F26BC0.png" width="510" height="196" style="width:13.503cm;height:5.173cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007F90000030E84F26BC0.png" /></p>
-<p>depois, após 5 segundos, aparece a seguinte página:</p>
-<p><img src="images/10000000000009D5000002C9013ACE97.png" width="504" height="143" style="width:13.323cm;height:3.775cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009D5000002C9013ACE97.png" /></p>
+<p>Utilizam-se agora os links de navegação para apresentar as três páginas. Todas as páginas apresentadas pelo cliente são idênticas às apresentadas pelo servidor. A única diferença é que a imagem de espera ao fim dos 5 segundos é apresentada em todas as ocasiões.</p>
+<p>Começamos pela página [index]. A imagem de espera é então apresentada:</p>
+<p><img src="images/10000000000007F90000030E84F26BC0.png" width="510" height="196" style="width:13.503cm;height:5.181cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007F90000030E84F26BC0.png" /></p>
+<p>e, passados 5 segundos, obtém-se a página seguinte:</p>
+<p><img src="images/10000000000009D5000002C9013ACE97.png" width="504" height="142" style="width:13.323cm;height:3.769cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000009D5000002C9013ACE97.png" /></p>
 <p>A página final é, portanto, idêntica à obtida no lado do servidor.</p>
-<p><img src="images/10000000000004BC000002EC7F29B811.png" width="364" height="224" style="width:9.62cm;height:5.937cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004BC000002EC7F29B811.png" /></p>
-<p>Lembre-se da função [asyncData] na página [index]:</p>
+<p><img src="images/10000000000004BC000002EC7F29B811.png" width="364" height="225" style="width:9.62cm;height:5.943cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004BC000002EC7F29B811.png" /></p>
+<p>Recorde-se a função [asyncData] da página [index]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
 <span class="odt-code-line"><span class="odt-code-line-content">asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a promise</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// retorna uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate an asynchronous function</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simulação de uma função assíncrona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(<span style="color:#0000ff">function</span>() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// end waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        console.log(</span>&#x27;[page1 asyncData finished]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// we return an error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// retorna um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        reject(</span><span style="color:#0000ff">new</span><span style="color:#000000"> Error(</span>&quot;le serveur n&#x27;a pas répondu assez vite&quot;<span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 5000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }).catch((e) =&gt; context.error({ statusCode: 500, message: e.message }))</span></span>
@@ -1659,42 +1668,43 @@
 </code></pre></div>
 
 <p>Os registos do cliente são os seguintes:</p>
-<p><img src="images/10000000000004BC000002EC7F29B811.png" width="364" height="224" style="width:9.62cm;height:5.937cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004BC000002EC7F29B811.png" /></p>
+<p><img src="images/10000000000004BC000002EC7F29B811.png" width="364" height="225" style="width:9.62cm;height:5.943cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004BC000002EC7F29B811.png" /></p>
 <ul>
-  <li>em [1], a função [asyncData] é iniciada;
+  <li>na [1], a função [asyncData] é iniciada;
   </li>
-  <li>em [2], a imagem de carregamento é exibida;
+  <li>em [2], é iniciada a imagem de espera;
   </li>
-  <li>em [2-3], vemos que a página [default] recebeu os eventos [loading, true] [2] e [errorLoading, false] enviados pela função [asyncData] da página [index] (linhas 5 e 7);
+  <li>em [2-3], verifica-se que a página [default] recebeu os eventos [loading, true], [2] e [errorLoading, false] enviados pela função [asyncData] da página [index] (linhas 5 e 7);
   </li>
-  <li>em [4], a espera termina. A página [default] recebeu o evento [loading, false] enviado pela página [index] (linha 13);
+  <li>em [4], fim da espera. A página [default] recebeu o evento [loading, false] enviado pela página [index] (linha 13);
   </li>
-  <li>Em [5], a função [asyncData] concluiu o seu trabalho;
+  <li>em [5], a função [asyncData] concluiu o seu trabalho;
   </li>
-  <li>como a função [asyncData] gerou um erro com [context.error] (linha 19), a página [error] é exibida [6];
+  <li>uma vez que a função [asyncData] gerou um erro com a [context.error] (linha 19), a página [error] é apresentada como [6];
   </li>
 </ul>
-<h3 id="1466-a-pagina-page1-executada-pelo-cliente">14.6.6. <span style="color: #4f81bd"><strong>A página [</strong><em>page1</em><strong>] executada pelo cliente</strong></span></h3>
-<p>Após esperar 5 segundos, o cliente exibe a seguinte página:</p>
+
+<h3 id="1466-a-pagina-page1-executada-pelo-cliente">14.6.6. <span style="color: #4f81bd">A página [page1] executada pelo cliente</span></h3>
+<p>Após uma espera de 5 segundos, o cliente apresenta a página seguinte:</p>
 <p><img src="images/10000000000007DD000002BB12ED4E01.png" width="604" height="210" style="width:15.983cm;height:5.549cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007DD000002BB12ED4E01.png" /></p>
-<p>Vamos rever o código da função [asyncData] da [page1]:</p>
+<p>Recorde-se o código da função [asyncData] a partir de [page1]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
 <span class="odt-code-line"><span class="odt-code-line-content">asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page1 asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a promise</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// retorna uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate an asynchronous function</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simula-se uma função assíncrona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(<span style="color:#0000ff">function</span>() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// end waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        console.log(</span>&#x27;[page1 asyncData finished]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// we make the result asynchronous - a random number here</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// retornamos o resultado assíncrono — um número aleatório aqui</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        resolve({ result: Math.floor(Math.random() * Math.floor(100)) })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 5000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
@@ -1702,38 +1712,38 @@
 </code></pre></div>
 
 <p>Os registos são os seguintes:</p>
-<p><img src="images/1000000000000474000001E2424CBD47.png" width="342" height="145" style="width:9.051cm;height:3.828cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000474000001E2424CBD47.png" /></p>
-<h3 id="1467-a-pagina-page2-executada-pelo-cliente">14.6.7. <span style="color: #4f81bd"><strong>A página [</strong><em>page2</em><strong>] executada pelo cliente</strong></span></h3>
+<p><img src="images/1000000000000474000001E2424CBD47.png" width="342" height="145" style="width:9.051cm;height:3.829cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000474000001E2424CBD47.png" /></p>
+<h3 id="1467-a-pagina-page2-executada-pelo-cliente">14.6.7. <span style="color: #4f81bd">A página [page2] executada pelo cliente</span></h3>
 <p>Após uma espera de 5 segundos, o cliente apresenta a seguinte página:</p>
-<p><img src="images/100000000000080A00000309A590B1B6.png" width="618" height="233" style="width:16.341cm;height:6.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000080A00000309A590B1B6.png" /></p>
-<p>Vamos rever o código das funções [asyncData] e [mounted] na [página2]:</p>
+<p><img src="images/100000000000080A00000309A590B1B6.png" width="618" height="233" style="width:16.341cm;height:6.172cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000080A00000309A590B1B6.png" /></p>
+<p>Recorde-se o código das funções [asyncData] e [mounted] de [page2]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
 <span class="odt-code-line"><span class="odt-code-line-content">asyncData(context) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span>&#x27;[page2 asyncData started]&#x27;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// start waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// início da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">true</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// no error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// sem erros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// we make a promise</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// retorna uma promessa</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#0000ff">new</span> Promise(<span style="color:#0000ff">function</span>(resolve, reject) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we simulate an asynchronous function</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// simula-se uma função assíncrona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      setTimeout(<span style="color:#0000ff">function</span>() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// end waiting</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim da espera</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        context.app.$eventBus().$emit(<span style="color:#a31515">&#x27;loading&#x27;</span>, <span style="color:#0000ff">false</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// arbitrarily generate an error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// gera-se um erro arbitrário</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">const</span><span style="color:#000000"> errorLoadingMessage = </span>&quot;le serveur n&#x27;a pas répondu assez vite&quot;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// successful completion</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// fim com sucesso</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        resolve({ showErrorLoading: <span style="color:#0000ff">true</span>, errorLoadingMessage })</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// log</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">// registo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        console.log(</span>&#x27;[page2 asyncData finished]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }, 5000)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">mounted() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    console.log(<span style="color:#a31515">&#x27;[page2 mounted]&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// customer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> (<span style="color:#0000ff">this</span>.showErrorLoading) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span>&#x27;[page2 mounted, showErrorLoading=true]&#x27;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#0000ff">this</span>.$eventBus().$emit(<span style="color:#a31515">&#x27;errorLoading&#x27;</span>, <span style="color:#0000ff">true</span>, <span style="color:#0000ff">this</span>.errorLoadingMessage)</span></span>
@@ -1744,7 +1754,7 @@
 <p>Os registos são os seguintes:</p>
 <p><img src="images/100000000000066A00000228B83106F2.png" width="493" height="166" style="width:13.032cm;height:4.382cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000066A00000228B83106F2.png" /></p>
 <ul>
-  <li>Em [1], a página [default] recebeu o evento [showErrorLoading, true] enviado pela [page2] (linha 29), que a instrui a exibir a mensagem de erro;
+  <li>no [1], a página [default] recebeu o evento [showErrorLoading, true] enviado por [page2] (linha 29), que lhe solicita que apresente a mensagem de erro;
   </li>
 </ul>
 
